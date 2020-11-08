@@ -2,7 +2,7 @@
 
 Detailed configuration options are explained below, but they are best seen in the menus present in the `demo` application:  
 
-![Menus](../assets/screenshot-menu.png)  
+![Menus](https://github.com/vladmandic/human/blob/main/assets/screenshot-menu.png)  
 
 Below is output of `human.defaults` object  
 Any property can be overriden by passing user object during `human.detect()`  
