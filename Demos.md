@@ -39,6 +39,8 @@ npm run dev
 ```  
 On first start, it will install all development dependencies required to rebuild `Human` library  
 
+By default, web server will run on port `8000` which is configurable in `dev-server.js:options.port`  
+
 ```log
 > @vladmandic/human@0.7.5 dev /home/vlado/dev/human
 > npm install && node --trace-warnings --unhandled-rejections=strict --trace-uncaught --no-deprecation dev-server.js
@@ -62,4 +64,3 @@ found 0 vulnerabilities
 - `node.js`: Demo using NodeJS with CommonJS module  
   This is a very simple demo as althought `Human` library is compatible with NodeJS execution  
   and is able to load images and models from local filesystem,  
-

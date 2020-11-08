@@ -25,6 +25,7 @@ Defaults:
     "browser": "dist/human.esm.js",
   }
 ```
+<br>
 
 ### 1. [IIFE](https://developer.mozilla.org/en-US/docs/Glossary/IIFE) script
 
@@ -44,6 +45,8 @@ Which you can use to create instance of `human` library:
 ```
 
 This way you can also use `Human` library within embbedded `<script>` tag within your `html` page for all-in-one approach  
+
+<br>
 
 ### 2. [ESM](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/import) module
 
@@ -90,6 +93,8 @@ Install with:
   const human = new Human();
 ```
 
+<br>
+
 ### 3. [NPM](https://www.npmjs.com/) module
 
 *Recommended for `NodeJS` projects that will execute in the backend*  
@@ -116,6 +121,8 @@ const config = {
   body: { enabled: true, modelPath: 'file://models/posenet/model.json' },
 }
 ```
+
+<br>
 
 ### Weights
 

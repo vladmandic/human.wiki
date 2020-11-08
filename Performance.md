@@ -4,6 +4,8 @@ Performance will vary depending on your hardware, but also on number of resoluti
 
 For example, it can perform multiple face detections at 60+ FPS, but drops to ~15 FPS on a medium complex images if all modules are enabled  
 
+<br>
+
 ### Performance per module on a **notebook** with nVidia GTX1050 GPU on a FullHD input:
 
 - Enabled all: 15 FPS
@@ -31,6 +33,8 @@ For example, it can perform multiple face detections at 60+ FPS, but drops to ~1
 - Emotion: 20 FPS (includes face detect)
 - Hand: 40 FPS (standalone)
 - Body: 10 FPS (standalone)
+
+<br>
 
 For performance details, see output of `result.performance` object during after running inference  
 

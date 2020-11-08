@@ -1,8 +1,10 @@
 ## Usage
 
-`Human` library does not require special initialization.
-All configuration is done in a single JSON object and all model weights will be dynamically loaded upon their first usage  
+`Human` library does not require special initialization  
+All configuration is done in a single JSON object and all model weights are dynamically loaded upon their first usage  
 (and only then, `Human` will not load weights that it doesn't need according to configuration).
+
+<br>
 
 There is only *ONE* method you need:
 
@@ -33,6 +35,8 @@ Additionally, `Human` library exposes several objects and methods:
   human.load(config)  // explicitly call load method that loads configured models
                       // if you want to pre-load them instead of on-demand loading during 'human.detect()'
 ```
+
+<br>
 
 Note that when using `Human` library in `NodeJS`, you must load and parse the image *before* you pass it for detection and dispose it afterwards  
 Input format is `Tensor4D[1, width, height, 3]` of type `float32` 
