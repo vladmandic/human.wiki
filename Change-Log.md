@@ -10,7 +10,7 @@ Repository: **<git+https://github.com/vladmandic/human.git>**
 
 ## Changelog
 
-### **HEAD -> main, origin/main, origin/HEAD** 2020/11/08 mandic00@live.com
+### **HEAD -> main, origin/main, origin/HEAD** 2020/11/09 mandic00@live.com
 
 ### **0.8.3** 2020/11/08 mandic00@live.com
 - refresh
