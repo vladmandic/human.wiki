@@ -39,7 +39,7 @@ Firefox:
   Typical errors messages are:  
   `Uncaught (in promise) Error: undefined tfjs-backend-wasm.wasm` or  
   `RuntimeError: memory access out of bounds in tfjs-backend-wasm.wasm`
-- **NodeJS** backend is missing key operatios and thus neither `Face` nor `Hand` models are currently supported
+  - **NodeJS** backend is missing key operations and thus neither `Face` nor `Hand` models are currently supported
 
 <br>
 
