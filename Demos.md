@@ -63,19 +63,6 @@ found 0 vulnerabilities
 2020-11-06 16:19:16 DATA:  GET/2.0 200 text/javascript 1708910 /dist/demo-browser-index.js ::ffff:192.168.0.200
 ```
 
-### WASM and WebGPU
-
-While `CPU` and `WebGL` backends are included in the bundle, `WASM` and `WebGPU` are not to keep the size at minimum  
-
-If you want to use `WASM` (supported) or `WebGPU` (experimental) backends  
-enable loading of required modules in `index.html`:
-
-```html
-<script src="https://cdn.jsdelivr.net/npm/@tensorflow/tfjs@2.7.0/dist/tf.es2017.js">
-<script src="https://cdn.jsdelivr.net/npm/@tensorflow/tfjs-backend-wasm@2.7.0/dist/tf-backend-wasm.es2017.js">
-<script src="https://cdn.jsdelivr.net/npm/@tensorflow/tfjs-backend-webgpu@0.0.1-alpha.0/dist/tf-webgpu.js">
-```
-
 <br>
 
 **NodeJS**:

@@ -1,8 +1,15 @@
 ## Installation
 
+<br>
+
 **Important**  
-*The packaged (IIFE and ESM) version of `Human` includes `TensorFlow/JS (TFJS) 2.7.0` library which can be accessed via `human.tf`*  
-*You should NOT manually load another instance of `tfjs`, but if you do, be aware of possible version conflicts*  
+
+*The packaged version of `Human` includes `TensorFlow/JS (TFJS) 2.7.0` library which can be accessed via `human.tf`*  
+
+*You should NOT manually load another instance of `tfjs` unless you're using specific `.nobudle` edition of `Human, 
+but if you do, be aware of possible version conflicts*  
+
+<br>
 
 There are multiple ways to use `Human` library, pick one that suits you:
 
@@ -25,6 +32,7 @@ Defaults:
     "browser": "dist/human.esm.js",
   }
 ```
+
 <br>
 
 ### 1. [IIFE](https://developer.mozilla.org/en-US/docs/Glossary/IIFE) script

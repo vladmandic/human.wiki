@@ -1,7 +1,7 @@
 
 # @vladmandic/human  
 
-Version: **0.8.3**  
+Version: **0.8.5**  
 Description: **human: 3D Face Detection, Body Pose, Hand & Finger Tracking, Iris Tracking, Age & Gender Prediction, Emotion Prediction & Gesture Recognition**  
 
 Author: **Vladimir Mandic <mandic00@live.com>**  
@@ -10,7 +10,12 @@ Repository: **<git+https://github.com/vladmandic/human.git>**
 
 ## Changelog
 
-### **HEAD -> main, origin/main, origin/HEAD** 2020/11/09 mandic00@live.com
+### **0.8.5** 2020/11/09 mandic00@live.com
+- reimplemented blazeface processing
+
+### **0.8.4** 2020/11/09 mandic00@live.com
+- added additional gestures
+- implemented blink detection
 - fix wasm module
 
 ### **0.8.3** 2020/11/08 mandic00@live.com
