@@ -11,6 +11,7 @@ Repository: **<git+https://github.com/vladmandic/human.git>**
 ## Changelog
 
 ### **HEAD -> main, origin/main, origin/HEAD** 2020/11/10 mandic00@live.com
+- fix bug in async ops and change imports
 - fix wiki links
 
 ### **0.8.6** 2020/11/09 mandic00@live.com
