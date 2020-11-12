@@ -34,6 +34,7 @@ Additionally, `Human` library exposes several objects and methods:
                       // progresses through: 'config', 'check', 'backend', 'load', 'run:<model>', 'idle'
   human.load(config)  // explicitly call load method that loads configured models
                       // if you want to pre-load them instead of on-demand loading during 'human.detect()'
+  human.image(image, config?) // runs image processing without detection and returns canvas
 ```
 
 <br>
