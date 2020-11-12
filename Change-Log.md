@@ -10,7 +10,9 @@ Repository: **<git+https://github.com/vladmandic/human.git>**
 
 ## Changelog
 
-### **HEAD -> main, origin/main, origin/HEAD** 2020/11/12 mandic00@live.com
+### **HEAD -> main** 2020/11/12 mandic00@live.com
+
+### **origin/main, origin/HEAD** 2020/11/12 mandic00@live.com
 - fix for conditional model loading
 
 ### **0.8.7** 2020/11/11 mandic00@live.com
