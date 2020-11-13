@@ -2,7 +2,7 @@
 # @vladmandic/human  
 
 Version: **0.8.8**  
-Description: **human: 3D Face Detection, Body Pose, Hand & Finger Tracking, Iris Tracking, Age & Gender Prediction, Emotion Prediction & Gesture Recognition**  
+Description: **Human: 3D Face Detection, Face Embedding, Body Pose, Hand & Finger Tracking, Iris Tracking, Age & Gender Prediction, Emotion Prediction & Gesture Recognition**  
 
 Author: **Vladimir Mandic <mandic00@live.com>**  
 License: **MIT** </LICENSE>  
@@ -10,7 +10,8 @@ Repository: **<git+https://github.com/vladmandic/human.git>**
 
 ## Changelog
 
-### **HEAD -> main** 2020/11/12 mandic00@live.com
+### **HEAD -> main** 2020/11/13 mandic00@live.com
+- added internal benchmark tool
 
 ### **0.8.8** 2020/11/12 mandic00@live.com
 - reduced bundle size
