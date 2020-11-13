@@ -35,6 +35,11 @@ Additionally, `Human` library exposes several objects and methods:
   human.load(config)  // explicitly call load method that loads configured models
                       // if you want to pre-load them instead of on-demand loading during 'human.detect()'
   human.image(image, config?) // runs image processing without detection and returns canvas
+  human.warmup(config, image? // warms up human library for faster initial execution after loading
+                              // if image is not provided, it will generate internal sample
+  human.simmilarity(embedding1, embedding2) // runs simmilarity calculation between two provided embedding vectors
+                                            // vectors for source and target must be previously detected using
+                                            // face.embedding module
 ```
 
 <br>

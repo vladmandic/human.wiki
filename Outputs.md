@@ -15,6 +15,7 @@ result = {
       iris,        // <number> relative distance of iris to camera, multiple by focal lenght to get actual distance
       age,         // <number> estimated age
       gender,      // <string> 'male', 'female'
+      embedding,   // <array>[float] vector of 192 values used for face simmilarity compare
     }
   ],
   body:            // <array of detected objects>

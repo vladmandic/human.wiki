@@ -1,7 +1,7 @@
 
 # @vladmandic/human  
 
-Version: **0.8.7**  
+Version: **0.8.8**  
 Description: **human: 3D Face Detection, Body Pose, Hand & Finger Tracking, Iris Tracking, Age & Gender Prediction, Emotion Prediction & Gesture Recognition**  
 
 Author: **Vladimir Mandic <mandic00@live.com>**  
@@ -12,7 +12,9 @@ Repository: **<git+https://github.com/vladmandic/human.git>**
 
 ### **HEAD -> main** 2020/11/12 mandic00@live.com
 
-### **origin/main, origin/HEAD** 2020/11/12 mandic00@live.com
+### **0.8.8** 2020/11/12 mandic00@live.com
+- reduced bundle size
+- implemented buffered processing
 - fix for conditional model loading
 
 ### **0.8.7** 2020/11/11 mandic00@live.com

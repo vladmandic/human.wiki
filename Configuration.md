@@ -1,10 +1,31 @@
 ## Configuration 
 
 Detailed configuration options are explained below, but they are best seen in the menus present in the `demo` application:  
+*note: some advanced configuration options are not exposed in the UI*  
 
-![Menus](https://github.com/vladmandic/human/blob/main/assets/screenshot-menu.png)  
+<br>
 
-Below is output of `human.defaults` object  
+![Menus](https://github.com/vladmandic/human/raw/main/assets/screenshot-menu.png)  
+
+<br>
+
+Main configuration objects are:
+- **config.filter**: controls image pre-processing
+- **config.face**: controls face detection
+- **config.body**: controls body pose detection
+- **config.hand**: contros hand and finger detection
+
+With **config.face** having several subsections:
+- **config.face.mesh**: controls facial mesh and landscape detection
+- **config.face.iris**: controls iris detection
+- **config.face.age**: controls age prediction
+- **config.face.gender**: controls gender prediction
+- **config.face.emotion**: controls emotion prediction
+- **config.face.embedding**: controls generation of face embedding data used for face simmilarity checks
+
+<br>
+
+Below is full output of `human.defaults` object  
 Any property can be overriden by passing user object during `human.detect()`  
 Note that user object and default configuration are merged using deep-merge, so you do not need to redefine entire configuration  
 
@@ -14,6 +35,8 @@ All configuration details can be changed in real-time!
 ```js
 config = {
   backend: 'webgl',          // select tfjs backend to use
+  wasmPath: '../assets/',      // path for wasm binaries
+                             // only used for backend: wasm
   console: true,             // enable debugging output to console
   async: true,               // execute enabled models in parallel
                              // this disables per-model performance data but
@@ -74,6 +97,8 @@ config = {
                                                   // 'front' is optimized for large faces
                                                   // such as front-facing camera and
                                                   // 'back' is optimized for distanct faces.
+      inputSize: 256,        // fixed value: 128 for front and 256 for 'back'
+      rotation: false,       // use best-guess rotated face image or just box with rotation as-is
       maxFaces: 10,          // maximum number of faces detected in the input
                              // should be set to the minimum number for performance
       skipFrames: 15,        // how many frames to go without re-running the face bounding box detector
@@ -81,10 +106,10 @@ config = {
                              // e.g., if model is running st 25 FPS, we can re-use existing bounding
                              // box for updated face analysis as the head probably hasn't moved much
                              // in short time (10 * 1/25 = 0.25 sec)
-      minConfidence: 0.1,    // threshold for discarding a prediction
-      iouThreshold: 0.1,     // threshold for deciding whether boxes overlap too much in
+      minConfidence: 0.5,    // threshold for discarding a prediction
+      iouThreshold: 0.2,     // threshold for deciding whether boxes overlap too much in
                              // non-maximum suppression (0.1 means drop if overlap 10%)
-      scoreThreshold: 0.2,   // threshold for deciding when to remove boxes based on score
+      scoreThreshold: 0.5,   // threshold for deciding when to remove boxes based on score
                              // in non-maximum suppression,
                              // this is applied on detection objects only and before minConfidence
     },
@@ -92,17 +117,20 @@ config = {
     mesh: {
       enabled: true,
       modelPath: '../models/facemesh.json',
+      inputSize: 192,        // fixed value
     },
 
     iris: {
       enabled: true,
       modelPath: '../models/iris.json',
+      inputSize: 64,         // fixed value
     },
 
     age: {
       enabled: true,
       modelPath: '../models/age-ssrnet-imdb.json', // can be 'age-ssrnet-imdb' or 'age-ssrnet-wiki'
                                                    // which determines training set for model
+      inputSize: 64,         // fixed value
       skipFrames: 15,        // how many frames to go without re-running the detector
                              // only used for video inputs
     },
@@ -111,21 +139,30 @@ config = {
       enabled: true,
       minConfidence: 0.1,    // threshold for discarding a prediction
       modelPath: '../models/gender-ssrnet-imdb.json', // can be 'gender', 'gender-ssrnet-imdb' or 'gender-ssrnet-wiki'
+      inputSize: 64,         // fixed value
       skipFrames: 15,        // how many frames to go without re-running the detector
                              // only used for video inputs
     },
 
     emotion: {
       enabled: true,
+      inputSize: 64,         // fixed value
       minConfidence: 0.2,    // threshold for discarding a prediction
       skipFrames: 15,        // how many frames to go without re-running the detector
       modelPath: '../models/emotion-large.json', // can be 'mini', 'large'
+    },
+
+    embedding: {
+      enabled: false,
+      inputSize: 112,        // fixed value
+      modelPath: '../models/mobilefacenet.json',
     },
   },
 
   body: {
     enabled: true,
     modelPath: '../models/posenet.json',
+    inputSize: 257,          // fixed value
     maxDetections: 10,       // maximum number of people detected in the input
                              // should be set to the minimum number for performance
     scoreThreshold: 0.8,     // threshold for deciding when to remove boxes based on score
@@ -135,6 +172,7 @@ config = {
 
   hand: {
     enabled: true,
+    inputSize: 256,          // fixed value
     skipFrames: 15,          // how many frames to go without re-running the hand bounding box detector
                              // only used for video inputs
                              // e.g., if model is running st 25 FPS, we can re-use existing bounding
