@@ -1,7 +1,7 @@
 
 # @vladmandic/human  
 
-Version: **0.8.8**  
+Version: **0.9.0**  
 Description: **Human: 3D Face Detection, Face Embedding, Body Pose, Hand & Finger Tracking, Iris Tracking, Age & Gender Prediction, Emotion Prediction & Gesture Recognition**  
 
 Author: **Vladimir Mandic <mandic00@live.com>**  
@@ -11,6 +11,7 @@ Repository: **<git+https://github.com/vladmandic/human.git>**
 ## Changelog
 
 ### **HEAD -> main** 2020/11/13 mandic00@live.com
+- implemented face embedding
 - added internal benchmark tool
 
 ### **0.8.8** 2020/11/12 mandic00@live.com
