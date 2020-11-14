@@ -1,8 +1,8 @@
 
 # @vladmandic/human  
 
-Version: **0.9.0**  
-Description: **Human: 3D Face Detection, Face Embedding, Body Pose, Hand & Finger Tracking, Iris Tracking, Age & Gender Prediction, Emotion Prediction & Gesture Recognition**  
+Version: **0.9.2**  
+Description: **Human: 3D Face Detection, Face Embedding & Recognition, Body Pose Tracking, Hand & Finger Tracking, Iris Analysis, Age & Gender & Emotion Prediction & Gesture Recognition**  
 
 Author: **Vladimir Mandic <mandic00@live.com>**  
 License: **MIT** </LICENSE>  
@@ -10,7 +10,12 @@ Repository: **<git+https://github.com/vladmandic/human.git>**
 
 ## Changelog
 
-### **HEAD -> main** 2020/11/13 mandic00@live.com
+### **0.9.2** 2020/11/14 mandic00@live.com
+- fix camera restart on resize
+
+### **0.9.1** 2020/11/13 mandic00@live.com
+- version bump
+- full rebuild
 - implemented face embedding
 - added internal benchmark tool
 
