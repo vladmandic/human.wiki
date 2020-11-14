@@ -2,13 +2,13 @@
 
 Performance will vary depending on your hardware, but also on number of resolution of input video/image, enabled modules as well as their parameters  
 
-For example, it can perform multiple face detections at 60+ FPS, but drops to ~15 FPS on a medium complex images if all modules are enabled  
+For example, it can perform multiple face detections at 60+ FPS, but drops to ~20 FPS on a medium complex images if all modules are enabled  
 
 <br>
 
 ### Performance per module on a **notebook** with nVidia GTX1050 GPU on a FullHD input:
 
-- Enabled all: 15 FPS
+- Enabled all: 20 FPS
 - Image filters: 80 FPS (standalone)
 - Gesture: 80 FPS (standalone)
 - Face Detect: 80 FPS (standalone)
@@ -22,7 +22,7 @@ For example, it can perform multiple face detections at 60+ FPS, but drops to ~1
 
 ### Performance per module on a **smartphone** with Snapdragon 855 on a FullHD input:
 
-- Enabled all: 5 FPS
+- Enabled all: 10 FPS
 - Image filters: 30 FPS (standalone)
 - Gesture: 30 FPS (standalone)
 - Face Detect: 20 FPS (standalone)
@@ -32,7 +32,7 @@ For example, it can perform multiple face detections at 60+ FPS, but drops to ~1
 - Gender: 20 FPS (includes face detect)
 - Emotion: 20 FPS (includes face detect)
 - Hand: 40 FPS (standalone)
-- Body: 10 FPS (standalone)
+- Body: 15 FPS (standalone)
 
 <br>
 
