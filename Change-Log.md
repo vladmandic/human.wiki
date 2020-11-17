@@ -10,9 +10,10 @@ Repository: **<git+https://github.com/vladmandic/human.git>**
 
 ## Changelog
 
-### **HEAD -> main** 2020/11/16 mandic00@live.com
+### **HEAD -> main, origin/main, origin/HEAD** 2020/11/16 mandic00@live.com
+- switched to minified build
 
-### **tag: 1.2, origin/main, origin/HEAD** 2020/11/15 mandic00@live.com
+### **tag: 1.2** 2020/11/15 mandic00@live.com
 - full rebuild
 
 ### **0.9.2** 2020/11/14 mandic00@live.com

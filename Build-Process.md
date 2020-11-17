@@ -14,6 +14,8 @@ npm run build
 
 This will rebuild library itself (all variations) as well as demo  
 
+Build process is written as JavaScript `server/build.js` which can be modified to change any build parameters
+
 <br>
 
 Project is written in pure `JavaScript` [ECMAScript version 2020](https://www.ecma-international.org/ecma-262/11.0/index.html)  
