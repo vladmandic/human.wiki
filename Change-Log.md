@@ -10,6 +10,8 @@ Repository: **<git+https://github.com/vladmandic/human.git>**
 
 ## Changelog
 
+### **HEAD -> main, origin/main, origin/HEAD** 2020/11/17 mandic00@live.com
+
 ### **0.9.4** 2020/11/17 mandic00@live.com
 - swtich to tfjs source import
 
