@@ -18,8 +18,8 @@ There are multiple ways to use `Human` library, pick one that suits you:
 - `dist/human.js`: IIFE format bundle with TFJS for Browsers
 - `dist/human.esm.js`: ESM format bundle with TFJS for Browsers
 - `dist/human.esm-nobundle.js`: ESM format bundle without TFJS for Browsers
-- `dist/human.node.js`: CommonJS format bundle with TFJS for NodeJS
-- `dist/human.node-nobundle.js`: CommonJS format bundle without TFJS for NodeJS
+- `dist/human.node.js`: CommonJS format for NodeJS, optimized for usage with `tfjs-node`
+- `dist/human.node-gpu.js`: CommonJS format for NodeJS, optimized for usage with `tfjs-node-gpu`
 
 All versions include `sourcemap` *(.map)* and build `manifest` *(.json)*  
 While `Human` is in pre-release mode, all bundles are non-minified  
@@ -93,7 +93,7 @@ Or if you prefer to package your version of `tfjs`, you can use `nobundle` versi
 
 Install with:
 ```shell
-  npm install @vladmandic/human @tensorflow/tfjs-node
+  npm install @vladmandic/human @tensorflow/tfjs
 ```
 ```js
   import tf from '@tensorflow/tfjs'
@@ -107,8 +107,8 @@ Install with:
 
 *Recommended for `NodeJS` projects that will execute in the backend*  
 
-Entry point is bundle in CommonJS format `dist/human.node.js`  
-You also need to install and include `tfjs-node` or `tfjs-node-gpu` in your project so it can register an optimized backend  
+`Human` library for NodeJS does not include TFJS due to platform-specific binary dependencies - you need to install and include `tfjs-node` or `tfjs-node-gpu` in your project so it can register an optimized backend before loading `Human`  
+Entry point are bundles in CommonJS format `dist/human.node.js` and `dist/human.node-gpu.js`  
 
 Install with:
 ```shell
@@ -120,6 +120,18 @@ And then use with:
   const Human = require('@vladmandic/human').default; // points to @vladmandic/human/dist/human.node.js
   const human = new Human();
 ```
+
+Or for CUDA accelerated NodeJS backend:
+```shell
+  npm install @vladmandic/human @tensorflow/tfjs-node-gpu
+```
+And then use with:
+```js
+  const tf = require('@tensorflow/tfjs-node-gpu'); // can also use '@tensorflow/tfjs-node-gpu' if you have environment with CUDA extensions
+  const Human = require('@vladmandic/human/dist/human.node-gpu.js').default; // points to @vladmandic/human/dist/human.node.js
+  const human = new Human();
+```
+
 
 Since NodeJS projects load `weights` from local filesystem instead of using `http` calls, you must modify default configuration to include correct paths with `file://` prefix  
 

@@ -69,26 +69,23 @@ On first start, it will install all development dependencies required to rebuild
 By default, web server will run on port `8000` which is configurable in `server/dev.js:options.port`  
 
 ```log
-> @vladmandic/human@0.9.4 dev /home/vlado/dev/human
+> @vladmandic/human@0.9.9 dev /home/vlado/dev/human
 > npm install && node server/dev.js
 
-audited 323 packages in 2.475s
+audited 330 packages in 2.506s
 found 0 vulnerabilities
 
-2020-11-17 12:27:57 INFO:  @vladmandic/human version 0.9.4
-2020-11-17 12:27:57 INFO:  User: vlado Platform: linux Arch: x64 Node: v15.0.1
-2020-11-17 12:27:57 INFO:  Build: file startup all target: es2018
-2020-11-17 12:27:57 STATE:  HTTP2 server listening: 8000
-2020-11-17 12:27:57 STATE:  Monitoring: [ 'package.json', 'config.js', 'demo', 'src', [length]: 4 ]
-2020-11-17 12:26:19 STATE:  Build: { modules: 1061, moduleBytes: 3772720, imports: 7, importBytes: 200, outputBytes: 1586281, outputFiles: 'dist/tfjs.esm.js' }
-2020-11-17 12:27:57 STATE:  Build: { imports: 35, importBytes: 1987856, outputBytes: 1837720, outputFiles: 'dist/human.js' }
-2020-11-17 12:27:58 STATE:  Build: { imports: 35, importBytes: 1987856, outputBytes: 1838222, outputFiles: 'dist/human.esm.js' }
-2020-11-17 12:27:58 STATE:  Build: { imports: 35, importBytes: 1987856, outputBytes: 1838231, outputFiles: 'dist/human.esm-nobundle.js' }
-2020-11-17 12:27:58 STATE:  Build: { imports: 35, importBytes: 1987856, outputBytes: 1838727, outputFiles: 'dist/human.node.js' }
-2020-11-17 12:27:59 STATE:  Build: { imports: 35, importBytes: 1987856, outputBytes: 1838736, outputFiles: 'dist/human.node-nobundle.js' }
-2020-11-17 12:27:59 STATE:  Build: { imports: 5, importBytes: 1895176, outputBytes: 1882924, outputFiles: 'dist/demo-browser-index.js' }
-2020-11-17 12:28:02 DATA:  GET/2.0 200 text/html 5050 / ::ffff:192.168.0.200
-2020-11-17 12:28:02 DATA:  GET/2.0 200 text/javascript 1882924 /dist/demo-browser-index.js ::ffff:192.168.0.200
+2020-11-21 12:15:05 INFO:  @vladmandic/human version 0.9.9
+2020-11-21 12:15:05 INFO:  User: vlado Platform: linux Arch: x64 Node: v15.0.1
+2020-11-21 12:15:05 INFO:  Build: file startup all target: es2018
+2020-11-21 12:15:05 STATE:  HTTP2 server listening: 8000
+2020-11-21 12:15:05 STATE:  Monitoring: [ 'package.json', 'config.js', 'demo', 'src', [length]: 4 ]
+2020-11-21 12:15:05 STATE:  Build for: browserBundle type: tfjs: { modules: 1061, moduleBytes: 3772720, imports: 7, importBytes: 1798, outputBytes: 1531180, outputFiles: 'dist/tfjs.esm.js' }
+2020-11-21 12:15:06 STATE:  Build for: browserBundle type: iife: { imports: 35, importBytes: 1933744, outputBytes: 1783188, outputFiles: 'dist/human.js' }
+2020-11-21 12:15:06 STATE:  Build for: browserBundle type: esm: { imports: 35, importBytes: 1933744, outputBytes: 1783877, outputFiles: 'dist/human.esm.js' }
+2020-11-21 12:15:07 STATE:  Build for: browserBundle type: demo: { imports: 5, importBytes: 1844123, outputBytes: 1830367, outputFiles: 'dist/demo-browser-index.js' }
+2020-11-21 12:15:10 DATA:  GET/2.0 200 text/html 6463 / ::ffff:192.168.0.200
+2020-11-21 12:15:10 DATA:  GET/2.0 200 text/javascript 1830367 /dist/demo-browser-index.js ::ffff:192.168.0.200
 ...
 ```
 <br>

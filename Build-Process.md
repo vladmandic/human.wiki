@@ -17,25 +17,29 @@ This will rebuild library itself (all variations) as well as demo
 Build process is written as JavaScript `server/build.js` which can be modified to change any build parameters  
 Build creates a custom `tfjs` bundle to optimize size and avoid unnecessary polyfills  
 
-```log
-> @vladmandic/human@0.9.4 dev /home/vlado/dev/human
-> npm install && node server/dev.js
+Build is started by running `npm run build`
 
-audited 323 packages in 2.475s
+```log
+> @vladmandic/human@0.9.9 build /home/vlado/dev/human
+> npm install && rimraf dist/* && node server/build.js && node server/changelog.js
+
+audited 330 packages in 2.272s
 found 0 vulnerabilities
 
-2020-11-17 12:27:57 INFO:  @vladmandic/human version 0.9.4
-2020-11-17 12:27:57 INFO:  User: vlado Platform: linux Arch: x64 Node: v15.0.1
-2020-11-17 12:27:57 INFO:  Build: file startup all target: es2018
-2020-11-17 12:27:57 STATE:  HTTP2 server listening: 8000
-2020-11-17 12:27:57 STATE:  Monitoring: [ 'package.json', 'config.js', 'demo', 'src', [length]: 4 ]
-2020-11-17 12:26:19 STATE:  Build: { modules: 1061, moduleBytes: 3772720, imports: 7, importBytes: 200, outputBytes: 1586281, outputFiles: 'dist/tfjs.esm.js' }
-2020-11-17 12:27:57 STATE:  Build: { imports: 35, importBytes: 1987856, outputBytes: 1837720, outputFiles: 'dist/human.js' }
-2020-11-17 12:27:58 STATE:  Build: { imports: 35, importBytes: 1987856, outputBytes: 1838222, outputFiles: 'dist/human.esm.js' }
-2020-11-17 12:27:58 STATE:  Build: { imports: 35, importBytes: 1987856, outputBytes: 1838231, outputFiles: 'dist/human.esm-nobundle.js' }
-2020-11-17 12:27:58 STATE:  Build: { imports: 35, importBytes: 1987856, outputBytes: 1838727, outputFiles: 'dist/human.node.js' }
-2020-11-17 12:27:59 STATE:  Build: { imports: 35, importBytes: 1987856, outputBytes: 1838736, outputFiles: 'dist/human.node-nobundle.js' }
-2020-11-17 12:27:59 STATE:  Build: { imports: 5, importBytes: 1895176, outputBytes: 1882924, outputFiles: 'dist/demo-browser-index.js' }
+2020-11-21 12:06:29 INFO:  @vladmandic/human version 0.9.9
+2020-11-21 12:06:29 INFO:  User: vlado Platform: linux Arch: x64 Node: v15.0.1
+2020-11-21 12:06:29 INFO:  Build: file startup all target: es2018
+2020-11-21 12:06:29 STATE:  Build for: node type: tfjs: { imports: 1, importBytes: 39, outputBytes: 1044, outputFiles: 'dist/tfjs.esm.js' }
+2020-11-21 12:06:29 STATE:  Build for: node type: node: { imports: 35, importBytes: 403608, outputBytes: 249844, outputFiles: 'dist/human.node.js' }
+2020-11-21 12:06:29 STATE:  Build for: nodeGPU type: tfjs: { imports: 1, importBytes: 43, outputBytes: 1048, outputFiles: 'dist/tfjs.esm.js' }
+2020-11-21 12:06:29 STATE:  Build for: nodeGPU type: node: { imports: 35, importBytes: 403612, outputBytes: 249852, outputFiles: 'dist/human.node-gpu.js' }
+2020-11-21 12:06:30 STATE:  Build for: browserNoBundle type: tfjs: { imports: 1, importBytes: 1798, outputBytes: 260, outputFiles: 'dist/tfjs.esm.js' }
+2020-11-21 12:06:30 STATE:  Build for: browserNoBundle type: esm: { imports: 35, importBytes: 402824, outputBytes: 248844, outputFiles: 'dist/human.esm.nobundle.js' }
+2020-11-21 12:06:30 STATE:  Build for: browserBundle type: tfjs: { modules: 1061, moduleBytes: 3772720, imports: 7, importBytes: 1798, outputBytes: 1531180, outputFiles: 'dist/tfjs.esm.js' }
+2020-11-21 12:06:30 STATE:  Build for: browserBundle type: iife: { imports: 35, importBytes: 1933744, outputBytes: 1783188, outputFiles: 'dist/human.js' }
+2020-11-21 12:06:31 STATE:  Build for: browserBundle type: esm: { imports: 35, importBytes: 1933744, outputBytes: 1783877, outputFiles: 'dist/human.esm.js' }
+2020-11-21 12:06:32 STATE:  Build for: browserBundle type: demo: { imports: 5, importBytes: 1844123, outputBytes: 1830367, outputFiles: 'dist/demo-browser-index.js' }
+2020-11-21 12:06:32 STATE:  Change log updated: /home/vlado/dev/human/wiki/Change-Log.md
 ```
 
 <br>
