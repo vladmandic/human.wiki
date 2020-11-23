@@ -22,9 +22,19 @@ const simmilarity = human.simmilarity(firstEmbedding, secondEmbedding);
 console.log(`faces are ${100 * simmilarity}% simmilar`);
 ```
 
+If the image or video frame have multiple faces and you want to match all of them, simply loop through all `results.face`
+
+```js
+for (let i = 0; i < secondResult.face.length; i++) {
+  const secondEmbedding = secondResult.face[i].embedding;
+  const simmilarity = human.simmilarity(firstEmbedding, secondEmbedding);
+  console.log(`face ${i} is ${100 * simmilarity}% simmilar`);
+}
+```
+
 Embedding vectors are calulated values uniquely identifying a given face and presented as array of 192 float values  
 
 They can be stored as normal arrays and reused as needed
 
-Simmilarity function calculates Eucilidean distance between all points in vector  
-
+Simmilarity function is based on Eucilidean distance between all points in vector  
+*Eucilidean distance is a square root of sum of squared distances between each point in (each value in 192-member array)*
