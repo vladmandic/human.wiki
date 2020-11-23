@@ -36,5 +36,12 @@ Embedding vectors are calulated values uniquely identifying a given face and pre
 
 They can be stored as normal arrays and reused as needed
 
-Simmilarity function is based on Eucilidean distance between all points in vector  
-*Eucilidean distance is a square root of sum of squared distances between each point in (each value in 192-member array)*
+Simmilarity function is based on *Eucilidean distance* between all points in vector  
+*Eucliean distance is limited case of Minkowski distance with order of 2*  
+*[Minkowski distance](https://en.wikipedia.org/wiki/Minkowski_distance) is a nth root of sum of nth powers of distances between each point in (each value in 192-member array)*  
+
+Changing `order` can make simmilarity matching more or less sensitive:
+
+```js
+  const distance = ((firstEmbedding.map((val, i) => (val - secondEmbedding[i])).reduce((dist, diff) => dist + (diff ** order), 0) ** (1 / order)));
+```
