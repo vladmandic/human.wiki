@@ -17,3 +17,15 @@ There are three pre-defined methods:
   - "*i give up*"
 - hand(): implements:
   - "*`<finger>` forward `<finger>` up*"
+
+Example output of `result.gesture`:
+```js
+[
+  {face: "0", gesture: "facing camera"}
+  {face: "0", gesture: "head down"}
+  {body: "0", gesture: "i give up"}
+  {body: "0", gesture: "leaning left"}
+  {hand: "0", gesture: "thumb forward middlefinger up"}
+]
+```
+Where number after gesture refers to number of person that detection belongs to in scenes with multiple people.

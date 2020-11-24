@@ -41,12 +41,13 @@ result = {
       emotion,     // <string> 'angry', 'discust', 'fear', 'happy', 'sad', 'surpise', 'neutral'
     }
   ],
-  gesture:         // object containing parsed gestures
-  {
-    face,          // <array of string>
-    body,          // <array of string>
-    hand,          // <array of string>
-  }
+  gesture:         // <array of objects object>
+  [
+    {
+      <gesture-type>: <person-number>,
+      gesture: <gesture-string>
+    }
+  ],
   performance = {  // performance data of last execution for each module measuredin miliseconds
                    // note that per-model performance data is not available in async execution mode
     backend,       // time to initialize tf backend, keeps longest value measured
