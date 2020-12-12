@@ -1,7 +1,7 @@
 
 # @vladmandic/human  
 
-Version: **0.9.15**  
+Version: **0.9.16**  
 Description: **Human: 3D Face Detection, Face Embedding & Recognition, Body Pose Tracking, Hand & Finger Tracking, Iris Analysis, Age & Gender & Emotion Prediction & Gesture Recognition**  
 
 Author: **Vladimir Mandic <mandic00@live.com>**  
@@ -9,6 +9,9 @@ License: **MIT** </LICENSE>
 Repository: **<git+https://github.com/vladmandic/human.git>**  
 
 ## Changelog
+
+### **0.9.16** 2020/12/12 mandic00@live.com
+- change default ports
 
 ### **0.9.15** 2020/12/11 mandic00@live.com
 - improved caching and warmup
