@@ -10,6 +10,9 @@ Repository: **<git+https://github.com/vladmandic/human.git>**
 
 ## Changelog
 
+### **HEAD -> main, origin/main, origin/HEAD** 2020/12/12 mandic00@live.com
+- added custom webgl backend
+
 ### **0.9.16** 2020/12/12 mandic00@live.com
 - change default ports
 
