@@ -1,7 +1,7 @@
 
 # @vladmandic/human  
 
-Version: **0.9.16**  
+Version: **0.9.17**  
 Description: **Human: 3D Face Detection, Face Embedding & Recognition, Body Pose Tracking, Hand & Finger Tracking, Iris Analysis, Age & Gender & Emotion Prediction & Gesture Recognition**  
 
 Author: **Vladimir Mandic <mandic00@live.com>**  
@@ -10,7 +10,10 @@ Repository: **<git+https://github.com/vladmandic/human.git>**
 
 ## Changelog
 
-### **HEAD -> main, origin/main, origin/HEAD** 2020/12/12 mandic00@live.com
+### **HEAD -> main, origin/main, origin/HEAD** 2020/12/16 mandic00@live.com
+- republish due to tfjs 2.8.0 issues
+
+### **0.9.17** 2020/12/15 mandic00@live.com
 - added custom webgl backend
 
 ### **0.9.16** 2020/12/12 mandic00@live.com
