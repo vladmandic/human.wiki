@@ -10,6 +10,9 @@ Repository: **<git+https://github.com/vladmandic/human.git>**
 
 ## Changelog
 
+### **HEAD -> main, origin/main, origin/HEAD** 2020/12/22 animethemegadget@gmail.com
+- option to return raw data (mesh, box) for facemesh / "preserve aspect ratio" fix from facemesh upstream
+
 ### **0.9.18** 2020/12/16 mandic00@live.com
 - add z axis scaling
 - major work on body module

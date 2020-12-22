@@ -10,7 +10,9 @@ result = {
     {
       confidence,  // <number>
       box,         // <array [x, y, width, height]>
+      rawBox,      // normalized values for box, only set if returnRawData is set
       mesh,        // <array of 3D points [x, y, z]> 468 base points & 10 iris points
+      rawMesh,      // normalized values for box, only set if returnRawData is set
       annotations, // <list of object { landmark: array of points }> 32 base annotated landmarks & 2 iris annotations
       iris,        // <number> relative distance of iris to camera, multiple by focal lenght to get actual distance
       age,         // <number> estimated age
