@@ -33,6 +33,5 @@
   - Human requires ES2018 support in browsers
 
 ## NodeJS
-- Minimum version 14.0 which is current LTS version
-- Support could be extended to 12.0 if required
+- Minimum version 12.0
 - WIP: Face models are not supported in NodeJS as TensorFlow/JS for Node (`tfjs-node`) does not implement required function
