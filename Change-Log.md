@@ -10,9 +10,10 @@ Repository: **<git+https://github.com/vladmandic/human.git>**
 
 ## Changelog
 
-### **0.9.19** 2020/12/23 mandic00@live.com
+### **HEAD -> main, origin/main, origin/HEAD** 2020/12/23 mandic00@live.com
 
-### **origin/main, origin/HEAD** 2020/12/22 mandic00@live.com
+### **0.9.19** 2020/12/23 mandic00@live.com
+- added rawbox and rawmesh
 - variable name changes, setting .rawcoords only if necessary
 - option to return raw data (mesh, box) for facemesh / "preserve aspect ratio" fix from facemesh upstream
 
