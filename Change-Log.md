@@ -10,9 +10,10 @@ Repository: **<git+https://github.com/vladmandic/human.git>**
 
 ## Changelog
 
-### **0.9.22** 2021/01/05 mandic00@live.com
+### **HEAD -> main, origin/main, origin/HEAD** 2021/01/05 mandic00@live.com
 
-### **origin/main, origin/HEAD** 2021/01/05 mandic00@live.com
+### **0.9.22** 2021/01/05 mandic00@live.com
+- remove iris coords if iris is disabled
 - web worker fix
 
 ### **0.9.21** 2021/01/03 mandic00@live.com
