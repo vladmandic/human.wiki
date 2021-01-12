@@ -10,10 +10,10 @@ Repository: **<git+https://github.com/vladmandic/human.git>**
 
 ## Changelog
 
+### **HEAD -> main, origin/main, origin/HEAD** 2021/01/12 mandic00@live.com
+
 ### **0.9.24** 2021/01/12 mandic00@live.com
 - work on blazepose
-
-### **origin/main, origin/HEAD** 2021/01/11 mandic00@live.com
 - full rebuild
 
 ### **0.9.23** 2021/01/11 mandic00@live.com
