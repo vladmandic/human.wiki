@@ -10,7 +10,8 @@ Repository: **<git+https://github.com/vladmandic/human.git>**
 
 ## Changelog
 
-### **HEAD -> main, origin/main, origin/HEAD** 2021/01/12 mandic00@live.com
+### **HEAD -> main, origin/main, origin/HEAD** 2021/01/13 mandic00@live.com
+- rebuild
 - code cleanup and enable minification
 - fix safari incopatibility
 
