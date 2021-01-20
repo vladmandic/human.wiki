@@ -1,7 +1,7 @@
 
 # @vladmandic/human  
 
-Version: **0.9.26**  
+Version: **0.10.1**  
 Description: **Human: AI-powered 3D Face Detection, Face Embedding & Recognition, Body Pose Tracking, Hand & Finger Tracking, Iris Analysis, Age & Gender & Emotion Prediction & Gesture Recognition**  
 
 Author: **Vladimir Mandic <mandic00@live.com>**  
@@ -10,10 +10,13 @@ Repository: **<git+https://github.com/vladmandic/human.git>**
 
 ## Changelog
 
+### **HEAD -> main, tag: v0.10.1** 2021/01/20 mandic00@live.com
+
+### **origin/main, origin/HEAD** 2021/01/18 mandic00@live.com
+
 ### **0.9.26** 2021/01/18 mandic00@live.com
 - fix face detection when mesh is disabled
-
-### **origin/main, origin/HEAD** 2021/01/15 mandic00@live.com
+- added minification notes
 - version bump
 
 ### **0.9.25** 2021/01/13 mandic00@live.com
