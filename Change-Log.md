@@ -10,10 +10,12 @@ Repository: **<git+https://github.com/vladmandic/human.git>**
 
 ## Changelog
 
-### **HEAD -> main, tag: v0.11.5** 2021/02/06 mandic00@live.com
+### **HEAD -> main, origin/main, origin/HEAD** 2021/02/06 mandic00@live.com
+
+### **tag: v0.11.5** 2021/02/06 mandic00@live.com
 - added faceboxes alternative model
 
-### **tag: v0.11.4, origin/main, origin/HEAD** 2021/02/06 mandic00@live.com
+### **tag: v0.11.4** 2021/02/06 mandic00@live.com
 
 ### **tag: v0.11.3** 2021/02/02 mandic00@live.com
 
