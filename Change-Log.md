@@ -1,7 +1,7 @@
 
 # @vladmandic/human  
 
-Version: **0.20.1**  
+Version: **0.20.2**  
 Description: **Human: AI-powered 3D Face Detection, Face Embedding & Recognition, Body Pose Tracking, Hand & Finger Tracking, Iris Analysis, Age & Gender & Emotion Prediction & Gesture Recognition**  
 
 Author: **Vladimir Mandic <mandic00@live.com>**  
@@ -10,11 +10,16 @@ Repository: **<git+https://github.com/vladmandic/human.git>**
 
 ## Changelog
 
-### **HEAD -> main, tag: v0.20.1** 2021/02/08 mandic00@live.com
+### **HEAD -> main, tag: v0.20.2** 2021/02/13 mandic00@live.com
+
+### **origin/main, origin/HEAD** 2021/02/08 mandic00@live.com
+- create codeql-analysis.yml
+- create security.md
+- add templates
+
+### **tag: v0.20.1** 2021/02/08 mandic00@live.com
 - menu fixes
 - convert to typescript
-
-### **origin/main, origin/HEAD** 2021/02/06 mandic00@live.com
 
 ### **tag: v0.11.5** 2021/02/06 mandic00@live.com
 - added faceboxes alternative model
