@@ -10,9 +10,10 @@ Repository: **<git+https://github.com/vladmandic/human.git>**
 
 ## Changelog
 
-### **HEAD -> main, tag: v0.20.2** 2021/02/13 mandic00@live.com
+### **HEAD -> main, origin/main, origin/HEAD** 2021/02/13 mandic00@live.com
 
-### **origin/main, origin/HEAD** 2021/02/08 mandic00@live.com
+### **tag: v0.20.2** 2021/02/13 mandic00@live.com
+- merge branch 'main' of https://github.com/vladmandic/human into main
 - create codeql-analysis.yml
 - create security.md
 - add templates

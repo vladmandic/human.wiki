@@ -4,7 +4,7 @@
 
 **Important**  
 
-*The packaged version of `Human` includes `TensorFlow/JS (TFJS) 3.0.0` library which can be accessed via `human.tf`*  
+*The packaged version of `Human` includes `TensorFlow/JS (TFJS) 3.1.0` library which can be accessed via `human.tf`*  
 
 *You should NOT manually load another instance of `tfjs` unless you're using specific `.nobudle` edition of `Human, 
 but if you do, be aware of possible version conflicts*  
