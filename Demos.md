@@ -65,10 +65,9 @@ Once SSL certificates have been provided (defalt test certificate or your own), 
 npm run dev
 ```  
 On first start, it will install all development dependencies required to rebuild `Human` library  
+Dev version of the library runs without code minification for easier debugging while production version is fully minified  
 
-By default, secure http2 web server will run on port `10031` 
-and unsecure http server will run on port `10030`  
-which is configurable in `server/dev.js:options.port`  
+By default, secure http2 web server will run on port `10031` and unsecure http server will run on port `10030` which is configurable in `server/dev.js:options.port`  
 
 ```log
 npm run dev

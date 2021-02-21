@@ -16,6 +16,7 @@ This will rebuild library itself (all variations) as well as demo
 
 Build process is written as JavaScript `server/build.js` which can be modified to change any build parameters  
 Build creates a custom `tfjs` bundle to optimize size and avoid unnecessary polyfills  
+Production version of the library is fully minified while dev version runs without code minification for easier debugging  
 
 Build is started by running `npm run build`
 
