@@ -10,14 +10,14 @@ Repository: **<git+https://github.com/vladmandic/human.git>**
 
 ## Changelog
 
-### **HEAD -> main, tag: v0.20.9** 2021/02/21 mandic00@live.com
+### **HEAD -> main, origin/main, origin/HEAD** 2021/02/21 mandic00@live.com
+
+### **tag: v0.20.9** 2021/02/21 mandic00@live.com
 - remove extra items
 - simmilarity fix
 
 ### **tag: v0.20.8** 2021/02/21 mandic00@live.com
 - embedding fix
-
-### **origin/main, origin/HEAD** 2021/02/21 mandic00@live.com
 
 ### **tag: v0.20.7** 2021/02/21 mandic00@live.com
 - build fix
