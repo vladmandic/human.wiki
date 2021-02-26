@@ -10,9 +10,11 @@ Repository: **<git+https://github.com/vladmandic/human.git>**
 
 ## Changelog
 
-### **HEAD -> main, tag: v0.30.1** 2021/02/25 mandic00@live.com
+### **HEAD -> main** 2021/02/26 mandic00@live.com
 
-### **update to tfjs 3.2.0** 2021/02/25 mandic00@live.com
+### **origin/main, origin/HEAD** 2021/02/26 5952964+meeki007@users.noreply.github.com
+
+### **tag: v0.30.1** 2021/02/25 mandic00@live.com
 
 ### **tag: v0.20.11** 2021/02/24 mandic00@live.com
 
