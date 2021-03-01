@@ -10,9 +10,9 @@ Repository: **<git+https://github.com/vladmandic/human.git>**
 
 ## Changelog
 
-### **HEAD -> main, tag: v0.30.3** 2021/02/28 mandic00@live.com
+### **HEAD -> main, origin/main, origin/HEAD** 2021/02/28 mandic00@live.com
 
-### **origin/main, origin/HEAD** 2021/02/28 mandic00@live.com
+### **tag: v0.30.3** 2021/02/28 mandic00@live.com
 - typo
 
 ### **tag: v0.30.2** 2021/02/26 mandic00@live.com
