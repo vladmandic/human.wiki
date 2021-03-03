@@ -1,4 +1,4 @@
-## Outputs
+# Outputs
 
 Result of `humand.detect()` is a single object that includes data for all enabled modules and all detected objects:
 
@@ -8,7 +8,9 @@ result = {
   face:            // <array of detected objects>
   [
     {
-      confidence,  // <number>
+      confidence,  // <number> returns faceConfidence if exists, otherwise boxConfidence
+      faceConfidence // <number> confidence in detection box after running mesh
+      boxConfidence  // <number> confidence in detection box before running mesh
       box,         // <array [x, y, width, height]>
       rawBox,      // normalized values for box, only set if returnRawData is set
       mesh,        // <array of 3D points [x, y, z]> 468 base points & 10 iris points

@@ -1,4 +1,4 @@
-## Performance
+# Performance
 
 Performance will vary depending on your hardware, but also on number of resolution of input video/image, enabled modules as well as their parameters  
 
@@ -6,7 +6,7 @@ For example, it can perform multiple face detections at 60+ FPS, but drops to ~2
 
 <br>
 
-### Performance per module on a **notebook** with nVidia GTX1050 GPU on a FullHD input:
+## Performance per module on a **notebook** with nVidia GTX1050 GPU on a FullHD input
 
 - Enabled all: 20 FPS
 - Image filters: 80 FPS (standalone)
@@ -20,7 +20,7 @@ For example, it can perform multiple face detections at 60+ FPS, but drops to ~2
 - Hand: 40 FPS (standalone)
 - Body: 50 FPS (standalone)
 
-### Performance per module on a **smartphone** with Snapdragon 855 on a FullHD input:
+## Performance per module on a **smartphone** with Snapdragon 855 on a FullHD input
 
 - Enabled all: 10 FPS
 - Image filters: 30 FPS (standalone)
@@ -37,4 +37,3 @@ For example, it can perform multiple face detections at 60+ FPS, but drops to ~2
 <br>
 
 For performance details, see output of `result.performance` object during after running inference  
-

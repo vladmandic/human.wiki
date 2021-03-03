@@ -1,4 +1,4 @@
-## Configuration 
+# Configuration
 
 Detailed configuration options are explained below, but they are best seen in the menus present in the `demo` application:  
 *note: some advanced configuration options are not exposed in the UI*  
@@ -10,12 +10,14 @@ Detailed configuration options are explained below, but they are best seen in th
 <br>
 
 Main configuration objects are:
+
 - **config.filter**: controls image pre-processing
 - **config.face**: controls face detection
 - **config.body**: controls body pose detection
 - **config.hand**: contros hand and finger detection
 
 With **config.face** having several subsections:
+
 - **config.face.mesh**: controls facial mesh and landscape detection
 - **config.face.iris**: controls iris detection
 - **config.face.age**: controls age prediction
@@ -30,7 +32,6 @@ Any property can be overriden by passing user object during `human.detect()`
 Note that user object and default configuration are merged using deep-merge, so you do not need to redefine entire configuration  
 
 All configuration details can be changed in real-time!  
-
 
 ```js
 config = {

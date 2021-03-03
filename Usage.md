@@ -1,4 +1,4 @@
-## Usage
+# Usage
 
 `Human` library does not require special initialization  
 All configuration is done in a single JSON object and all model weights are dynamically loaded upon their first usage  
@@ -45,9 +45,10 @@ Additionally, `Human` library exposes several objects and methods:
 <br>
 
 Note that when using `Human` library in `NodeJS`, you must load and parse the image *before* you pass it for detection and dispose it afterwards  
-Input format is `Tensor4D[1, width, height, 3]` of type `float32` 
+Input format is `Tensor4D[1, width, height, 3]` of type `float32`
 
 For example:
+
 ```js
   const imageFile = '../assets/sample1.jpg';
   const buffer = fs.readFileSync(imageFile);

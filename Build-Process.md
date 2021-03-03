@@ -1,4 +1,4 @@
-## Build Process
+# Build Process
 
 If you want to modify the library and perform a full rebuild:  
 

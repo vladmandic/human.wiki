@@ -1,10 +1,11 @@
-## Demos
+# Demos
 
 Demos are included in `/demo`:
 
 <br>
 
 **Browser**:
+
 - `index.html`: Full demo using Browser with ESM module, includes selectable backends and webworkers  
 
 *You can run browser demo either live from git pages, by serving demo folder from your web server or use  
@@ -12,7 +13,7 @@ included micro http2 server with source file monitoring and dynamic rebuild*
 
 <br>
 
-### Changing Demo Target
+## Changing Demo Target
 
 Demo in `demo/index.html` loads `dist/demo-browser-index.js` which is built from sources in `demo`, starting with `demo/browser`  
 This bundled version is needed since mobile browsers (e.g. Chrome on Android) do not support native modules loading yet  
@@ -21,10 +22,10 @@ If your target is desktop, alternatively you can load `demo/browser.js` directly
 
 <br>
 
-### Demo Options
+## Demo Options
 
 Demo implements several ways to use `Human` library,  
-all configurable in `browse.js:ui` configuration object and in the UI itself: 
+all configurable in `browse.js:ui` configuration object and in the UI itself:
 
 - `ui.buffered`: run detection and screen refresh in a sequence or as separate buffered functions
 - `ui.bufferedFPSTarget`: when using buffered execution this target fps for screen refresh
@@ -41,18 +42,20 @@ all configurable in `browse.js:ui` configuration object and in the UI itself:
 
 <br>
 
-### Dev Server
+## Dev Server
 
 To use dev server, you must have an SSL certificate since browsers enforce *https* for webcam access  
 
 You can use a provided ones self-signed certificate or configure your own  
 
 Self-signed test certificate was generated using:
+
 ```shell
 openssl req -x509 -newkey rsa:4096 -nodes -keyout https.key -out https.crt -days 365 -subj "/C=US/ST=Florida/L=Miami/O=@vladmandic"
 ```
 
 If you want to use your own certificate, edit `server/dev.js`:
+
 ```js
 const options = {
   key: fs.readFileSync('server/https.key'),
@@ -61,9 +64,11 @@ const options = {
 ```
 
 Once SSL certificates have been provided (defalt test certificate or your own), simply run  
+
 ```shell
 npm run dev
 ```  
+
 On first start, it will install all development dependencies required to rebuild `Human` library  
 Dev version of the library runs without code minification for easier debugging while production version is fully minified  
 
@@ -113,9 +118,11 @@ found 0 vulnerabilities
 2020-12-12 10:12:55 DATA:  GET/2.0 200 application/octet-stream 5502280 /models/handskeleton.bin ::ffff:192.168.0.200
 ...
 ```
+
 <br>
 
 **NodeJS**:
+
 - `node.js`: Demo using NodeJS with CommonJS module  
   This is a very simple demo as althought `Human` library is compatible with NodeJS execution  
   and is able to load images and models from local filesystem,  

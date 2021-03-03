@@ -1,4 +1,4 @@
-## Gesture Recognition
+# Gesture Recognition
 
 Gesture recognition is done by looking up coordinates of different detected landmarks  
 
@@ -21,6 +21,7 @@ There are three pre-defined methods:
   - "*`<finger>` forward `<finger>` up*"
 
 Example output of `result.gesture`:
+
 ```js
 [
   {face: "0", gesture: "facing camera"}
@@ -31,4 +32,5 @@ Example output of `result.gesture`:
   {hand: "0", gesture: "thumb forward middlefinger up"}
 ]
 ```
+
 Where number after gesture refers to number of person that detection belongs to in scenes with multiple people.

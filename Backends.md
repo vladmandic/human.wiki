@@ -1,10 +1,10 @@
-## Backends
+# Backends
 
 Human library includes pre-bundled `CPU`, `WASM` and `WebGL` backends, there is no need to load them externally.
 
 <br>
 
-### Notes:
+## Notes
 
 - CPU backend usage is not recommended for performance reasons  
   as TensorFlow implementation in JavaScript is by far the slowest
@@ -16,23 +16,26 @@ Human library includes pre-bundled `CPU`, `WASM` and `WebGL` backends, there is 
   - Reduce size of input image (e.g. webcam)  
     as WASM does not have optimized image extraction methods
 
-#### How to enable WASM SIMD support
+### How to enable WASM SIMD support
 
 Chrome:
+
 - Navigate to <chrome://flags>
 - `WebAssembly SIMD support` set to Enabled
 
 Edge:
+
 - Navigate to <chrome://flags>
 - `WebAssembly SIMD support` set to Enabled
 
 Firefox:
+
 - Navigate to <about:config>
 - `javascript.options.wasm_simd` set to True
 
 <br>
 
-### Known Issues:
+## Known Issues
 
 - **WASM** backend without SIMD has limited processing capabilities before it causes issues  
   To avoid issues, start `human` with most models disabled and if needed, enable them one by one as each initializes  
@@ -42,4 +45,3 @@ Firefox:
   - **NodeJS** backend is missing key operations and thus neither `Face` nor `Hand` models are currently supported
 
 <br>
-

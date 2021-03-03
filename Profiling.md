@@ -1,8 +1,9 @@
-## Profiling
+# Profiling
 
 If `config.profile` is enabled, call to `human.profile()` will return detailed profiling data from the last detect invokation.
 
 example:
+
 ```js
   result = {
     {age: {…}, gender: {…}, emotion: {…}}

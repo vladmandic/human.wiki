@@ -1,4 +1,4 @@
-## Face Feature Embedding and Simmilarity Compare
+# Face Feature Embedding and Simmilarity Compare
 
 <br>
 

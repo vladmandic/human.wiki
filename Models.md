@@ -1,4 +1,4 @@
-## List of all models included in Human library:
+# List of all models included in Human library
 
 <br>
 
@@ -24,7 +24,7 @@
 
 *Note: All model definitions JSON files are parsed for human readability*
 
-<br> 
+<br>
 
 ## Credits
 

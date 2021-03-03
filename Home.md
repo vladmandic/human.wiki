@@ -4,7 +4,7 @@
 
 <br>
 
-### Project pages:
+### Project pages
 
 - [**Live Demo**](https://vladmandic.github.io/human/demo/index.html)
 - [**Code Repository**](https://github.com/vladmandic/human)
@@ -12,7 +12,7 @@
 - [**Issues Tracker**](https://github.com/vladmandic/human/issues)
 - [**Change Log**](https://github.com/vladmandic/human/wiki/Change-Log)
 
-### Wiki pages:
+### Wiki pages
 
 - [**Home**](https://github.com/vladmandic/human/wiki)
 - [**Demos**](https://github.com/vladmandic/human/wiki/Demos)
@@ -23,7 +23,7 @@
 - [**Face Embedding and Recognition**](https://github.com/vladmandic/human/wiki/Embedding)
 - [**Gesture Recognition**](https://github.com/vladmandic/human/wiki/Gesture)
 
-### Additional notes:
+### Additional notes
 
 - [**Notes on Backends**](https://github.com/vladmandic/human/wiki/Backends)
 - [**Development Server**](https://github.com/vladmandic/human/wiki/Development-Server)
@@ -35,7 +35,8 @@
 
 <br>
 
-Compatible with *Browser*, *WebWorker* and *NodeJS* execution on both Windows and Linux    
+Compatible with *Browser*, *WebWorker* and *NodeJS* execution on both Windows and Linux
+
 - Browser/WebWorker: Compatible with *CPU*, *WebGL*, *WASM* and *WebGPU* backends  
 - NodeJS: Compatible with software *tfjs-node* and CUDA accelerated backends *tfjs-node-gpu*  
 - (and maybe with React-Native as it doesn't use any DOM objects)  
