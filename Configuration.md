@@ -138,8 +138,7 @@ config = {
 
     age: {
       enabled: true,
-      modelPath: '../models/age-ssrnet-imdb.json', // can be 'age-ssrnet-imdb' or 'age-ssrnet-wiki'
-                                                   // which determines training set for model
+      modelPath: '../models/age-ssrnet-imdb.json',
       inputSize: 64,         // fixed value
       skipFrames: 31,        // how many frames to go without re-running the detector
                              // only used for video inputs
@@ -148,7 +147,7 @@ config = {
     gender: {
       enabled: true,
       minConfidence: 0.1,    // threshold for discarding a prediction
-      modelPath: '../models/gender.json', // can be 'gender', 'gender-ssrnet-imdb' or 'gender-ssrnet-wiki'
+      modelPath: '../models/gender.json', // can be 'gender' or 'gender-ssrnet-imdb'
       inputSize: 64,         // fixed value
       skipFrames: 41,        // how many frames to go without re-running the detector
                              // only used for video inputs
@@ -159,7 +158,7 @@ config = {
       inputSize: 64,         // fixed value
       minConfidence: 0.2,    // threshold for discarding a prediction
       skipFrames: 21,        // how many frames to go without re-running the detector
-      modelPath: '../models/emotion-large.json', // can be 'mini', 'large'
+      modelPath: '../models/emotion.json',
     },
 
     embedding: {
@@ -169,7 +168,7 @@ config = {
     },
   },
 
-  body: {
+  posenet: {
     enabled: true,
     modelPath: '../models/posenet.json',
     inputSize: 257,          // fixed value
