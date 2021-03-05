@@ -1,6 +1,6 @@
 # @vladmandic/human  
 
-Version: **0.40.2**  
+Version: **0.40.3**  
 Description: **Human: AI-powered 3D Face Detection, Face Embedding & Recognition, Body Pose Tracking, Hand & Finger Tracking, Iris Analysis, Age & Gender & Emotion Prediction & Gesture Recognition**  
 
 Author: **Vladimir Mandic <mandic00@live.com>**  
@@ -10,6 +10,13 @@ Repository: **<git+https://github.com/vladmandic/human.git>**
 ## Changelog
 
 ### **HEAD -> main** 2021/03/05 mandic00@live.com
+
+- fix demo
+
+### **0.40.3** 2021/03/05 mandic00@live.com
+
+
+### **0.40.2** 2021/03/05 mandic00@live.com
 
 - added blazepose-upper
 
