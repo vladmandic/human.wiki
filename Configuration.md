@@ -168,18 +168,19 @@ config = {
     },
   },
 
-  posenet: {
+  body: {
     enabled: true,
-    modelPath: '../models/posenet.json',
-    inputSize: 257,          // fixed value
+    modelPath: '../models/posenet.json', // can be 'posenet', 'blazepose' or 'blazepose-upper'
+    inputSize: 257,          // fixed value, 257 for posenet and 256 for blazepose
     maxDetections: 10,       // maximum number of people detected in the input
                              // should be set to the minimum number for performance
+                             // only valid for posenet as blazepose only detects single pose
     scoreThreshold: 0.5,     // threshold for deciding when to remove boxes based on score
                              // in non-maximum suppression
+                             // only valid for posenet as blazepose only detects single pose
     nmsRadius: 20,           // radius for deciding points are too close in non-maximum suppression
-    outputStride: 16,        // size of block in which to run point detection, smaller value means higher resolution
-                             // defined by model itself, can be 8, 16, or 32
-    modelType: 'MobileNet',  // Human includes MobileNet version, but you can switch to ResNet
+                             // only valid for posenet as blazepose only detects single pose
+    modelType: 'posenet-mobilenet',  // can be 'posenet-mobilenet', 'posenet-resnet', 'blazepose'
   },
 
   hand: {

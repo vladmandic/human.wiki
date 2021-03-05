@@ -34,8 +34,9 @@ result = {
     {
       score,       // <number>, overal detection score, only used for 'posenet', not used for 'blazepose'
       keypoints,   // for 'posenet': <array of 2D landmarks [ score, landmark, position [x, y] ]> 17 annotated landmarks
-                   // for 'blazepose': <array of 2D landmarks [ score, landmark, position [x, y, z], presence ]> 39 annotated landmarks
-                   // presence denotes probability value in range 0..1 that the point is located within the frame
+                   // for 'blazepose': <array of 2D landmarks [ score, landmark, position [x, y, z], presence ]>
+                   //   39 annotated landmarks for full or 31 annotated landmarks for upper
+                   //   presence denotes probability value in range 0..1 that the point is located within the frame
     }
   ],
   hand:            // <array of detected objects>
