@@ -70,6 +70,7 @@ Style of drawing is configurable via `human.draw.options` object:
   drawPolygons: true,                   // draw polygons such as body and face mesh
   fillPolygons: true,                   // fill polygons in face mesh
   useDepth: true,                       // use z-axis value when available to determine color shade
+  useCurves: true,                      // draw polygons and boxes using smooth curves instead of lines
   bufferedOutput: false,                // experimental: buffer and interpolate results between frames
 ```
 

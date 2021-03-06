@@ -12,8 +12,9 @@ Repository: **<git+https://github.com/vladmandic/human.git>**
 ### **HEAD -> main** 2021/03/05 mandic00@live.com
 
 
-### **origin/main** 2021/03/05 mandic00@live.com
+### **0.40.5** 2021/03/05 mandic00@live.com
 
+- fix human.draw
 
 ### **0.40.4** 2021/03/05 mandic00@live.com
 
