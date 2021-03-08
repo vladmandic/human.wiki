@@ -97,6 +97,9 @@ config = {
     enabled: true,           // controls if specified modul is enabled
                              // face.enabled is required for all face models:
                              // detector, mesh, iris, age, gender, emotion
+                             // running detector only with mesh disabled is not recommended as detector prepares list of candidates
+                             // which are then validated and stabilized by mesh
+                             // running detetor-only produces fast but unreliable results with false positives
                              // (note: module is not loaded until it is required)
     detector: {
       modelPath: '../models/blazeface-back.json', // can be 'blazeface-front', 'blazeface-back' or 'faceboxes'

@@ -20,7 +20,8 @@ result = {
       age,         // <number> estimated age
       gender,      // <string> 'male', 'female'
       embedding,   // <array>[float] vector of 192 values used for face simmilarity compare
-      angle:       // 3d face rotation values in radians
+      angle:       // 3d face rotation values in radians in range of -pi/2 to pi/2 which is -90 to +90 degrees
+                   // value of 0 means center
         {
           roll,    // roll is face lean left/right
           yaw,     // yaw is face turn left/right
