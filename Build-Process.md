@@ -40,7 +40,7 @@ found 0 vulnerabilities
 2020-11-21 12:06:30 STATE:  Build for: browserBundle type: iife: { imports: 35, importBytes: 1933744, outputBytes: 1783188, outputFiles: 'dist/human.js' }
 2020-11-21 12:06:31 STATE:  Build for: browserBundle type: esm: { imports: 35, importBytes: 1933744, outputBytes: 1783877, outputFiles: 'dist/human.esm.js' }
 2020-11-21 12:06:32 STATE:  Build for: browserBundle type: demo: { imports: 5, importBytes: 1844123, outputBytes: 1830367, outputFiles: 'dist/demo-browser-index.js' }
-2020-11-21 12:06:32 STATE:  Change log updated: /home/vlado/dev/human/wiki/Change-Log.md
+2020-11-21 12:06:32 STATE:  Change log updated: /home/vlado/dev/human/CHANGELOG.md
 ```
 
 <br>

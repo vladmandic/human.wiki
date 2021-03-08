@@ -10,7 +10,7 @@
 - [**Code Repository**](https://github.com/vladmandic/human)
 - [**NPM Package**](https://www.npmjs.com/package/@vladmandic/human)
 - [**Issues Tracker**](https://github.com/vladmandic/human/issues)
-- [**Change Log**](https://github.com/vladmandic/human/wiki/Change-Log)
+- [**Change Log**](https://github.com/vladmandic/human/CHANGELOG.md)
 
 ### Wiki pages
 
