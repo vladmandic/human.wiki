@@ -21,8 +21,7 @@ There are multiple ways to use `Human` library, pick one that suits you:
 - `dist/human.node.js`: CommonJS format for NodeJS, optimized for usage with `tfjs-node`
 - `dist/human.node-gpu.js`: CommonJS format for NodeJS, optimized for usage with `tfjs-node-gpu`
 
-All versions include `sourcemap` *(.map)* and build `manifest` *(.json)*  
-While `Human` is in pre-release mode, all bundles are non-minified  
+All versions include `sourcemap` *(.map)*  
 
 Defaults:
 

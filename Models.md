@@ -15,14 +15,6 @@ Default models in Human library are:
 
 ## Notes
 
-**Face detection** can be switched from `BlazeFace` to `FaceBoxes` for use in NodeJS as `BlazeFace` is currently not supported in NodeJS  
-
-Note that `FaceMesh` requires `BlazeFace` as their execution is performed in a single pipeline  
-
-Additionally, there are two versions of `BlazeFace`: `back` optimized for detection of smaller faces and `front` optimized for detection of large faces
-
-<br>
-
 **Body detection** can be switched from `PoseNet` to `BlazePose` depending on the use case:
 
 - `PoseNet`: Works with multiple people in frame, works with only partial people  
@@ -30,8 +22,6 @@ Additionally, there are two versions of `BlazeFace`: `back` optimized for detect
 - `BlazePose`: Works with single person in frame and that person should be fully visibile  
   But if conditions are met, it returns far more details (39 vs 17 keypoints) and is far more accurate  
   Furthermore, it returns 3D approximation of each point instead of 2D
-- `BlazePose-Upper`: Works with single person in frame and that person should have upper body in frame
-  Good for use-case such as sitting in front of webcam. It returns 31 keypoints along with 3D approximations
 
 <br>
 
