@@ -26,12 +26,12 @@ or if you want to use promises
 Additionally, `Human` library exposes several objects and methods:
 
 ```js
-  human.config        // access to configuration object, normally set as parameter to detect()
-  human.defaults      // read-only view of default configuration object
-  human.models        // dynamically maintained list of object of any loaded models
+  human.version       // string containing version of human library
   human.tf            // instance of tfjs used by human
+  human.config        // access to configuration object, normally set as parameter to detect()
   human.state         // <string> describing current operation in progress
                       // progresses through: 'config', 'check', 'backend', 'load', 'run:<model>', 'idle'
+  human.sysinfo       // object containing current client platform and agent
   human.load(config)  // explicitly call load method that loads configured models
                       // if you want to pre-load them instead of on-demand loading during 'human.detect()'
   human.image(image, config?) // runs image processing without detection and returns canvas
@@ -40,6 +40,8 @@ Additionally, `Human` library exposes several objects and methods:
   human.simmilarity(embedding1, embedding2) // runs simmilarity calculation between two provided embedding vectors
                                             // vectors for source and target must be previously detected using
                                             // face.embedding module
+  human.models        // dynamically maintained list of object of any loaded models
+  human.classes       // dynamically maintained list of classes that perform detection on each model
 ```
 
 Plus additional helper functions inside `human.draw`:

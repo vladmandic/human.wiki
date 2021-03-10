@@ -1,6 +1,6 @@
 # Profiling
 
-If `config.profile` is enabled, call to `human.profile()` will return detailed profiling data from the last detect invokation.
+If `config.profile` is enabled, call to `human.profileData()` will return detailed profiling data from the last detect invokation.
 
 example:
 

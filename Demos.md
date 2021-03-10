@@ -194,4 +194,41 @@ found 0 vulnerabilities
 ...
 ```
 
+## Human as a Daemon
+
+If you want to run `Human` as a `systemd` service on `Linux`,  
+take a look at included sample `human.service` file and  
+modify NodeJS path in `ExecStart` and your working folder in `WorkingDirectory`
+
+```text
+[Unit]
+Description=human
+After=network.target network-online.target
+
+[Service]
+Type=simple
+Environment="NODE_ENV=production"
+ExecStart=/home/vlado/.nvm/versions/node/v15.7.0/bin/node server/serve.js
+WorkingDirectory=/home/vlado/dev/human
+StandardOutput=inherit
+StandardError=inherit
+Restart=always
+RestartSec=300
+User=vlado
+StandardOutput=null
+
+[Install]
+WantedBy=multi-user.target
+```
+
+To activate service:
+
+- copy the content to your `/etc/systemd/system` folder
+- reload service configuration: `sudo systemctl daemon-reload`
+- start service with: `sudo systemctl start human`
+- stop service with: `sudo systemctl stop human`
+- check status with: `sudo systemctl status human`
+- to run service on system startup: `sudo systemctl enable human`
+- to disable running service on system startup: `sudo systemctl disable human`
+
 <br>
