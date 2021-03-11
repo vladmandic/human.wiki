@@ -40,7 +40,7 @@ Default models in Human library are:
 | MediaPipe FaceMesh |  88K | facemesh.json | 2.9M | facemesh.bin | 118 |
 | MediaPipe Iris | 120K | iris.json | 2.5M | iris.bin | 191 |
 | Oarriaga Emotion |  18K | emotion.json | 802K | emotion.bin | 23 |
-| SSR-Net Age (IMDB) |  93K | age-ssrnet-imdb.json | 158K | age-ssrnet-imdb.bin | 158 |
+| SSR-Net Age (IMDB) |  93K | age.json | 158K | age.bin | 158 |
 | SSR-Net Gender (IMDB) |  92K | gender-ssrnet-imdb.json | 158K | gender-ssrnet-imdb.bin | 157 |
 | Oarriaga Gender |  30K | gender.json | 198K | gender.bin | 39 |
 | PoseNet |  47K | posenet.json | 4.8M | posenet.bin | 62 |

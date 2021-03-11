@@ -41,7 +41,7 @@ config = {
                              // when backend is set outside of Human library
   wasmPath: '../assets/',    // path for wasm binaries
                              // only used for backend: wasm
-  debug: false,              // print additional status messages to console
+  debug: true,               // print additional status messages to console
   async: true,               // execute enabled models in parallel
                              // this disables per-model performance data but
                              // slightly increases performance
@@ -97,28 +97,25 @@ config = {
     enabled: true,           // controls if specified modul is enabled
                              // face.enabled is required for all face models:
                              // detector, mesh, iris, age, gender, emotion
-                             // running detector only with mesh disabled is not recommended as detector prepares list of candidates
-                             // which are then validated and stabilized by mesh
-                             // running detetor-only produces fast but unreliable results with false positives
                              // (note: module is not loaded until it is required)
     detector: {
       modelPath: '../models/blazeface-back.json',
-      inputSize: 256,        // fixed value
-      rotation: false,       // use best-guess rotated face image or just box with rotation as-is
+      rotation: true,        // use best-guess rotated face image or just box with rotation as-is
                              // false means higher performance, but incorrect mesh mapping if face angle is above 20 degrees
+                             // this parameter is not valid in nodejs
       maxFaces: 10,          // maximum number of faces detected in the input
                              // should be set to the minimum number for performance
-      skipFrames: 11,        // how many frames to go without re-running the face bounding box detector
+      skipFrames: 21,        // how many frames to go without re-running the face bounding box detector
                              // only used for video inputs
                              // e.g., if model is running st 25 FPS, we can re-use existing bounding
                              // box for updated face analysis as the head probably hasn't moved much
                              // in short time (10 * 1/25 = 0.25 sec)
       skipInitial: false,    // if previous detection resulted in no faces detected,
                              // should skipFrames be reset immediately
-      minConfidence: 0.5,    // threshold for discarding a prediction
-      iouThreshold: 0.2,     // threshold for deciding whether boxes overlap too much in
+      minConfidence: 0.2,    // threshold for discarding a prediction
+      iouThreshold: 0.1,     // threshold for deciding whether boxes overlap too much in
                              // non-maximum suppression (0.1 means drop if overlap 10%)
-      scoreThreshold: 0.5,   // threshold for deciding when to remove boxes based on score
+      scoreThreshold: 0.2,   // threshold for deciding when to remove boxes based on score
                              // in non-maximum suppression,
                              // this is applied on detection objects only and before minConfidence
     },
@@ -126,19 +123,16 @@ config = {
     mesh: {
       enabled: true,
       modelPath: '../models/facemesh.json',
-      inputSize: 192,        // fixed value
     },
 
     iris: {
       enabled: true,
       modelPath: '../models/iris.json',
-      inputSize: 64,         // fixed value
     },
 
     age: {
       enabled: true,
-      modelPath: '../models/age-ssrnet-imdb.json',
-      inputSize: 64,         // fixed value
+      modelPath: '../models/age.json',
       skipFrames: 31,        // how many frames to go without re-running the detector
                              // only used for video inputs
     },
@@ -146,23 +140,20 @@ config = {
     gender: {
       enabled: true,
       minConfidence: 0.1,    // threshold for discarding a prediction
-      modelPath: '../models/gender.json', // can be 'gender' or 'gender-ssrnet-imdb'
-      inputSize: 64,         // fixed value
-      skipFrames: 41,        // how many frames to go without re-running the detector
+      modelPath: '../models/gender.json',
+      skipFrames: 32,        // how many frames to go without re-running the detector
                              // only used for video inputs
     },
 
     emotion: {
       enabled: true,
-      inputSize: 64,         // fixed value
-      minConfidence: 0.2,    // threshold for discarding a prediction
-      skipFrames: 21,        // how many frames to go without re-running the detector
+      minConfidence: 0.1,    // threshold for discarding a prediction
+      skipFrames: 33,        // how many frames to go without re-running the detector
       modelPath: '../models/emotion.json',
     },
 
     embedding: {
       enabled: false,
-      inputSize: 112,        // fixed value
       modelPath: '../models/mobilefacenet.json',
     },
   },
@@ -170,23 +161,20 @@ config = {
   body: {
     enabled: true,
     modelPath: '../models/posenet.json', // can be 'posenet' or 'blazepose'
-    inputSize: 257,          // fixed value, 257 for posenet and 256 for blazepose
     maxDetections: 10,       // maximum number of people detected in the input
                              // should be set to the minimum number for performance
                              // only valid for posenet as blazepose only detects single pose
-    scoreThreshold: 0.5,     // threshold for deciding when to remove boxes based on score
+    scoreThreshold: 0.3,     // threshold for deciding when to remove boxes based on score
                              // in non-maximum suppression
                              // only valid for posenet as blazepose only detects single pose
     nmsRadius: 20,           // radius for deciding points are too close in non-maximum suppression
                              // only valid for posenet as blazepose only detects single pose
-    modelType: 'posenet-mobilenet',  // can be 'posenet-mobilenet', 'posenet-resnet', 'blazepose'
   },
 
   hand: {
     enabled: true,
     rotation: false,         // use best-guess rotated hand image or just box with rotation as-is
                              // false means higher performance, but incorrect finger mapping if hand is inverted
-    inputSize: 256,          // fixed value
     skipFrames: 12,          // how many frames to go without re-running the hand bounding box detector
                              // only used for video inputs
                              // e.g., if model is running st 25 FPS, we can re-use existing bounding
@@ -209,7 +197,7 @@ config = {
       modelPath: '../models/handskeleton.json',
     },
   },
-};
+}
 ```
 
 <br>
