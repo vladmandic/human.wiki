@@ -11,21 +11,20 @@ result = {
       confidence,  // <number> returns faceConfidence if exists, otherwise boxConfidence
       faceConfidence // <number> confidence in detection box after running mesh
       boxConfidence  // <number> confidence in detection box before running mesh
-      box,         // <array [x, y, width, height]>
-      rawBox,      // normalized values for box
-      mesh,        // <array of 3D points [x, y, z]> 468 base points & 10 iris points
-      rawMesh,      // normalized values for box
+      box,         // <array [x, y, width, height]>, normalized to input image size
+      boxRaw,      // <array [x, y, width, height]>, normalized to range of 0..1
+      mesh,        // <array of 3D points [x, y, z]> 468 base points & 10 iris points, normalized to input impact size
+      meshRaw,     // <array of 3D points [x, y, z]> 468 base points & 10 iris points, normalized to range of 0..1
       annotations, // <list of object { landmark: array of points }> 32 base annotated landmarks & 2 iris annotations
       iris,        // <number> relative distance of iris to camera, multiple by focal lenght to get actual distance
       age,         // <number> estimated age
       gender,      // <string> 'male', 'female'
       embedding,   // <array>[float] vector of 192 values used for face simmilarity compare
-      angle:       // 3d face rotation values in radians in range of -pi/2 to pi/2 which is -90 to +90 degrees
-                   // value of 0 means center
+      angle:       // 3d face rotation values in radians in range of -pi/2 to pi/2 which is -90 to +90 degrees                 
         {
-          roll,    // roll is face lean left/right
-          yaw,     // yaw is face turn left/right
-          pitch,   // pitch is face move up/down
+          roll,    // roll is face lean left/right, value of 0 means center
+          yaw,     // yaw is face turn left/right, value of 0 means center
+          pitch,   // pitch is face move up/down, value of 0 means center
         }
       emotion:         // <array of emotions>
       [
@@ -34,6 +33,8 @@ result = {
           emotion,     // <string> 'angry', 'disgust', 'fear', 'happy', 'sad', 'surprise', 'neutral'
         }
       ],
+      tensor:      // if config.face.detector.return is set to true, detector will
+                   // return a raw tensor containing cropped image of a face
     }
   ],
   body:            // <array of detected objects>

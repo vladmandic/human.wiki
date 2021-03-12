@@ -11,6 +11,8 @@ Demos are included in `/demo`:
 *You can run browser demo either live from git pages, by serving demo folder from your web server or use  
 included micro http2 server with source file monitoring and dynamic rebuild*
 
+On notes on how to use built-in micro server, see notes on [**Development Server**](https://github.com/vladmandic/human/wiki/Development-Server)
+
 <br>
 
 ### Changing Demo Target
@@ -116,3 +118,14 @@ node demo/node.js
 2021-03-06 10:28:54 DATA:  Gesture: [ { body: 0, gesture: 'leaning right' }, [length]: 1 ]
 10:28:54.968 Human: Warmup full 621 ms
 ```
+
+<br><hr><br>
+
+## Face Recognition Demo
+
+`Human` contains an additional browser-based demo that enumerates number of images,  
+extracts all faces from them, processed them and then allows  
+for a selection of any face which sorts faces by simmilarity
+
+Demo is available in `demo/embedding.html` which uses `demo/embedding.js` as JavaSript module
+And can be hosted independently or accessed using built-in dev server

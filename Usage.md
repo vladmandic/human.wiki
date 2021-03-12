@@ -40,6 +40,7 @@ Additionally, `Human` library exposes several objects and methods:
   human.simmilarity(embedding1, embedding2) // runs simmilarity calculation between two provided embedding vectors
                                             // vectors for source and target must be previously detected using
                                             // face.embedding module
+  human.enhance(face) // returns enhanced tensor of a previously detected face that can be used for visualizations
   human.models        // dynamically maintained list of object of any loaded models
   human.classes       // dynamically maintained list of classes that perform detection on each model
 ```

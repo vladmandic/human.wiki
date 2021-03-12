@@ -11,7 +11,7 @@ Default models in Human library are:
 - **Gender Detection**: Oarriaga Gender
 - **Age Detection**: SSR-Net Age IMDB
 - **Body Analysis**: PoseNet
-- **Face Embedding**: Sirius-AI MobileFaceNet Embedding
+- **Face Embedding**: BecauseofAI MobileFace Embedding
 
 ## Notes
 
@@ -48,6 +48,7 @@ Default models in Human library are:
 | MediaPipe HandPose (HandDetect) | 126K | handdetect.json | 6.8M | handdetect.bin | 152 |
 | MediaPipe HandPose (HandSkeleton) | 127K | handskeleton.json | 5.3M | handskeleton.bin | 145 |
 | Sirius-AI MobileFaceNet | 125K | mobilefacenet.json | 5.0M | mobilefacenet.bin | 139 |
+| BecauseofAI MobileFace | 33K | mobileface.json | 2.1M | mobileface.bin | 75 |
 | FaceBoxes | 212K | faceboxes.json | 2.0M | faceboxes.bin | N/A |
 
 <br>
