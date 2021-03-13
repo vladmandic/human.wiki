@@ -26,7 +26,7 @@ result = {
           yaw,     // yaw is face turn left/right, value of 0 means center
           pitch,   // pitch is face move up/down, value of 0 means center
         }
-      emotion:         // <array of emotions>
+      emotion:     // <array of emotions> returns multiple possible emotions for a given face, each with probability
       [
         {
           score,       // <number> probabily of emotion
