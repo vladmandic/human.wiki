@@ -45,10 +45,5 @@ found 0 vulnerabilities
 
 <br>
 
-Project is written in `TypeScript` [4.3](https://www.typescriptlang.org/docs/handbook/intro.html) and conforming to `JavaScript` [ECMAScript version 2020](https://www.ecma-international.org/ecma-262/11.0/index.html)  
-Build target is `JavaScript` **EMCAScript version 2018**  
-
-<br>
-
 Only project depdendency is [@tensorflow/tfjs](https://github.com/tensorflow/tfjs)  
 Development dependencies are [eslint](https://github.com/eslint) used for code linting and [esbuild](https://github.com/evanw/esbuild) used for IIFE and ESM script bundling  

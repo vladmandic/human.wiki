@@ -5,13 +5,14 @@
 **Iris Analysis, Age & Gender & Emotion Prediction**  
 **& Gesture Recognition**
 
-<br>
+JavaScript module using TensorFlow/JS Machine Learning library  
 
-Native JavaScript module using TensorFlow/JS Machine Learning library  
-Compatible with *Browser*, *WebWorker* and *NodeJS* execution on both Windows and Linux
-
-- Browser/WebWorker: Compatible with *CPU*, *WebGL*, *WASM* and *WebGPU* backends  
-- NodeJS: Compatible with software *tfjs-node* and CUDA accelerated backends *tfjs-node-gpu*  
+- **Browser**:  
+  Compatible with *CPU*, *WebGL*, *WASM* backends  
+  Compatible with both desktop and mobile platforms  
+  Compatible with *WebWorker* execution
+- **NodeJS**:  
+  Compatible with both software *tfjs-node* and GPU accelerated backends *tfjs-node-gpu* using CUDA libraries  
 
 <br>
 
@@ -67,6 +68,12 @@ Note that alternative models are provided and can be enabled via configuration
 For example, `PoseNet` model can be switched for `BlazePose` model depending on the use case  
 
 For more info, see [**Configuration Details**](https://github.com/vladmandic/human/wiki/Configuration) and [**List of Models**](https://github.com/vladmandic/human/wiki/Models)
+
+<br><hr><br>
+
+`Human` library is written in `TypeScript` [4.3](https://www.typescriptlang.org/docs/handbook/intro.html)  
+Conforming to `JavaScript` [ECMAScript version 2020](https://www.ecma-international.org/ecma-262/11.0/index.html) standard  
+Build target is `JavaScript` **EMCAScript version 2018**  
 
 <br>
 
