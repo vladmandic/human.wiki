@@ -10,6 +10,8 @@ and calculate embedding vectors for both first and second image you want to comp
 To achieve quality results, it is also highly recommended to have `face.mesh` and `face.detection.rotation`  
 enabled as calculating feature vectors on non-quality inputs can lead to false results  
 
+Simmilarity match above 75% is considered good match while simmilarity match above 60% is considered best-guess  
+
 For example,
 
 ```js
@@ -92,7 +94,7 @@ To achieve optimal result, `Human` performs following operations on an image bef
 - Find precise face angle and again straighten face
 - Crop again with more narrow margins
 - Convert image to grayscale to avoid impact of different colorizations
-- Normalize brightness to common range for all images
+- Normalize brightness to full range for all images
 
 <br>
 
