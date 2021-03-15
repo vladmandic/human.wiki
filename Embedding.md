@@ -2,6 +2,19 @@
 
 <br>
 
+## Demo
+
+To see a demo of all all face embedding features, see `/demo/embedding.js`  
+It highlights functionality such as:
+
+- Loading images
+- Extracting faces from images
+- Calculating face embedding descriptors
+- Finding face simmilarity and sorting them by simmilarity
+- Finding best face match based on a known list of faces and printing matches
+
+<br>
+
 ## Usage
 
 To use face simmilaity compare feature, you must first enable `face.embedding` module  
@@ -55,11 +68,15 @@ of a face image that can be further visualized with
 
 <br>
 
-## Embedding Vectors
+## Face Descriptor
 
-Embedding vectors are calulated feature vector values uniquely identifying a given face and presented as array of 256 float values  
+Face descriptor or embedding vectors are calulated feature vector values uniquely identifying a given face and presented as array of 128 float values  
 
 They can be stored as normal arrays and reused as needed
+
+<br>
+
+## Face Simmilarity
 
 Simmilarity function is based on general *Minkowski distance* between all points in vector  
 *[Minkowski distance](https://en.wikipedia.org/wiki/Minkowski_distance) is a nth root of sum of nth powers of distances between each point (each value in 192-member array)*  
@@ -80,7 +97,46 @@ How simmilarity is calculated:
   const distance = ((firstEmbedding.map((val, i) => (val - secondEmbedding[i])).reduce((dist, diff) => dist + (diff ** order), 0) ** (1 / order)));
 ```
 
-*Once embedding values are calculated and stored, if you want to use stored embedding values without requiring `Human` library you can use above formula to calculate simmilarity on the fly.*
+*Once embedding values are calculated and stored, if you want to use stored embedding values without requiring `Human` library you can use above formula to calculate simmilarity on the fly*
+
+<br>
+
+## Face Recognition
+
+Once you run face embedding analysis, you can store results in an annotated form  
+to be used at the later time to find the best match for any given face
+
+Format of annotated database is:
+
+```js
+  const db = [
+    { name: 'person a', source: 'optional-tag', embedding: [...]}
+    { name: 'person b', source: 'optional-tag', embedding: [...]}
+    ...
+  ]
+```
+
+where embedding is a result received in `face.embedding` after running detection  
+
+Note that you can have multiple entries for the same person and best match will be used  
+
+To find the best match, simply use function while providing embedding descriptor to compare and pre-prepared database  
+Last parameter is optional and notes a minimal threshold for a match
+
+```js
+  const best = human.match(current.embedding, db, 0)
+  // return is object: { name: 'person a', simmilarity '0.99', source 'some-image-file' }
+```
+
+Database can be further stored in a JS or JSON file and retrieved when needed to have  
+a permanent database of faces that can be expanded over time to cover any number of known faces  
+For example, see `/demo/embedding.js`:
+
+```js
+  // download db with known faces
+  let res = await fetch('/demo/faces.json');
+  db = (res && res.ok) ? await res.json() : [];
+```
 
 <br>
 

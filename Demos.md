@@ -6,7 +6,8 @@ Demos are included in `/demo`:
 
 ## Browser
 
-- `index.html`: Full demo using Browser with ESM module, includes selectable backends and webworkers  
+- `index.html`: Full demo using Browser with ESM module,  
+  includes selectable backends and WebWorkers  
 
 *You can run browser demo either live from git pages, by serving demo folder from your web server or use  
 included micro http2 server with source file monitoring and dynamic rebuild*
@@ -41,6 +42,21 @@ all configurable in `browse.js:ui` configuration object and in the UI itself:
 - `ui.drawPoints`: draw each deteced point as point cloud
 - `ui.drawPolygons`: connect detected points with polygons
 - `ui.fillPolygons`: fill drawn polygons
+
+<br><hr><br>
+
+### Face Recognition Demo
+
+To see a demo of all all face embedding features,  
+see `demo/embedding.html` which uses `demo/embedding.js` as JavaSript module  
+
+It highlights functionality such as:
+
+- Loading images
+- Extracting faces from images
+- Calculating face embedding descriptors
+- Finding face simmilarity and sorting them by simmilarity
+- Finding best face match based on a known list of faces and printing matches
 
 <br><hr><br>
 
@@ -118,14 +134,3 @@ node demo/node.js
 2021-03-06 10:28:54 DATA:  Gesture: [ { body: 0, gesture: 'leaning right' }, [length]: 1 ]
 10:28:54.968 Human: Warmup full 621 ms
 ```
-
-<br><hr><br>
-
-## Face Recognition Demo
-
-`Human` contains an additional browser-based demo that enumerates number of images,  
-extracts all faces from them, processed them and then allows  
-for a selection of any face which sorts faces by simmilarity
-
-Demo is available in `demo/embedding.html` which uses `demo/embedding.js` as JavaSript module
-And can be hosted independently or accessed using built-in dev server

@@ -41,11 +41,28 @@ Additionally, `Human` library exposes several objects and methods:
                                             // vectors for source and target must be previously detected using
                                             // face.embedding module
   human.enhance(face) // returns enhanced tensor of a previously detected face that can be used for visualizations
+```
+
+Additional functions used for face recognition:  
+For details, see [embedding documentation](https://github.com/vladmandic/human/wiki/Embedding)
+
+
+```js
+  human.simmilarity(embedding1, embedding2) // runs simmilarity calculation between two provided embedding vectors
+                                            // vectors for source and target must be previously detected using
+                                            // face.embedding module
+  human.match(embedding, db, threshold)     // finds best match for current face in a provided list of faces
+  human.enhance(face) // returns enhanced tensor of a previously detected face that can be used for visualizations
+```
+
+Internal list of modules and objects used by current instance of `Human`:
+
+```js
   human.models        // dynamically maintained list of object of any loaded models
   human.classes       // dynamically maintained list of classes that perform detection on each model
 ```
 
-Plus additional helper functions inside `human.draw`:
+Additional helper functions inside `human.draw`:
 
 ```js
   human.draw.canvas(inCanvas, outCanvas)     // simply copies one canvas to another,  
