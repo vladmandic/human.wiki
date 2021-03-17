@@ -154,8 +154,8 @@ config = {
     },
 
     embedding: {
-      enabled: false,        // to improve accuracy of face embedding extraction it is recommended
-                             // to enable detector.rotation and mesh.enabled
+      enabled: false,        // to improve accuracy of face embedding extraction it is
+                             // highly recommended to enable detector.rotation and mesh.enabled
       modelPath: '../models/mobileface.json',
     },
   },
@@ -198,6 +198,16 @@ config = {
     skeleton: {
       modelPath: '../models/handskeleton.json',
     },
+  },
+
+  object: {
+    enabled: false,
+    modelPath: '../models/nanodet.json',
+    minConfidence: 0.15,     // threshold for discarding a prediction
+    iouThreshold: 0.25,      // threshold for deciding whether boxes overlap too much
+                             // in non-maximum suppression
+    maxResults: 10,          // maximum number of objects detected in the input
+    skipFrames: 13,          // how many frames to go without re-running the detector
   },
 };
 ```

@@ -12,6 +12,7 @@ Default models in Human library are:
 - **Age Detection**: SSR-Net Age IMDB
 - **Body Analysis**: PoseNet
 - **Face Embedding**: BecauseofAI MobileFace Embedding
+- **Object Detection**: NanoDet
 
 ## Notes
 
@@ -50,6 +51,7 @@ Default models in Human library are:
 | Sirius-AI MobileFaceNet | 125K | mobilefacenet.json | 5.0M | mobilefacenet.bin | 139 |
 | BecauseofAI MobileFace | 33K | mobileface.json | 2.1M | mobileface.bin | 75 |
 | FaceBoxes | 212K | faceboxes.json | 2.0M | faceboxes.bin | N/A |
+| NanoDet | 255K | nanodet.json | 1.9M | nanodet.bin | 524 |
 
 <br>
 

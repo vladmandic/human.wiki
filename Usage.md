@@ -70,6 +70,7 @@ Additional helper functions inside `human.draw`:
   human.draw.face(canvas, results.face)      // draw face detection results to canvas
   human.draw.body(canvas, results.body)      // draw body detection results to canvas
   human.draw.hand(canvas, result.hand)       // draw hand detection results to canvas
+  human.draw.object(canvas, result.object)   // draw object detection results to canvas
   human.draw.gesture(canvas, result.gesture) // draw detected gesture results to canvas
 ```
 

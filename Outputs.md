@@ -57,6 +57,18 @@ result = {
       annotations, // <array of 3D landmarks [ landmark: <array of points> ]> 5 annotated landmakrs
     }
   ],
+  object:          // <array of detected objects>
+  [
+    {
+      score,       // <number>
+      class,       // <number> class id based on coco labels
+      label,       // <string> class label based on coco labels
+      center,      // [<number>, <number>] x,y coordinates of the object center
+      box,         // [<number>, <number>, <number>, <number>] x1, y1, x2, y2 coordinates of the box around the detected object
+      centerRaw,   // same as center but normalized to range 0..1
+      boxRaw,      // same as box, but normalized to range 0..1
+    }
+  ],
   gesture:         // <array of objects object>
   [
     {
