@@ -1,5 +1,7 @@
 # Configuration
 
+[**Configuration Interface Specification**](https://vladmandic.github.io/human/typedoc/interfaces/config.html)
+
 Detailed configuration options are explained below, but they are best seen in the menus present in the `demo` application:  
 *note: some advanced configuration options are not exposed in the UI*  
 

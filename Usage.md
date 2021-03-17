@@ -4,6 +4,8 @@
 All configuration is done in a single JSON object and all model weights are dynamically loaded upon their first usage  
 (and only then, `Human` will not load weights that it doesn't need according to configuration).
 
+[**Full API Specification**](https://vladmandic.github.io/human/typedoc/classes/human.html)
+
 <br>
 
 There is only *ONE* method you need:

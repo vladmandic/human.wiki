@@ -1,5 +1,7 @@
 # Outputs
 
+[**Result Interface Specification**](https://vladmandic.github.io/human/typedoc/interfaces/result.html)
+
 Result of `humand.detect()` is a single object that includes data for all enabled modules and all detected objects:
 
 ```js
