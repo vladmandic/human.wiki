@@ -55,7 +55,7 @@ It highlights functionality such as:
 - Loading images
 - Extracting faces from images
 - Calculating face embedding descriptors
-- Finding face simmilarity and sorting them by simmilarity
+- Finding face similarity and sorting them by similarity
 - Finding best face match based on a known list of faces and printing matches
 
 <br><hr><br>

@@ -1,8 +1,6 @@
-# Face Feature Embedding and Simmilarity Compare
+# Face Feature Embedding and Similarity Compare
 
 <br>
-
-## Demo
 
 To see a demo of all all face embedding features, see `/demo/embedding.js`  
 It highlights functionality such as:
@@ -10,7 +8,7 @@ It highlights functionality such as:
 - Loading images
 - Extracting faces from images
 - Calculating face embedding descriptors
-- Finding face simmilarity and sorting them by simmilarity
+- Finding face similarity and sorting them by similarity
 - Finding best face match based on a known list of faces and printing matches
 
 <br>
@@ -23,7 +21,7 @@ and calculate embedding vectors for both first and second image you want to comp
 To achieve quality results, it is also highly recommended to have `face.mesh` and `face.detection.rotation`  
 enabled as calculating feature vectors on non-quality inputs can lead to false results  
 
-Simmilarity match above 75% is considered good match while simmilarity match above 60% is considered best-guess  
+Similarity match above 65% is considered good match while similarity match above 55% is considered best-guess  
 
 For example,
 
@@ -33,7 +31,8 @@ const myConfig = {
     enabled: true,
     detector: { rotation: true, return: true },
     mesh: { enabled: true },
-    embedding: { enabled: true },
+    description: { enabled: true },
+    // embedding: { enabled: true }, // alternative you can use embedding module instead of description
   },
 };
 
@@ -42,9 +41,9 @@ const human = new Human(myConfig);
 const firstResult = await human.detect(firstImage);
 const secondResult = await human.detect(secondImage);
 
-const simmilarity = human.simmilarity(firstResult.face[0].embedding, secondResult.face[0].embedding);
+const similarity = human.similarity(firstResult.face[0].embedding, secondResult.face[0].embedding);
 
-console.log(`faces are ${100 * simmilarity}% simmilar`);
+console.log(`faces are ${100 * similarity}% simmilar`);
 ```
 
 If the image or video frame have multiple faces and you want to match all of them, simply loop through all `results.face`
@@ -52,8 +51,8 @@ If the image or video frame have multiple faces and you want to match all of the
 ```js
 for (let i = 0; i < secondResult.face.length; i++) {
   const secondEmbedding = secondResult.face[i].embedding;
-  const simmilarity = human.simmilarity(firstEmbedding, secondEmbedding);
-  console.log(`face ${i} is ${100 * simmilarity}% simmilar`);
+  const similarity = human.similarity(firstEmbedding, secondEmbedding);
+  console.log(`face ${i} is ${100 * similarity}% simmilar`);
 }
 ```
 
@@ -76,28 +75,28 @@ They can be stored as normal arrays and reused as needed
 
 <br>
 
-## Face Simmilarity
+## Face Similarity
 
-Simmilarity function is based on general *Minkowski distance* between all points in vector  
+Similarity function is based on general *Minkowski distance* between all points in vector  
 *[Minkowski distance](https://en.wikipedia.org/wiki/Minkowski_distance) is a nth root of sum of nth powers of distances between each point (each value in 192-member array)*  
 
 *Default is Eucliean distance which is a limited case of Minkowski distance with order of 2*  
 
-Changing `order` can make simmilarity matching more or less sensitive (default order is 2nd order)  
+Changing `order` can make similarity matching more or less sensitive (default order is 2nd order)  
 For example, those will produce slighly different results:
 
 ```js
-  const simmilarity2ndOrder = human.simmilarity(firstEmbedding, secondEmbedding, 2);
-  const simmilarity3rdOrder = human.simmilarity(firstEmbedding, secondEmbedding, 3);
+  const similarity2ndOrder = human.similarity(firstEmbedding, secondEmbedding, 2);
+  const similarity3rdOrder = human.similarity(firstEmbedding, secondEmbedding, 3);
 ```
 
-How simmilarity is calculated:
+How similarity is calculated:
 
 ```js
   const distance = ((firstEmbedding.map((val, i) => (val - secondEmbedding[i])).reduce((dist, diff) => dist + (diff ** order), 0) ** (1 / order)));
 ```
 
-*Once embedding values are calculated and stored, if you want to use stored embedding values without requiring `Human` library you can use above formula to calculate simmilarity on the fly*
+*Once embedding values are calculated and stored, if you want to use stored embedding values without requiring `Human` library you can use above formula to calculate similarity on the fly*
 
 <br>
 
@@ -125,12 +124,12 @@ Last parameter is optional and notes a minimal threshold for a match
 
 ```js
   const best = human.match(current.embedding, db, 0)
-  // return is object: { name: 'person a', simmilarity '0.99', source 'some-image-file' }
+  // return is object: { name: 'person a', similarity '0.99', source 'some-image-file' }
 ```
 
 Database can be further stored in a JS or JSON file and retrieved when needed to have  
 a permanent database of faces that can be expanded over time to cover any number of known faces  
-For example, see `/demo/embedding.js`:
+For example, see `/demo/embedding.js` and example database `/demo/faces.json`:
 
 ```js
   // download db with known faces
@@ -158,6 +157,6 @@ To achieve optimal result, `Human` performs following operations on an image bef
 
 `Human` contains a demo that enumerates number of images,  
 extracts all faces from them, processed them and then allows  
-for a selection of any face which sorts faces by simmilarity
+for a selection of any face which sorts faces by similarity
 
 Demo is available in `demo/embedding.html` which uses `demo/embedding.js` as JavaSript module

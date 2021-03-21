@@ -7,11 +7,9 @@ Default models in Human library are:
 - **Face Detection**: MediaPipe BlazeFace-Back
 - **Face Mesh**: MediaPipe FaceMesh
 - **Face Iris Analysis**: MediaPipe Iris
+- **Face Description**: HSE FaceRes
 - **Emotion Detection**: Oarriaga Emotion
-- **Gender Detection**: Oarriaga Gender
-- **Age Detection**: SSR-Net Age IMDB
 - **Body Analysis**: PoseNet
-- **Face Embedding**: BecauseofAI MobileFace Embedding
 - **Object Detection**: NanoDet
 
 ## Notes
@@ -24,9 +22,11 @@ Default models in Human library are:
   But if conditions are met, it returns far more details (39 vs 17 keypoints) and is far more accurate  
   Furthermore, it returns 3D approximation of each point instead of 2D
 
-<br>
+**Face description** can be switched from default combined model `FaceRes` to individual models
 
-**Gender detection** can be switched from the default model to `SSR-Net` trained on IMDB dataset
+- `Gender Detection`: Oarriaga Gender
+- `Age Detection`: SSR-Net Age IMDB
+- `Face Embedding`: BecauseofAI MobileFace Embedding
 
 <br><hr><br>
 
@@ -52,6 +52,7 @@ Default models in Human library are:
 | BecauseofAI MobileFace | 33K | mobileface.json | 2.1M | mobileface.bin | 75 |
 | FaceBoxes | 212K | faceboxes.json | 2.0M | faceboxes.bin | N/A |
 | NanoDet | 255K | nanodet.json | 1.9M | nanodet.bin | 524 |
+| FaceRes | 70K | faceres.json | 6.7M | faceres.bin | 524 |
 
 <br>
 
@@ -64,6 +65,7 @@ Default models in Human library are:
 - Face Detection: [**MediaPipe BlazeFace**](https://drive.google.com/file/d/1f39lSzU5Oq-j_OXgS67KfN5wNsoeAZ4V/view)
 - Facial Spacial Geometry: [**MediaPipe FaceMesh**](https://drive.google.com/file/d/1VFC_wIpw4O7xBOiTgUldl79d9LA-LsnA/view)
 - Eye Iris Details: [**MediaPipe Iris**](https://drive.google.com/file/d/1bsWbokp9AklH2ANjCfmjqEzzxO1CNbMu/view)
+- Face Description: [**HSE-FaceRes**](https://github.com/HSE-asavchenko/HSE_FaceRec_tf)
 - Hand Detection & Skeleton: [**MediaPipe HandPose**](https://drive.google.com/file/d/1sv4sSb9BSNVZhLzxXJ0jBv9DqD-4jnAz/view)
 - Body Pose Detection: [**BlazePose**](https://drive.google.com/file/d/10IU-DRP2ioSNjKFdiGbmmQX81xAYj88s/view)
 - Body Pose Detection: [**PoseNet**](https://medium.com/tensorflow/real-time-human-pose-estimation-in-the-browser-with-tensorflow-js-7dd0bc881cd5)

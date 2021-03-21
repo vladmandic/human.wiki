@@ -25,7 +25,7 @@ With **config.face** having several subsections:
 - **config.face.age**: controls age prediction
 - **config.face.gender**: controls gender prediction
 - **config.face.emotion**: controls emotion prediction
-- **config.face.embedding**: controls generation of face embedding data used for face simmilarity checks
+- **config.face.embedding**: controls generation of face embedding data used for face similarity checks
 
 <br>
 
@@ -36,7 +36,7 @@ Note that user object and default configuration are merged using deep-merge, so 
 All configuration details can be changed in real-time!  
 
 ```js
-config = {
+const config: Config = {
   backend: 'webgl',          // select tfjs backend to use
                              // can be 'webgl', 'wasm', 'cpu', or 'humangl' which is a custom version of webgl
                              // leave as empty string to continue using default backend
@@ -133,18 +133,11 @@ config = {
       modelPath: '../models/iris.json',
     },
 
-    age: {
-      enabled: true,
-      modelPath: '../models/age.json',
+    description: {
+      enabled: true,         // to improve accuracy of face embedding extraction it is
+                             // recommended to enable detector.rotation and mesh.enabled
+      modelPath: '../models/faceres.json',
       skipFrames: 31,        // how many frames to go without re-running the detector
-                             // only used for video inputs
-    },
-
-    gender: {
-      enabled: true,
-      minConfidence: 0.1,    // threshold for discarding a prediction
-      modelPath: '../models/gender.json',
-      skipFrames: 32,        // how many frames to go without re-running the detector
                              // only used for video inputs
     },
 
@@ -155,9 +148,23 @@ config = {
       modelPath: '../models/emotion.json',
     },
 
+    age: {
+      enabled: false,        // obsolete, replaced by description module
+      modelPath: '../models/age.json',
+      skipFrames: 31,        // how many frames to go without re-running the detector
+                             // only used for video inputs
+    },
+
+    gender: {
+      enabled: false,        // obsolete, replaced by description module
+      minConfidence: 0.1,    // threshold for discarding a prediction
+      modelPath: '../models/gender.json',
+      skipFrames: 32,        // how many frames to go without re-running the detector
+                             // only used for video inputs
+    },
+
     embedding: {
-      enabled: false,        // to improve accuracy of face embedding extraction it is
-                             // highly recommended to enable detector.rotation and mesh.enabled
+      enabled: false,        // obsolete, replaced by description module
       modelPath: '../models/mobileface.json',
     },
   },

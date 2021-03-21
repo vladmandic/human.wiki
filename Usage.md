@@ -39,7 +39,7 @@ Additionally, `Human` library exposes several objects and methods:
   human.image(image, config?) // runs image processing without detection and returns canvas
   human.warmup(config, image? // warms up human library for faster initial execution after loading
                               // if image is not provided, it will generate internal sample
-  human.simmilarity(embedding1, embedding2) // runs simmilarity calculation between two provided embedding vectors
+  human.similarity(embedding1, embedding2) // runs similarity calculation between two provided embedding vectors
                                             // vectors for source and target must be previously detected using
                                             // face.embedding module
   human.enhance(face) // returns enhanced tensor of a previously detected face that can be used for visualizations
@@ -50,7 +50,7 @@ For details, see [embedding documentation](https://github.com/vladmandic/human/w
 
 
 ```js
-  human.simmilarity(embedding1, embedding2) // runs simmilarity calculation between two provided embedding vectors
+  human.similarity(embedding1, embedding2) // runs similarity calculation between two provided embedding vectors
                                             // vectors for source and target must be previously detected using
                                             // face.embedding module
   human.match(embedding, db, threshold)     // finds best match for current face in a provided list of faces
