@@ -2,7 +2,7 @@
 
 <br>
 
-To see a demo of all all face embedding features, see `/demo/embedding.js`  
+To see a demo of all all face embedding features, see `/demo/facematch.js`  
 It highlights functionality such as:
 
 - Loading images
@@ -129,7 +129,7 @@ Last parameter is optional and notes a minimal threshold for a match
 
 Database can be further stored in a JS or JSON file and retrieved when needed to have  
 a permanent database of faces that can be expanded over time to cover any number of known faces  
-For example, see `/demo/embedding.js` and example database `/demo/faces.json`:
+For example, see `/demo/facematch.js` and example database `/demo/faces.json`:
 
 ```js
   // download db with known faces
@@ -159,4 +159,4 @@ To achieve optimal result, `Human` performs following operations on an image bef
 extracts all faces from them, processed them and then allows  
 for a selection of any face which sorts faces by similarity
 
-Demo is available in `demo/embedding.html` which uses `demo/embedding.js` as JavaSript module
+Demo is available in `demo/facematch.html` which uses `demo/facematch.js` as JavaSript module

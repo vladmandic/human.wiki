@@ -47,8 +47,8 @@ all configurable in `browse.js:ui` configuration object and in the UI itself:
 
 ### Face Recognition Demo
 
-To see a demo of all all face embedding features,  
-see `demo/embedding.html` which uses `demo/embedding.js` as JavaSript module  
+To see a demo of all all face description & embedding features,  
+see `demo/facematch.html` which uses `demo/facematch.js` as JavaSript module  
 
 It highlights functionality such as:
 
