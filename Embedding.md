@@ -129,11 +129,11 @@ Last parameter is optional and notes a minimal threshold for a match
 
 Database can be further stored in a JS or JSON file and retrieved when needed to have  
 a permanent database of faces that can be expanded over time to cover any number of known faces  
-For example, see `/demo/facematch.js` and example database `/demo/faces.json`:
+For example, see `/demo/facematch.js` and example database `/demo/facematch-faces.json`:
 
 ```js
   // download db with known faces
-  let res = await fetch('/demo/faces.json');
+  let res = await fetch('/demo/facematch-faces.json');
   db = (res && res.ok) ? await res.json() : [];
 ```
 
