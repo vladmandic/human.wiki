@@ -69,7 +69,7 @@ of a face image that can be further visualized with
 
 ## Face Descriptor
 
-Face descriptor or embedding vectors are calulated feature vector values uniquely identifying a given face and presented as array of 128 float values  
+Face descriptor or embedding vectors are calulated feature vector values uniquely identifying a given face and presented as array of float values  
 
 They can be stored as normal arrays and reused as needed
 
