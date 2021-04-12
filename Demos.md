@@ -16,12 +16,20 @@ On notes on how to use built-in micro server, see notes on [**Development Server
 
 <br>
 
-### Changing Demo Target
+### Demo Inputs
 
-Demo in `demo/index.html` loads `dist/demo-browser-index.js` which is built from sources in `demo`, starting with `demo/browser`  
-This bundled version is needed since mobile browsers (e.g. Chrome on Android) do not support native modules loading yet  
+Demo is in `demo/index.html` loads `demo/index.js`  
 
-If your target is desktop, alternatively you can load `demo/browser.js` directly and skip requirement to rebuild demo from sources every time  
+Demo can process:
+
+- Sample images
+- WebCam input
+- WebRTC input
+
+Note that WebRTC connection requires a WebRTC server that provides a compatible media track such as H.264 video track  
+For such a WebRTC server implementation see <https://github.com/vladmandic/stream-rtsp> project  
+that implements a connection to IP Security camera using RTSP protocol and transcodes it to WebRTC  
+ready to be consumed by a client such as `Human`
 
 <br>
 
@@ -30,18 +38,51 @@ If your target is desktop, alternatively you can load `demo/browser.js` directly
 Demo implements several ways to use `Human` library,  
 all configurable in `browse.js:ui` configuration object and in the UI itself:
 
-- `ui.buffered`: run detection and screen refresh in a sequence or as separate buffered functions
-- `ui.bufferedFPSTarget`: when using buffered execution this target fps for screen refresh
-- `ui.useWorker`: run processing in main thread or dedicated web worker thread
-- `ui.crop`: resize camera input to fit screen or run at native resolution
-- `ui.facing`: use front or back camera if device has multiple cameras
-- `ui.modelsPreload`: pre-load all enabled models on page load
-- `ui.modelsWarmup`: warmup all loaded models on page load
-- `ui.useDepth`: draw points and polygons with different shade depending on detected Z-axis depth
-- `ui.drawBoxes`: draw bounding boxes around detected objects (e.g. face)
-- `ui.drawPoints`: draw each deteced point as point cloud
-- `ui.drawPolygons`: connect detected points with polygons
-- `ui.fillPolygons`: fill drawn polygons
+```js
+const ui = {
+  crop: true, // video mode crop to size or leave full frame
+  columns: 2, // when processing sample images create this many columns
+  facing: true, // camera facing front or back
+  useWorker: false, // use web workers for processing
+  worker: 'index-worker.js',
+  samples: ['../assets/sample6.jpg', '../assets/sample1.jpg', '../assets/sample4.jpg', '../assets/sample5.jpg', '../assets/sample3.jpg', '../assets/sample2.jpg'],
+  compare: '../assets/sample-me.jpg',
+  useWebRTC: false, // use webrtc as camera source instead of local webcam
+  webRTCServer: 'http://localhost:8002',
+  webRTCStream: 'reowhite',
+  console: true, // log messages to browser console
+  maxFPSframes: 10, // keep fps history for how many frames
+  modelsPreload: true, // preload human models on startup
+  modelsWarmup: true, // warmup human models on startup
+  busy: false, // internal camera busy flag
+  buffered: true, // should output be buffered between frames
+  bench: true, // show gl fps benchmark window
+};
+```
+
+Additionally, some parameters are held inside `Human` instance:
+
+```ts
+human.draw.drawOptions = {
+  color: <string>'rgba(173, 216, 230, 0.3)', // 'lightblue' with light alpha channel
+  labelColor: <string>'rgba(173, 216, 230, 1)', // 'lightblue' with dark alpha channel
+  shadowColor: <string>'black',
+  font: <string>'small-caps 16px "Segoe UI"',
+  lineHeight: <number>20,
+  lineWidth: <number>6,
+  pointSize: <number>2,
+  roundRect: <number>28,
+  drawPoints: <Boolean>false,
+  drawLabels: <Boolean>true,
+  drawBoxes: <Boolean>true,
+  drawPolygons: <Boolean>true,
+  fillPolygons: <Boolean>false,
+  useDepth: <Boolean>true,
+  useCurves: <Boolean>false,
+  bufferedOutput: <Boolean>false,
+  useRawBoxes: <Boolean>false,
+};
+```
 
 Demo app can use URL parameters to override configuration values  
 For example:
@@ -52,13 +93,13 @@ For example:
 
 <br><hr><br>
 
-### Face 3D Rendering using OpenGL
+## Face 3D Rendering using OpenGL
 
 `face3d.html`: Demo that uses `Three.js` for 3D OpenGL rendering of a detected face
 
 <br><hr><br>
 
-### Face Recognition Demo
+## Face Recognition Demo
 
 `demo/facematch.html`: Demo that uses all face description and embedding features to  
 detect, extract and identify all faces plus calculate simmilarity between them
@@ -73,7 +114,7 @@ It highlights functionality such as:
 
 <br><hr><br>
 
-## NodeJS
+## NodeJS Demo
 
 - `node.js`: Demo using NodeJS with CommonJS module  
   Simple demo that can process any input image
