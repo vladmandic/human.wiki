@@ -63,7 +63,7 @@ const ui = {
 Additionally, some parameters are held inside `Human` instance:
 
 ```ts
-human.draw.drawOptions = {
+human.draw.options = {
   color: <string>'rgba(173, 216, 230, 0.3)', // 'lightblue' with light alpha channel
   labelColor: <string>'rgba(173, 216, 230, 1)', // 'lightblue' with dark alpha channel
   shadowColor: <string>'black',
