@@ -124,7 +124,7 @@ node demo/node.js
 ```
 
 ```json
-10:28:53.444 Human: version: 0.40.5 TensorFlow/JS version: 3.2.0
+10:28:53.444 Human: version: 0.40.5 TensorFlow/JS version: 3.4.0
 10:28:53.445 Human: platform: linux x64
 10:28:53.445 Human: agent: NodeJS v15.7.0
 10:28:53.445 Human: setting backend: tensorflow
