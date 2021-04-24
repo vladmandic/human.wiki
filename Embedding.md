@@ -15,7 +15,7 @@ It highlights functionality such as:
 
 ## Usage
 
-To use face simmilaity compare feature, you must first enable `face.embedding` module  
+To use face simmilaity compare feature, you must first enable `face.description` module  
 and calculate embedding vectors for both first and second image you want to compare  
 
 To achieve quality results, it is also highly recommended to have `face.mesh` and `face.detection.rotation`  
@@ -32,7 +32,6 @@ const myConfig = {
     detector: { rotation: true, return: true },
     mesh: { enabled: true },
     description: { enabled: true },
-    // embedding: { enabled: true }, // alternative you can use embedding module instead of description
   },
 };
 

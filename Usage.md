@@ -25,7 +25,7 @@ or if you want to use promises
   })
 ```
 
-Additionally, `Human` library exposes several objects and methods:
+`Human` library exposes several additional objects and methods:
 
 ```js
   human.version       // string containing version of human library
@@ -39,20 +39,15 @@ Additionally, `Human` library exposes several objects and methods:
   human.image(image, config?) // runs image processing without detection and returns canvas
   human.warmup(config, image? // warms up human library for faster initial execution after loading
                               // if image is not provided, it will generate internal sample
-  human.similarity(embedding1, embedding2) // runs similarity calculation between two provided embedding vectors
-                                            // vectors for source and target must be previously detected using
-                                            // face.embedding module
-  human.enhance(face) // returns enhanced tensor of a previously detected face that can be used for visualizations
 ```
 
 Additional functions used for face recognition:  
 For details, see [embedding documentation](https://github.com/vladmandic/human/wiki/Embedding)
 
-
 ```js
   human.similarity(embedding1, embedding2) // runs similarity calculation between two provided embedding vectors
                                             // vectors for source and target must be previously detected using
-                                            // face.embedding module
+                                            // face.description module
   human.match(embedding, db, threshold)     // finds best match for current face in a provided list of faces
   human.enhance(face) // returns enhanced tensor of a previously detected face that can be used for visualizations
 ```
