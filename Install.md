@@ -163,7 +163,7 @@ For example:
 
 ```js
 const config = {
-  body: { enabled: true, modelPath: 'file://models/posenet/model.json' },
+  body: { enabled: true, modelPath: 'file://models.json' },
 }
 ```
 
