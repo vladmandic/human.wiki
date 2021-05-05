@@ -9,7 +9,7 @@ Default models in Human library are:
 - **Face Iris Analysis**: MediaPipe Iris
 - **Face Description**: HSE FaceRes
 - **Emotion Detection**: Oarriaga Emotion
-- **Body Analysis**: PoseNet (AtomicBits version)
+- **Body Analysis**: PoseNet (AtomicBits version MNv2-075-16)
 - **Hand Analysis**: MediaPipe Hands
 - **Object Detection**: NanoDet
 
