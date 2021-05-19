@@ -11,7 +11,7 @@ Default models in Human library are:
 - **Emotion Detection**: Oarriaga Emotion
 - **Body Analysis**: PoseNet (AtomicBits version MNv2-075-16)
 - **Hand Analysis**: MediaPipe Hands
-- **Object Detection**: NanoDet
+- **Object Detection**: MobileNet-v3 with CenterNet
 
 ## Notes
 
@@ -52,7 +52,8 @@ Default models in Human library are:
 | Sirius-AI MobileFaceNet | 125K | mobilefacenet.json | 5.0M | mobilefacenet.bin | 139 |
 | BecauseofAI MobileFace | 33K | mobileface.json | 2.1M | mobileface.bin | 75 |
 | FaceBoxes | 212K | faceboxes.json | 2.0M | faceboxes.bin | N/A |
-| NanoDet | 255K | nanodet.json | 1.9M | nanodet.bin | 524 |
+| NanoDet | 255K | nanodet.json | 7.3M | nanodet.bin | 229 |
+| MB3-CenterNet | 197K | nanodet.json | 1.9M | nanodet.bin | 267 |
 | FaceRes | 70K | faceres.json | 6.7M | faceres.bin | 524 |
 
 <br>
@@ -74,6 +75,7 @@ Default models in Human library are:
 - Emotion Prediction: [**Oarriaga**](https://github.com/oarriaga/face_classification)
 - Face Embedding: [**BecauseofAI MobileFace**](https://github.com/becauseofAI/MobileFace)
 - ObjectDetection: [**NanoDet**](https://github.com/RangiLyu/nanodet)
+- ObjectDetection: [**MB3-CenterNet**](https://github.com/610265158/mobilenetv3_centernet)
 - Image Filters: [**WebGLImageFilter**](https://github.com/phoboslab/WebGLImageFilter)
 - Pinto Model Zoo: [**Pinto**](https://github.com/PINTO0309/PINTO_model_zoo)
 
