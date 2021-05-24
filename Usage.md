@@ -62,6 +62,9 @@ Internal list of modules and objects used by current instance of `Human`:
 Additional helper functions inside `human.draw`:
 
 ```js
+  human.draw.all(canvas, result)             // interpolates results for smoother operations
+                                             // and triggers each individual draw operation
+  human.draw.person(canvas, result)          // triggers unified person analysis and draws bounding box
   human.draw.canvas(inCanvas, outCanvas)     // simply copies one canvas to another,  
                                              // can be used to draw results.canvas to user canvas on page
   human.draw.face(canvas, results.face)      // draw face detection results to canvas

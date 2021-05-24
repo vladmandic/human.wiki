@@ -82,12 +82,12 @@ result = {
   ],
   gesture:         // <array of objects object>
   [
-    {
-      <gesture-type>: <person-number>,
-      gesture:        <gesture-string>
+    gesture-type: { // type of a gesture, can be face, iris, body, hand
+      id,          // <number>
+      gesture,     // <string>
     }
   ],
-  performance = {  // performance data of last execution for each module measuredin miliseconds
+  performance: {  // performance data of last execution for each module measuredin miliseconds
                    // note that per-model performance data is not available in async execution mode
     frames,        // total number of frames processed
     cached,        // total number of frames where some cached values were used
@@ -102,6 +102,18 @@ result = {
     emotion,       // model time
     change,        // frame change detection time
     total,         // end to end time
-  }
+  },
+  persons:         // virtual object that is calculated on-demand by reading it
+                   // it unifies face, body, hands and gestures belonging to a same person under single object
+  [
+    id,            // <number>
+    face,          // face object
+    body,          // body object if found
+    hands: {
+      left,        // left hand object if found
+      right,       // right hand object if found
+    }
+    gestures: []   // array of gestures
+  ]
 }
 ```
