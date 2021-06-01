@@ -1,20 +1,29 @@
 # Outputs
 
-[**Result Interface Specification**](https://vladmandic.github.io/human/typedoc/interfaces/result.html)
+Result of `humand.detect()` method is a single object that includes data for all enabled modules and all detected objects  
+`Result` object also includes `persons` getter which when invokes sorts results according to person that particular body part belongs to  
+`Result` object can also be generated as smoothened time-based interpolation from last known `Result` using `human.next()` method
 
-Result of `humand.detect()` is a single object that includes data for all enabled modules and all detected objects:
+
+- [**Result Interface Specification**](https://vladmandic.github.io/human/typedoc/interfaces/result.html)  
+- [**Sample Result JSON**](../assets/sample-result.json)
+- [**Sample Persons JSON**](../assets/sample-persons.json)
+
+<br>
+
+Simplified documentation of `Result` object type:
 
 ```js
-result = {
+result: Result = {
   timestamp:       // timestamp in miliseconds when detection occured
   canvas:          // optional processed canvas
   face:            // <array of detected objects>
   [
     {
       id,          // <number> face id number
-      confidence,  // <number> returns faceConfidence if exists, otherwise boxConfidence
-      faceConfidence // <number> confidence in detection box after running mesh
-      boxConfidence  // <number> confidence in detection box before running mesh
+      score,       // <number> overall detection score returns faceScore if exists, otherwise boxScore
+      faceScore    // <number> confidence score in detection box after running mesh
+      boxScore     // <number> confidence score in detection box before running mesh
       box,         // <array [x, y, width, height]>, clamped and normalized to input image size
       boxRaw,      // <array [x, y, width, height]>, unclamped and normalized to range of 0..1
       mesh,        // <array of 3D points [x, y, z]> 468 base points & 10 iris points, normalized to input impact size
@@ -22,7 +31,7 @@ result = {
       annotations, // <list of object { landmark: array of points }> 32 base annotated landmarks & 2 iris annotations
       age,         // <number> estimated age
       gender,      // <string> 'male', 'female'
-      genderConfidence  // <number> confidence in gender detection
+      genderScore  // <number> confidence score in gender detection
       embedding,   // <array>[float] vector of number values used for face similarity compare
       iris,        // <number> relative distance of iris to camera, multiple by focal lenght to get actual distance
       emotion:     // <array of emotions> returns multiple possible emotions for a given face, each with probability
@@ -68,10 +77,10 @@ result = {
   [
     {
       id,          // hand id number
-      confidence,  // <number>,
+      score,       // <number>, overal detection confidence score
       box,         // <array [x, y, width, height]>, clamped and normalized to input image size
       boxRaw,      // <array [x, y, width, height]>, unclamped and normalized to range of 0..1
-      landmarks,   // <array of 3D points [x, y,z]> 21 points
+      keypoints,   // <array of 3D points [x, y, z]> 21 points
       annotations, // <array of 3D landmarks [ landmark: <array of points> ]> 5 annotated landmakrs
     }
   ],
