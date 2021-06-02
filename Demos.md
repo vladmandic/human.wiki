@@ -260,8 +260,8 @@ node node-multiprocess.js
 2021-06-01 08:54:21 INFO:  Latency: worker initializtion:  1348 message round trip: 0
 2021-06-01 08:54:21 DATA:  Worker received message: 130370 { test: true }
 2021-06-01 08:54:21 STATE: Main: dispatching to worker: 130362
-2021-06-01 08:54:21 DATA:  Worker received message: 130362 { image: 'assets/human-sample-face.jpg' }
-2021-06-01 08:54:21 DATA:  Worker received message: 130370 { image: 'assets/human-sample-body.jpg' }
+2021-06-01 08:54:21 DATA:  Worker received message: 130362 { image: 'samples/ai-face.jpg' }
+2021-06-01 08:54:21 DATA:  Worker received message: 130370 { image: 'samples/ai-body.jpg' }
 2021-06-01 08:54:21 STATE: Main: dispatching to worker: 130369
 2021-06-01 08:54:21 STATE: Main: dispatching to worker: 130363
 2021-06-01 08:54:21 DATA:  Worker received message: 130369 { image: 'assets/human-sample-upper.jpg' }
