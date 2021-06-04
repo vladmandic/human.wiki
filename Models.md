@@ -72,6 +72,8 @@ but can be switched on-the-fly due to standardized output implementation
 | MediaPipe BlazeFace (Back) |  78K | blazeface-back.json | 527K | blazeface-back.bin | 112 |
 | MediaPipe FaceMesh |  88K | facemesh.json | 2.9M | facemesh.bin | 118 |
 | MediaPipe Iris | 120K | iris.json | 2.5M | iris.bin | 191 |
+| MediaPipe Meet | 94K | meet.json | 364K | meet.bin | 163 |
+| MediaPipe Selfie | 82K | selfie.json | 208M | selfie.bin | 136 |
 | Oarriaga Emotion |  18K | emotion.json | 802K | emotion.bin | 23 |
 | SSR-Net Age (IMDB) |  93K | age.json | 158K | age.bin | 158 |
 | SSR-Net Gender (IMDB) |  92K | gender-ssrnet-imdb.json | 158K | gender-ssrnet-imdb.bin | 157 |
