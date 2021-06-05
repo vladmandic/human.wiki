@@ -43,28 +43,27 @@ Production build is started by running `npm run build`
 ```
 
 ```js
-2021-06-03 09:31:42 INFO:  @vladmandic/human version 2.0.0
-2021-06-03 09:31:42 INFO:  User: vlado Platform: linux Arch: x64 Node: v16.0.0
-2021-06-03 09:31:42 STATE: Application log: /home/vlado/dev/human/server/build.log
-2021-06-03 09:31:42 INFO:  Toolchain: tfjs: 3.6.0 esbuild 0.12.5; typescript 4.2.4; typedoc: 0.20.36 eslint: 7.27.0
-2021-06-03 09:31:42 INFO:  Build: file startup all type: production config: { minifyWhitespace: true, minifyIdentifiers: true, minifySyntax: true }
-2021-06-03 09:31:42 STATE: Build for: node type: tfjs: { imports: 1, importBytes: 102, outputBytes: 1292, outputFiles: 'dist/tfjs.esm.js' }
-2021-06-03 09:31:42 STATE: Build for: node type: node: { imports: 40, importBytes: 420707, outputBytes: 371671, outputFiles: 'dist/human.node.js' }
-2021-06-03 09:31:42 STATE: Build for: nodeGPU type: tfjs: { imports: 1, importBytes: 110, outputBytes: 1300, outputFiles: 'dist/tfjs.esm.js' }
-2021-06-03 09:31:42 STATE: Build for: nodeGPU type: node: { imports: 40, importBytes: 420715, outputBytes: 371675, outputFiles: 'dist/human.node-gpu.js' }
-2021-06-03 09:31:42 STATE: Build for: nodeWASM type: tfjs: { imports: 1, importBytes: 149, outputBytes: 1367, outputFiles: 'dist/tfjs.esm.js' }
-2021-06-03 09:31:42 STATE: Build for: nodeWASM type: node: { imports: 40, importBytes: 420782, outputBytes: 371747, outputFiles: 'dist/human.node-wasm.js' }
-2021-06-03 09:31:42 STATE: Build for: browserNoBundle type: tfjs: { imports: 1, importBytes: 2478, outputBytes: 1394, outputFiles: 'dist/tfjs.esm.js' }
-2021-06-03 09:31:42 STATE: Build for: browserNoBundle type: esm: { imports: 40, importBytes: 420809, outputBytes: 244956, outputFiles: 'dist/human.esm-nobundle.js' }
-2021-06-03 09:31:43 STATE: Build for: browserBundle type: tfjs: { modules: 1274, moduleBytes: 4114813, imports: 7, importBytes: 2478, outputBytes: 1111418, outputFiles: 'dist/tfjs.esm.js' }
-2021-06-03 09:31:43 STATE: Build for: browserBundle type: iife: { imports: 40, importBytes: 1530833, outputBytes: 1352725, outputFiles: 'dist/human.js' }
-2021-06-03 09:31:44 STATE: Build for: browserBundle type: esm: { imports: 40, importBytes: 1530833, outputBytes: 1352717, outputFiles: 'dist/human.esm.js' }
-2021-06-03 09:31:44 INFO:  Running Linter: [ 'server/', 'demo/', 'src/', 'test/', [length]: 4 ]
-2021-06-03 09:32:09 INFO:  Linter complete: files: 67 errors: 0 warnings: 0
-2021-06-03 09:32:09 INFO:  Generate types: [ 'src/human.ts', [length]: 1 ]
-2021-06-03 09:32:14 INFO:  Update Change log: [ '/home/vlado/dev/human/CHANGELOG.md', [length]: 1 ]
-2021-06-03 09:32:14 INFO:  Generate TypeDocs: [ 'src/human.ts', [length]: 1 ]
-2021-06-03 09:32:32 INFO:  Documentation generated at /home/vlado/dev/human/typedoc 1
+2021-06-05 12:47:18 INFO:  @vladmandic/human version 2.0.0
+2021-06-05 12:47:18 INFO:  User: vlado Platform: linux Arch: x64 Node: v16.0.0
+2021-06-05 12:47:18 STATE: Application log: /home/vlado/dev/human/server/build.log
+2021-06-05 12:47:18 INFO:  Toolchain: tfjs: 3.7.0 esbuild 0.12.6; typescript 4.2.4; typedoc: 0.20.36 eslint: 7.27.0
+2021-06-05 12:47:18 INFO:  Build: file startup all type: production config: { minifyWhitespace: true, minifyIdentifiers: true, minifySyntax: true }
+2021-06-05 12:47:18 STATE:  target: node type: tfjs: { imports: 1, importBytes: 102, outputBytes: 1298, outputFiles: 'dist/tfjs.esm.js' }
+2021-06-05 12:47:18 STATE:  target: node type: node: { imports: 41, importBytes: 429855, outputBytes: 375893, outputFiles: 'dist/human.node.js' }
+2021-06-05 12:47:18 STATE:  target: nodeGPU type: tfjs: { imports: 1, importBytes: 110, outputBytes: 1306, outputFiles: 'dist/tfjs.esm.js' }
+2021-06-05 12:47:18 STATE:  target: nodeGPU type: node: { imports: 41, importBytes: 429863, outputBytes: 375897, outputFiles: 'dist/human.node-gpu.js' }
+2021-06-05 12:47:18 STATE:  target: nodeWASM type: tfjs: { imports: 1, importBytes: 149, outputBytes: 1373, outputFiles: 'dist/tfjs.esm.js' }
+2021-06-05 12:47:18 STATE:  target: nodeWASM type: node: { imports: 41, importBytes: 429930, outputBytes: 375969, outputFiles: 'dist/human.node-wasm.js' }
+2021-06-05 12:47:18 STATE:  target: browserNoBundle type: tfjs: { imports: 1, importBytes: 2478, outputBytes: 1400, outputFiles: 'dist/tfjs.esm.js' }
+2021-06-05 12:47:18 STATE:  target: browserNoBundle type: esm: { imports: 41, importBytes: 429957, outputBytes: 247750, outputFiles: 'dist/human.esm-nobundle.js' }
+2021-06-05 12:47:19 STATE:  target: browserBundle type: tfjs: { modules: 1299, moduleBytes: 4230827, imports: 7, importBytes: 2478, outputBytes: 1140326, outputFiles: 'dist/tfjs.esm.js' }
+2021-06-05 12:47:19 STATE:  target: browserBundle type: iife: { imports: 41, importBytes: 1568883, outputBytes: 1383936, outputFiles: 'dist/human.js' }
+2021-06-05 12:47:20 STATE:  target: browserBundle type: esm: { imports: 41, importBytes: 1568883, outputBytes: 1383928, outputFiles: 'dist/human.esm.js' }
+2021-06-05 12:47:20 INFO:  Running Linter: [ 'server/', 'demo/', 'src/', 'test/', [length]: 4 ]
+2021-06-05 12:47:47 INFO:  Linter complete: files: 69 errors: 0 warnings: 0
+2021-06-05 12:47:47 INFO:  Generate Typings: [ 'src/human.ts', [length]: 1 ] outDir: [ 'types', [length]: 1 ]
+2021-06-05 12:48:06 INFO:  Generate ChangeLog: [ '/home/vlado/dev/human/CHANGELOG.md', [length]: 1 ]
+2021-06-05 12:48:06 INFO:  Generate TypeDocs: [ 'src/human.ts', [length]: 1 ] outDir: [ 'typedoc', [length]: 1 ]
 ```
 
 <br>
