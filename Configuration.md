@@ -172,6 +172,14 @@ const config: Config = {
     skipFrames: 41,          // how many max frames to go without re-running the detector
                              // only used when cacheSensitivity is not zero
   },
+
+  segmentation: {
+    enabled: false,          // if segmentation is enabled, output result.canvas will be augmented
+                             // with masked image containing only person output
+    modelPath: 'selfie.json',  // experimental: object detection model, can be absolute path or relative to modelBasePath
+                             // can be 'selfie' or 'meet'
+  },
+
 };
 ```
 
