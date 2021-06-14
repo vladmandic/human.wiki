@@ -128,11 +128,11 @@ Last parameter is optional and notes a minimal threshold for a match
 
 Database can be further stored in a JS or JSON file and retrieved when needed to have  
 a permanent database of faces that can be expanded over time to cover any number of known faces  
-For example, see `/demo/facematch.js` and example database `/demo/facematch-faces.json`:
+For example, see `/demo/facematch/facematch.js` and example database `/demo/facematch/faces.json`:
 
 ```js
   // download db with known faces
-  let res = await fetch('/demo/facematch-faces.json');
+  let res = await fetch('/demo/facematch/faces.json');
   db = (res && res.ok) ? await res.json() : [];
 ```
 
@@ -158,4 +158,4 @@ To achieve optimal result, `Human` performs following operations on an image bef
 extracts all faces from them, processed them and then allows  
 for a selection of any face which sorts faces by similarity
 
-Demo is available in `demo/facematch.html` which uses `demo/facematch.js` as JavaSript module
+Demo is available in `demo/facematch` which uses `facematch.js` as JavaSript module
