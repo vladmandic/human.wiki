@@ -2,7 +2,7 @@
 
 <br>
 
-To see a demo of all all face embedding features, see `/demo/facematch.js`  
+To see a demo of all all face embedding features, see `/demo/facematch`  
 It highlights functionality such as:
 
 - Loading images
