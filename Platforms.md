@@ -36,5 +36,4 @@
 
 ## NodeJS
 
-- Minimum version 12.0
-- WIP: Face models are not supported in NodeJS as TensorFlow/JS for Node (`tfjs-node`) does not implement required function
+- Minimum version 14.0
