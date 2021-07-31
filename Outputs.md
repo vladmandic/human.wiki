@@ -5,7 +5,7 @@ Result of `humand.detect()` method is a single object that includes data for all
 `Result` object can also be generated as smoothened time-based interpolation from last known `Result` using `human.next()` method
 
 
-- [**Result Interface Specification**](https://vladmandic.github.io/human/typedoc/interfaces/result.html)  
+- [**Result Interface Specification**](https://vladmandic.github.io/human/typedoc/interfaces/Result.html)  
 - [**Sample Result JSON**](../assets/sample-result.json)
 - [**Sample Persons JSON**](../assets/sample-persons.json)
 
