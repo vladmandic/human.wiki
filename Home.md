@@ -91,13 +91,16 @@ Additionally, `HTMLVideoElement`, `HTMLMediaElement` can be a standard `<video>`
 
 Default models in Human library are:
 
-- **Face Detection**: MediaPipe BlazeFace (Back version)
+- **Face Detection**: MediaPipe BlazeFace - Back variation
 - **Face Mesh**: MediaPipe FaceMesh
-- **Face Description**: HSE FaceRes
 - **Face Iris Analysis**: MediaPipe Iris
+- **Face Description**: HSE FaceRes
 - **Emotion Detection**: Oarriaga Emotion
-- **Body Analysis**: PoseNet (AtomicBits version)
+- **Body Analysis**: MoveNet - Lightning variation
 - **Hand Analysis**: MediaPipe Hands
+- **Body Segmentation**: Google Selfie
+- **Object Detection**: CenterNet
+- **Body Segmentation**: Google Selfie
 
 Note that alternative models are provided and can be enabled via configuration  
 For example, `PoseNet` model can be switched for `BlazePose` model depending on the use case  
