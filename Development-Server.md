@@ -12,75 +12,42 @@ Self-signed test certificate was generated using:
 openssl req -x509 -newkey rsa:4096 -nodes -keyout https.key -out https.crt -days 365 -subj "/C=US/ST=Florida/L=Miami/O=@vladmandic"
 ```
 
-If you want to use your own certificate, edit `server/dev.js`:
+If you want to use your own certificate, edit `build.json`:
+
+By default, secure http2 web server will run on port `10031` and unsecure http server will run on port `10030` which is configurable in `build.json`  
+
+Development environment is started by running `npm run dev`
 
 ```js
-const options = {
-  key: fs.readFileSync('server/https.key'),
-  cert: fs.readFileSync('server/https.crt'),
-};
-```
-
-Once SSL certificates have been provided (defalt test certificate or your own), simply run  
-
-```shell
-npm run dev
-```
-
-On first start, it will install all development dependencies required to rebuild `Human` library  
-Dev version of the library runs without code minification for easier debugging while production version is fully minified  
-
-By default, secure http2 web server will run on port `10031` and unsecure http server will run on port `10030` which is configurable in `server/dev.js:options.port`  
-
-```log
-npm run dev
-
-> @vladmandic/human@0.9.15 dev /home/vlado/dev/human
-> npm install && node server/dev.js
-
-audited 327 packages in 2.71s
-found 0 vulnerabilities
-
-2020-12-12 10:12:52 INFO:  @vladmandic/human version 0.9.15
-2020-12-12 10:12:52 INFO:  User: vlado Platform: linux Arch: x64 Node: v15.0.1
-2020-12-12 10:12:52 INFO:  Build: file startup all target: es2018
-2020-12-12 10:12:52 STATE:  HTTP server listening: 10030
-2020-12-12 10:12:52 STATE:  HTTP2 server listening: 10031
-2020-12-12 10:12:52 STATE:  Monitoring: [ 'package.json', 'config.ts', 'demo', 'src', [length]: 4 ]
-2020-12-12 10:12:52 STATE:  Build for: browserBundle type: tfjs: { modules: 1061, moduleBytes: 3772720, imports: 7, importBytes: 1784, outputBytes: 1522244, outputFiles: 'dist/tfjs.esm.js' }
-2020-12-12 10:12:53 STATE:  Build for: browserBundle type: iife: { imports: 37, importBytes: 1982201, outputBytes: 1830260, outputFiles: 'dist/human.js' }
-2020-12-12 10:12:53 STATE:  Build for: browserBundle type: esm: { imports: 37, importBytes: 1982201, outputBytes: 1830186, outputFiles: 'dist/human.esm.js' }
-2020-12-12 10:12:54 STATE:  Build for: browserBundle type: demo: { imports: 5, importBytes: 1890884, outputBytes: 1876862, outputFiles: 'dist/demo-browser-index.js' }
-2020-12-12 10:12:54 DATA:  GET/2.0 200 text/html 6463 / ::ffff:192.168.0.200
-2020-12-12 10:12:55 DATA:  GET/2.0 200 image/x-icon 5063 /favicon.ico ::ffff:192.168.0.200
-2020-12-12 10:12:55 DATA:  GET/2.0 200 text/javascript 1876862 /dist/demo-browser-index.js ::ffff:192.168.0.200
-2020-12-12 10:12:55 DATA:  GET/2.0 200 application/octet-stream 181500 /assets/lato-light.woff2 ::ffff:192.168.0.200
-2020-12-12 10:12:55 DATA:  GET/2.0 200 application/json 79014 /models/blazeface-back.json ::ffff:192.168.0.200
-2020-12-12 10:12:55 DATA:  GET/2.0 200 application/json 89231 /models/facemesh.json ::ffff:192.168.0.200
-2020-12-12 10:12:55 DATA:  GET/2.0 200 application/json 121966 /models/iris.json ::ffff:192.168.0.200
-2020-12-12 10:12:55 DATA:  GET/2.0 200 application/json 94507 /models/age.json ::ffff:192.168.0.200
-2020-12-12 10:12:55 DATA:  GET/2.0 200 application/json 93349 /models/gender.json ::ffff:192.168.0.200
-2020-12-12 10:12:55 DATA:  GET/2.0 200 application/json 17954 /models/emotion.json ::ffff:192.168.0.200
-2020-12-12 10:12:55 DATA:  GET/2.0 200 application/json 48039 /models/posenet.json ::ffff:192.168.0.200
-2020-12-12 10:12:55 DATA:  GET/2.0 200 application/json 128180 /models/handdetect.json ::ffff:192.168.0.200
-2020-12-12 10:12:55 DATA:  GET/2.0 200 application/json 129067 /models/handskeleton.json ::ffff:192.168.0.200
-2020-12-12 10:12:55 DATA:  GET/2.0 200 application/octet-stream 538928 /models/blazeface-back.bin ::ffff:192.168.0.200
-2020-12-12 10:12:55 DATA:  GET/2.0 200 application/octet-stream 2599092 /models/iris.bin ::ffff:192.168.0.200
-2020-12-12 10:12:55 DATA:  GET/2.0 200 application/octet-stream 2955780 /models/facemesh.bin ::ffff:192.168.0.200
-2020-12-12 10:12:55 DATA:  GET/2.0 200 application/octet-stream 161240 /models/age.bin ::ffff:192.168.0.200
-2020-12-12 10:12:55 DATA:  GET/2.0 200 application/octet-stream 5032780 /models/posenet.bin ::ffff:192.168.0.200
-2020-12-12 10:12:55 DATA:  GET/2.0 200 application/octet-stream 161236 /models/gender.bin ::ffff:192.168.0.200
-2020-12-12 10:12:55 DATA:  GET/2.0 200 application/octet-stream 7031064 /models/handdetect.bin ::ffff:192.168.0.200
-2020-12-12 10:12:55 DATA:  GET/2.0 200 application/octet-stream 820516 /models/emotion.bin ::ffff:192.168.0.200
-2020-12-12 10:12:55 DATA:  GET/2.0 200 application/octet-stream 5502280 /models/handskeleton.bin ::ffff:192.168.0.200
+2021-09-10 21:03:37 INFO:  @vladmandic/human version 2.1.5
+2021-09-10 21:03:37 INFO:  User: vlado Platform: linux Arch: x64 Node: v16.5.0
+2021-09-10 21:03:37 INFO:  Application: { name: '@vladmandic/human', version: '2.1.5' }
+2021-09-10 21:03:37 INFO:  Environment: { profile: 'development', config: 'build.json', tsconfig: true, eslintrc: true, git: true }
+2021-09-10 21:03:37 INFO:  Toolchain: { build: '0.3.4', esbuild: '0.12.26', typescript: '4.4.3', typedoc: '0.21.9', eslint: '7.32.0' }
+2021-09-10 21:03:37 STATE: WebServer: { ssl: false, port: 10030, root: '.' }
+2021-09-10 21:03:37 STATE: WebServer: { ssl: true, port: 10031, root: '.', sslKey: 'node_modules/@vladmandic/build/cert/https.key', sslCrt: 'node_modules/@vladmandic/build/cert/https.crt' }
+2021-09-10 21:03:37 STATE: Watch: { locations: [ 'test/src/**', 'src/**', 'tfjs/*', [length]: 3 ] }
+2021-09-10 21:03:37 STATE: Watch: { locations: [ 'test/src/**', 'src/**', 'tfjs/*', [length]: 3 ] }
+2021-09-10 21:03:37 STATE: Watch: { locations: [ 'test/src/**', 'src/**', 'tfjs/*', [length]: 3 ] }
+2021-09-10 21:07:48 INFO:  Watch: { event: 'modify', input: 'src/human.ts' }
+2021-09-10 21:07:48 STATE: Build: { name: 'tfjs for browser esm bundle', type: 'development', format: 'esm', platform: 'browser', input: 'tfjs/tf-browser.ts', output: 'dist/tfjs.esm.js', files: 7, inputBytes: 2168, outputBytes: 2343946 }
+2021-09-10 21:07:49 STATE: Build: { name: 'human for browser esm bundle', type: 'development', format: 'esm', platform: 'browser', input: 'src/human.ts', output: 'dist/human.esm.js', files: 47, inputBytes: 2799374, outputBytes: 2583497 }
+2021-09-10 21:07:31 DATA:  GET/1.1 200 text/html; charset=utf-8 6435 / ::ffff:192.168.0.200
+2021-09-10 21:07:31 DATA:  GET/1.1 200 text/css; charset=utf-8 107884 /icons.css ::ffff:192.168.0.200
+2021-09-10 21:07:31 DATA:  GET/1.1 200 text/javascript; charset=utf-8 44675 /index.js ::ffff:192.168.0.200
+2021-09-10 21:07:31 DATA:  GET/1.1 200 text/javascript; charset=utf-8 2583497 /dist/human.esm.js ::ffff:192.168.0.200
 ...
 ```
 
 ## Human as a Daemon
 
 If you want to run `Human` as a `systemd` service on `Linux`,  
-take a look at included sample `human.service` file and  
-modify NodeJS path in `ExecStart` and your working folder in `WorkingDirectory`
+take a look at included sample `human.service` file:
+
+- modify NodeJS path in `ExecStart`
+- modify path to `@vladmandic/build` in `ExecStart`
+- set your working folder in `WorkingDirectory`
+- ser your user in `User`
 
 ```text
 [Unit]
@@ -90,8 +57,8 @@ After=network.target network-online.target
 [Service]
 Type=simple
 Environment="NODE_ENV=production"
-ExecStart=<path-to-node> server/serve.js
-WorkingDirectory=<your-project-folder>
+ExecStart=/home/vlado/.nvm/versions/node/v16.5.0/bin/node /home/vlado/dev/human/node_modules/@vladmandic/build/src/build.js development
+WorkingDirectory=/home/vlado/dev/human
 StandardOutput=inherit
 StandardError=inherit
 Restart=always
