@@ -88,7 +88,7 @@ console.log(human.env)
 ```
 ```js
 {
-  IS_BROWSER: false, IS_NODE: true, DEBUG: false, CPU_HANDOFF_SIZE_THRESHOLD: 128, PROD: true
+  DEBUG: false, PROD: true, CPU_HANDOFF_SIZE_THRESHOLD: 128
 }
 ```
 
