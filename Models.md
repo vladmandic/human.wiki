@@ -94,6 +94,7 @@ but can be switched on-the-fly due to standardized output implementation
 | MoveNet-Thunder | 158K | movenet-thunder.json | 12M | movenet-thunder.bin | 178 |
 | MoveNet-MultiPose | 235K | movenet-thunder.json | 9.1M | movenet-thunder.bin | 303 |
 | Google Selfie | 82K | selfie.json | 208K | selfie.bin | 136 |
+| Hand Tracking | 605K | handtrack.json | 2.9M | handtrack.bin | 619 |
 
 <br>
 
@@ -119,6 +120,7 @@ but can be switched on-the-fly due to standardized output implementation
 - Face Embedding: [**BecauseofAI MobileFace**](https://github.com/becauseofAI/MobileFace)
 - ObjectDetection: [**NanoDet**](https://github.com/RangiLyu/nanodet)
 - ObjectDetection: [**MB3-CenterNet**](https://github.com/610265158/mobilenetv3_centernet)
+- Hand Tracking: [**HandTracking**](https://github.com/victordibia/handtracking)
 - Image Filters: [**WebGLImageFilter**](https://github.com/phoboslab/WebGLImageFilter)
 - Pinto Model Zoo: [**Pinto**](https://github.com/PINTO0309/PINTO_model_zoo)
 
