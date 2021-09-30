@@ -74,10 +74,10 @@ Additional functions used for face recognition:
 For details, see [embedding documentation](https://github.com/vladmandic/human/wiki/Embedding)
 
 ```js
-  human.similarity(embedding1, embedding2) // runs similarity calculation between two provided embedding vectors
-                                            // vectors for source and target must be previously detected using
-                                            // face.description module
-  human.match(embedding, db, threshold)     // finds best match for current face in a provided list of faces
+  human.similarity(descriptor1, descriptor2) // runs similarity calculation between two provided embedding vectors
+                                             // vectors for source and target must be previously detected using
+                                             // face.description module
+  human.match(descriptor, descriptors)       // finds best match for current face in a provided list of faces
   human.enhance(face) // returns enhanced tensor of a previously detected face that can be used for visualizations
 ```
 
