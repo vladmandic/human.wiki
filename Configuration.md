@@ -134,6 +134,14 @@ const config: Config = {
                              // only used when cacheSensitivity is not zero
       modelPath: 'emotion.json',  // face emotion model, can be absolute path or relative to modelBasePath
     },
+
+    antispoof: {
+      enabled: false,
+      skipFrames: 14,        // how max many frames to go without re-running the detector
+                             // only used when cacheSensitivity is not zero
+      modelPath: 'antispoof.json',  // face description model
+                             // can be either absolute path or relative to modelBasePath
+    },
   },
 
   body: {
