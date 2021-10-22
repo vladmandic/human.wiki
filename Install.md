@@ -120,6 +120,12 @@ Install with:
   const human = new Human();
 ```
 
+*Note: When using a named import in a TypeScript project, it is advisable to instruct TypeScript where to look for type definitions using explict path to types*
+
+```js
+/// <reference path='./node_modules/@vladmandic/human/dist/human.d.ts' />
+```
+
 <br>
 
 ## 3. [NPM](https://www.npmjs.com/) module
