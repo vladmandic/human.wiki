@@ -105,6 +105,7 @@ Switching model also automatically switches implementation used inside `Human` s
 | Hand Tracking | 605K | handtrack.json | 2.9M | handtrack.bin | 619 |
 | GEAR Predictor | 28K | gear.json | 1.5M | gear.bin | 25 |
 | Anti-Spoofing | 8K | antispoof.json | 834K | antispoof.bin | 11 |
+| Liveness | 17K | liveness.json | 580K | liveness.bin | 23 |
 
 <br>
 

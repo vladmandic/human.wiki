@@ -14,6 +14,8 @@ Demos are included in `/demo`:
   Simple demo in WebCam processing demo in TypeScript
 - `facematch`: [browser]  
   Extracts faces from images, calculates face descriptors and simmilarities and matches them to known database
+- `facerecognition`: [browser]  
+  Runs multiple checks to validate webcam input before performing face match, similar to *FaceID*
 - `multithread`: [browser]  
   Runs each `human` module in a separate web worker for highest possible performance  
   See <https://github.com/vladmandic/human/demo/facematch/node-match.md> for details  
