@@ -4,17 +4,17 @@
 
 Default models in Human library are:
 
-- **Face Detection**: MediaPipe BlazeFace - Back variation
+- **Face Detection**: MediaPipe BlazeFace Back variation
 - **Face Mesh**: MediaPipe FaceMesh
 - **Face Iris Analysis**: MediaPipe Iris
 - **Face Description**: HSE FaceRes
 - **Emotion Detection**: Oarriaga Emotion
-- **Body Analysis**: MoveNet - Lightning variation
-- **Hand Analysis**: MediaPipe Hands
-- **Body Segmentation**: Google Selfie
-- **Object Detection**: MB3 CenterNet
-- **Body Segmentation**: Google Selfie
-- **Face Anti-Spoofing**: Real-or-Fake
+- **Body Analysis**: MoveNet Lightning variation
+- **Hand Analysis**: HandTrack combined with MediaPipe Hands
+- **Object Detection**: MB3 CenterNet (not enabled by default)
+- **Body Segmentation**: Google Selfie (not enabled by default)
+- **Face Anti-Spoofing**: Real-or-Fake (not enabled by default)
+- **Face Live Detection**: Liveness (not enabled by default)
 
 <br>
 
