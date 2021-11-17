@@ -24,7 +24,7 @@ export async function load(config: Config | any) { ... }
 - returns `tf.GraphModel`
 
 ```js
-export async function predict(image: Tensor, config: Config, idx, count) { ... }
+export async function predict(image: Tensor, config: Config, idx: number, count: number) { ... }
 ```
 
 - input image is already preprocessed and passed to predict method as tensor
