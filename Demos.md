@@ -2,7 +2,8 @@
 
 All demos are included in `/demo` and come with individual documentation per-demo
 
-[**Examples galery**](https://vladmandic.github.io/human/samples/samples.html)
+- [**Live Examples galery**](https://vladmandic.github.io/human/samples/index.html)
+
 ## Browser Demos
 
 - **Full** [[*Live*]](https://vladmandic.github.io/human/demo/index.html) [[*Details*]](https://github.com/vladmandic/human/tree/main/demo): Main browser demo app that showcases all Human capabilities
