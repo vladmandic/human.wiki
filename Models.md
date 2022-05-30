@@ -111,8 +111,8 @@ Switching model also automatically switches implementation used inside `Human` s
 | MediaPipe BlazePose (Heavy) | 305K | blazepose-heavy.json | 27.0M | blazepose-heavy.bin | 400 | 256x256
 | MediaPipe BlazePose Detector (2D) | 129K | blazepose-detector2d.json | 7.2M | blazepose-detector2d.bin | 180 | 224x224
 | MediaPipe BlazePose Detector (3D) | 132K | blazepose-detector3d.json | 5.7M | blazepose-detector3d.bin | 181 | 224x224
-| MediaPipe FaceMesh |  88K | facemesh.json | 2.9M | facemesh.bin | 118 | 192x192
-| MediaPipe FaceMesh with Attention |  335K | facemesh-attention.json | 2.3M | facemesh-attention.bin | 647 | 192x192
+| MediaPipe FaceMesh | 94K | facemesh.json | 1.5M | facemesh.bin | 120 | 192x192
+| MediaPipe FaceMesh with Attention |  889K | facemesh-attention.json | 2.3M | facemesh-attention.bin | 1061 | 192x192
 | MediaPipe Hand Landmark (Full) | 81K | handlandmark-full.json | 5.4M | handlandmark-full.bin | 112 | 224x224
 | MediaPipe Hand Landmark (Lite) | 82K | handlandmark-lite.json | 2.0M | handlandmark-lite.bin | 112 | 224x224
 | MediaPipe Hand Landmark (Sparse) | 88K | handlandmark-sparse.json | 5.3M | handlandmark-sparse.bin | 112 | 224x224
@@ -125,12 +125,12 @@ Switching model also automatically switches implementation used inside `Human` s
 | MoveNet-MultiPose | 235K | movenet-thunder.json | 9.1M | movenet-thunder.bin | 303 | 256x256
 | MoveNet-Thunder | 158K | movenet-thunder.json | 12M | movenet-thunder.bin | 178 | 256x256
 | NanoDet | 255K | nanodet.json | 7.3M | nanodet.bin | 229 | 416x416
-| Oarriaga Emotion |  18K | emotion.json | 802K | emotion.bin | 23 | 64x64
-| Oarriaga Gender |  30K | gender.json | 198K | gender.bin | 39 | 64x64
+| Oarriaga Emotion | 18K | emotion.json | 802K | emotion.bin | 23 | 64x64
+| Oarriaga Gender | 30K | gender.json | 198K | gender.bin | 39 | 64x64
 | PoseNet |  47K | posenet.json | 4.8M | posenet.bin | 62 | 385x385
 | Sirius-AI MobileFaceNet | 125K | mobilefacenet.json | 5.0M | mobilefacenet.bin | 139 | 112x112
-| SSR-Net Age (IMDB) |  93K | age.json | 158K | age.bin | 158 |64x64
-| SSR-Net Gender (IMDB) |  92K | gender-ssrnet-imdb.json | 158K | gender-ssrnet-imdb.bin | 157 | 64x64
+| SSR-Net Age (IMDB) | 93K | age.json | 158K | age.bin | 158 |64x64
+| SSR-Net Gender (IMDB) | 92K | gender-ssrnet-imdb.json | 158K | gender-ssrnet-imdb.bin | 157 | 64x64
 
 <br>
 
