@@ -1,3 +1,4 @@
+[![](https://img.shields.io/static/v1?label=Sponsor&message=%E2%9D%A4&logo=GitHub&color=%23fe8e86)](https://github.com/sponsors/vladmandic)
 ![Git Version](https://img.shields.io/github/package-json/v/vladmandic/human?style=flat-square&svg=true&label=git)
 ![NPM Version](https://img.shields.io/npm/v/@vladmandic/human.png?style=flat-square)
 ![Last Commit](https://img.shields.io/github/last-commit/vladmandic/human?style=flat-square&svg=true)
@@ -70,8 +71,9 @@ JavaScript module using TensorFlow/JS Machine Learning library
 - **Multi-thread** [[*Live*]](https://vladmandic.github.io/human/demo/multithread/index.html) [[*Details*]](https://github.com/vladmandic/human/tree/main/demo/multithread): Runs each Human module in a separate web worker for highest possible performance  
 - **NextJS** [[*Live*]](https://vladmandic.github.io/human-next/out/index.html) [[*Details*]](https://github.com/vladmandic/human-next): Use Human with TypeScript, NextJS and ReactJS
 - **ElectronJS** [[*Details*]](https://github.com/vladmandic/human-electron): Use Human with TypeScript and ElectonJS to create standalone cross-platform apps
-- **3D Analysis** [[*Live*]](https://vladmandic.github.io/human-motion/src/index.html) [[*Details*]](https://github.com/vladmandic/human-motion): 3D tracking and visualization of heead, face, eye, body and hand
-- **Virtual Model Tracking** [[*Live*]](https://vladmandic.github.io/human-vrm/src/human-vrm.html) [[*Details*]](https://github.com/vladmandic/human-vrm): VR model with head, face, eye, body and hand tracking  
+- **3D Analysis with BabylonJS** [[*Live*]](https://vladmandic.github.io/human-motion/src/index.html) [[*Details*]](https://github.com/vladmandic/human-motion): 3D tracking and visualization of heead, face, eye, body and hand
+- **VRM Virtual Model Tracking with Three.JS** [[*Live*]](https://vladmandic.github.io/human-three-vrm/src/human-vrm.html) [[*Details*]](https://github.com/vladmandic/human-three-vrm): VR model with head, face, eye, body and hand tracking  
+- **VRM Virtual Model Tracking with BabylonJS** [[*Live*]](https://vladmandic.github.io/human-bjs-vrm/src/index.html) [[*Details*]](https://github.com/vladmandic/human-bjs-vrm): VR model with head, face, eye, body and hand tracking  
 
 ### NodeJS Demos
 
@@ -134,7 +136,7 @@ JavaScript module using TensorFlow/JS Machine Learning library
 
 <hr><br>
 
-## Examples
+## App Examples
 
 Visit [Examples gallery](https://vladmandic.github.io/human/samples/index.html) for more examples  
 <https://vladmandic.github.io/human/samples/index.html>
@@ -179,17 +181,15 @@ and optionally matches detected face with database of known people to guess thei
 
 <br>
 
-3. **Avatar Bone Mapping:**  
-> [human-avatar](https://github.com/vladmandic/human-avatar)
+3. **VR Model Tracking:**  
+> [human-three-vrm](https://github.com/vladmandic/human-three-vrm)  
+> [human-bjs-vrm](https://github.com/vladmandic/human-bjs-vrm)  
 
-![Avatar](https://github.com/vladmandic/human-avatar/raw/main/assets/screenshot.jpg)
+![ThreeVRM](https://github.com/vladmandic/human-three-vrm/raw/main/assets/human-vrm-screenshot.jpg)
 
-<br>
 
-4. **VR Model Tracking:**  
-> [human-vrmmotion](https://github.com/vladmandic/human-vrm)
-
-![VRM](https://github.com/vladmandic/human-vrm/raw/main/assets/human-vrm-screenshot.jpg)
+4. **Human as OS native application:**
+> [human-electron](https://github.com/vladmandic/human-electron)
 
 <br>
 
@@ -226,18 +226,16 @@ Additionally, `HTMLVideoElement`, `HTMLMediaElement` can be a standard `<video>`
 
 - WebCam on user's system
 - Any supported video type  
-  For example: `.mp4`, `.avi`, etc.
+  e.g. `.mp4`, `.avi`, etc.
 - Additional video types supported via *HTML5 Media Source Extensions*  
-  Live streaming examples:
-  - **HLS** (*HTTP Live Streaming*) using `hls.js`
-  - **DASH** (Dynamic Adaptive Streaming over HTTP) using `dash.js`
+  e.g.: **HLS** (*HTTP Live Streaming*) using `hls.js` or **DASH** (*Dynamic Adaptive Streaming over HTTP*) using `dash.js`
 - **WebRTC** media track using built-in support  
 
 <br>
 
-## Example
+## Code Examples
 
-Example simple app that uses Human to process video input and  
+Simple app that uses Human to process video input and  
 draw output on screen using internal draw helper functions
 
 ```js
@@ -357,18 +355,18 @@ And for even better results, you can run detection in a separate web worker thre
 
 Default models in Human library are:
 
-- **Face Detection**: MediaPipe BlazeFace Back variation
-- **Face Mesh**: MediaPipe FaceMesh
-- **Face Iris Analysis**: MediaPipe Iris
-- **Face Description**: HSE FaceRes
-- **Emotion Detection**: Oarriaga Emotion
-- **Body Analysis**: MoveNet Lightning variation
-- **Hand Analysis**: HandTrack & MediaPipe HandLandmarks
-- **Body Segmentation**: Google Selfie
-- **Object Detection**: CenterNet with MobileNet v3
+- **Face Detection**: *MediaPipe BlazeFace Back variation*
+- **Face Mesh**: *MediaPipe FaceMesh*
+- **Face Iris Analysis**: *MediaPipe Iris*
+- **Face Description**: *HSE FaceRes*
+- **Emotion Detection**: *Oarriaga Emotion*
+- **Body Analysis**: *MoveNet Lightning variation*
+- **Hand Analysis**: *HandTrack & MediaPipe HandLandmarks*
+- **Body Segmentation**: *Google Selfie*
+- **Object Detection**: *CenterNet with MobileNet v3*
 
 Note that alternative models are provided and can be enabled via configuration  
-For example, body pose detection by default uses `MoveNet Lightning`, but can be switched to `MultiNet Thunder` for higher precision or `Multinet MultiPose` for multi-person detection or even `PoseNet`, `BlazePose` or `EfficientPose` depending on the use case  
+For example, body pose detection by default uses *MoveNet Lightning*, but can be switched to *MultiNet Thunder* for higher precision or *Multinet MultiPose* for multi-person detection or even *PoseNet*, *BlazePose* or *EfficientPose* depending on the use case  
 
 For more info, see [**Configuration Details**](https://github.com/vladmandic/human/wiki/Configuration) and [**List of Models**](https://github.com/vladmandic/human/wiki/Models)
 
@@ -391,6 +389,7 @@ and [**API Specification**](https://vladmandic.github.io/human/typedoc/classes/H
 
 <br>
 
+[![](https://img.shields.io/static/v1?label=Sponsor&message=%E2%9D%A4&logo=GitHub&color=%23fe8e86)](https://github.com/sponsors/vladmandic)
 ![Stars](https://img.shields.io/github/stars/vladmandic/human?style=flat-square&svg=true)
 ![Forks](https://badgen.net/github/forks/vladmandic/human)
 ![Code Size](https://img.shields.io/github/languages/code-size/vladmandic/human?style=flat-square&svg=true)
