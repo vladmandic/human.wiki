@@ -79,7 +79,7 @@ Switching model also automatically switches implementation used inside `Human` s
 - `Age Detection`: SSR-Net Age IMDB
 - `Face Embedding`: BecauseofAI MobileFace Embedding
 
-**Object detection** can be switched from `mb3-centernet` to `nanodet`
+**Object detection** can be switched from `centernet` to `nanodet`
 
 **Hand destection** can be switched from `handdetect` to `handtrack`
 

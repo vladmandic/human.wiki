@@ -38,8 +38,8 @@ const myConfig = {
 const human = new Human(myConfig);
 const firstResult = await human.detect(firstImage);
 const secondResult = await human.detect(secondImage);
-const similarity = human.similarity(firstResult.face[0].embedding, secondResult.face[0].embedding);
-console.log(`faces are ${100 * similarity}% simmilar`);
+const similarity = human.match.similarity(firstResult.face[0].embedding, secondResult.face[0].embedding);
+console.log(`faces are ${100 * similarity}% similar`);
 ```
 
 If the image or video frame have multiple faces and you want to match all of them, simply loop through all `results.face`  
@@ -47,8 +47,8 @@ If the image or video frame have multiple faces and you want to match all of the
 ```js
 for (let i = 0; i < currentResult.face.length; i++) {
   const currentEmbedding = currentResult.face[i].embedding;
-  const similarity = human.similarity(referenceEmbedding, currentEmbedding);
-  console.log(`face ${i} is ${100 * similarity}% simmilar`);
+  const similarity = human.match.similarity(referenceEmbedding, currentEmbedding);
+  console.log(`face ${i} is ${100 * similarity}% similar`);
 }
 ```
 
@@ -59,15 +59,6 @@ const myConfig = {
     detector: { maxDetected: 100 },
   },
 };
-```
-
-Additional helper function is `human.enhance(face)` which returns an enhanced tensor  
-of a face image that can be further visualized with
-
-```js
-  const enhanced = human.enhance(face);
-  const canvas = document.getElementById('orig');
-  human.tf.browser.toPixels(enhanced.squeeze(), canvas);
 ```
 
 <br>
@@ -91,8 +82,8 @@ Changing `order` can make similarity matching more or less sensitive (default or
 For example, those will produce slighly different results:
 
 ```js
-  const similarity2ndOrder = human.similarity(firstEmbedding, secondEmbedding, { order = 2 });
-  const similarity3rdOrder = human.similarity(firstEmbedding, secondEmbedding, { order = 3 });
+  const similarity2ndOrder = human.match.similarity(firstEmbedding, secondEmbedding, { order = 2 });
+  const similarity3rdOrder = human.match.similarity(firstEmbedding, secondEmbedding, { order = 3 });
 ```
 
 <br>
@@ -116,7 +107,7 @@ To find the best match, simply use `match` method while providing embedding desc
 
 ```js
   const embeddingArray = db.map((record) => record.embedding); // build array with just embeddings
-  const best = human.match(embedding, embeddingArray); // return is object: { index: number, similarity: number, distance: number }
+  const best = human.match.find(embedding, embeddingArray); // return is object: { index: number, similarity: number, distance: number }
   const label = embeddingArray[best.index].label;
   console.log({ name, similarity: best.similarity });
 ```
