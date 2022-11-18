@@ -10,26 +10,25 @@ console.log(human.version);
 
 ## Enable console debug output
 ```js
-const human = new Human({ debug: true })
+const human = new Human({ debug: true });
 ```
 
 ## Get current configuration
 ```js
-console.log(human.config)
+console.log(human.config);
 ```
-```js
+```json
 {
-  backend: 'tensorflow',
-  modelBasePath: 'file://models/',
-  wasmPath: 'https://cdn.jsdelivr.net/npm/@tensorflow/tfjs-backend-wasm@3.9.0/dist/',
-  debug: true,
-  ...
+  "backend": "tensorflow",
+  "modelBasePath": "file://models/",
+  "wasmPath": "https://cdn.jsdelivr.net/npm/@tensorflow/tfjs-backend-wasm@3.9.0/dist/",
+  "debug": true
 }
 ```
 
 ## Get current environment details
 ```js
-console.log(human.env)
+console.log(human.env);
 ```
 ```json
 {
@@ -43,17 +42,17 @@ console.log(human.env)
   "wasm": {"supported":true,"simd":true,"multithread":true},
   "webgl": {"supported":true,"version":"WebGL 2.0 (OpenGL ES 3.0 Chromium)","renderer":"WebKit WebGL"},
   "webgpu": {"supported":true,"adapter":"Default"},
-  "kernels": [...]
+  "kernels": []
 }
 ```
 
 ## Get list of all models
 ```js
-  const models = Object.keys(human.models).map((model) => ({ name: model, loaded: (human.models[model] !== null) }));
-  console.log(models);
+const models = Object.keys(human.models).map((model) => ({ name: model, loaded: (human.models[model] !== null) }));
+console.log(models);
 ```
 ```js
-[
+models = [
   { name: 'face', loaded: true },
   { name: 'posenet', loaded: false },
   { name: 'blazepose', loaded: false },
@@ -68,41 +67,36 @@ console.log(human.env)
   { name: 'centernet', loaded: false },
   { name: 'faceres', loaded: true },
   { name: 'segmentation', loaded: false },
-]
+];
 ```
 
 ## Get memory usage information
 ```js
-  console.log(human.tf.engine().memory()));
+console.log(human.tf.engine().memory());
 ```
 
 ```js
-{
-  numTensors: 1053, numDataBuffers: 1053, numBytes: 42736024
-}
+memory = { numTensors: 1053, numDataBuffers: 1053, numBytes: 42736024 };
 ```
 
 ## Get current TensorFlow flags
 ```js
-  console.log(human.tf.ENV.flags);
+console.log(human.tf.ENV.flags);
 ```
 ```js
-{
-  DEBUG: false, PROD: true, CPU_HANDOFF_SIZE_THRESHOLD: 128
-}
+flags = { DEBUG: false, PROD: true, CPU_HANDOFF_SIZE_THRESHOLD: 128 };
 ```
 
 ## Get performance information
 
 ```js
-  const result = await human.detect(input);
-  console.log(result.performance);
+const result = await human.detect(input);
+console.log(result.performance);
 ```
 ```js
-  {
-    backend: 1, load: 283, image: 1, frames: 1, cached: 0, changed: 1, total: 947, draw: 0,
-    face: 390, emotion: 15, embedding: 97, body: 97, hand: 142, object: 312, gesture: 0
-  }
+performance = {
+  backend: 1, load: 283, image: 1, frames: 1, cached: 0, changed: 1, total: 947, draw: 0, face: 390, emotion: 15, embedding: 97, body: 97, hand: 142, object: 312, gesture: 0,
+};
 ```
 
 ## All possible fatal errors

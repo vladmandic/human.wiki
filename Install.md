@@ -17,6 +17,7 @@ Simply load `Human` (*IIFE version*) directly from a cloud CDN in your HTML file
 (pick one: `jsdelirv`, `unpkg` or `cdnjs`)
 
 ```html
+<!DOCTYPE HTML>
 <script src="https://cdn.jsdelivr.net/npm/@vladmandic/human/dist/human.js"></script>
 <script src="https://unpkg.dev/@vladmandic/human/dist/human.js"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/human/1.4.1/human.js"></script>
@@ -39,11 +40,18 @@ All versions include `sourcemap` *(.map)*
 Defaults:
 
 ```json
-  {
-    "main": "dist/human.node.js",
-    "module": "dist/human.esm.js",
-    "browser": "dist/human.esm.js",
-  }
+{
+  "node": {
+    "require": "./dist/human.node.js",
+    "import": "./dist/human.node.js",
+    "module": "./dist/human.node.js"
+  },
+  "require": "./dist/human.node.js",
+  "import": "./dist/human.esm.js",
+  "script": "./dist/human.js",
+  "module": "./dist/human.esm.js",
+  "types": "./types/human.d.ts"
+}
 ```
 
 <br>
@@ -55,14 +63,15 @@ Defaults:
 Simply download `dist/human.js`, include it in your `HTML` file & it's ready to use.
 
 ```html
-  <script src="dist/human.js"><script>
+<!DOCTYPE HTML>
+<script src="dist/human.js"><script>
 ```
 
 IIFE script auto-registers global namespace `Human` within global `Window` object  
 Which you can use to create instance of `human` library:
 
 ```js
-  const human = new Human();
+const human = new Human();
 ```
 
 This way you can also use `Human` library within embbedded `<script>` tag within your `html` page for all-in-one approach  
@@ -78,14 +87,15 @@ This way you can also use `Human` library within embbedded `<script>` tag within
 You could use same syntax within your main `JS` file if it's imported with `<script type="module">`  
 
 ```html
-  <script src="./index.js" type="module">
+<!DOCTYPE HTML>
+<script src="./index.js" type="module">
 ```
 
 and then in your `index.js`
 
 ```js
-  import Human from 'dist/human.esm.js'; // for direct import must use path to module, not package name
-  const human = new Human();
+import Human from 'dist/human.esm.js'; // for direct import must use path to module, not package name
+const human = new Human();
 ```
 
 ### **2.2 With Bundler**
@@ -99,11 +109,12 @@ Install with:
   npm install @vladmandic/human
 ```
 
+<!-- eslint-skip -->
 ```js
-  import Human from '@vladmandic/human'; // points to @vladmandic/human/dist/human.esm.js
-                                         // you can also force-load specific version
-                                         // for example: `@vladmandic/human/dist/human.esm-nobundle.js`
-  const human = new Human();
+import Human from '@vladmandic/human'; // points to @vladmandic/human/dist/human.esm.js
+                                       // you can also force-load specific version
+                                       // for example: `@vladmandic/human/dist/human.esm-nobundle.js`
+const human = new Human();
 ```
 
 Or if you prefer to package your version of `tfjs`, you can use `nobundle` version
@@ -115,9 +126,9 @@ Install with:
 ```
 
 ```js
-  import tf from '@tensorflow/tfjs'
-  import Human from '@vladmandic/human/dist/human.esm-nobundle.js'; // same functionality as default import, but without tfjs bundled
-  const human = new Human();
+import tf from '@tensorflow/tfjs';
+import Human from '@vladmandic/human/dist/human.esm-nobundle.js'; // same functionality as default import, but without tfjs bundled
+const human = new Human();
 ```
 
 *Note: When using a named import in a TypeScript project, it is advisable to instruct TypeScript where to look for type definitions using explict path to types*
@@ -144,9 +155,9 @@ Install with:
 And then use with:
 
 ```js
-  const tf = require('@tensorflow/tfjs-node'); // can also use '@tensorflow/tfjs-node-gpu' if you have environment with CUDA extensions
-  const Human = require('@vladmandic/human').default; // points to @vladmandic/human/dist/human.node.js
-  const human = new Human();
+const tf = require('@tensorflow/tfjs-node'); // can also use '@tensorflow/tfjs-node-gpu' if you have environment with CUDA extensions
+const Human = require('@vladmandic/human').default; // points to @vladmandic/human/dist/human.node.js
+const human = new Human();
 ```
 
 Or for CUDA accelerated NodeJS backend:
@@ -158,9 +169,9 @@ Or for CUDA accelerated NodeJS backend:
 And then use with:
 
 ```js
-  const tf = require('@tensorflow/tfjs-node-gpu'); // can also use '@tensorflow/tfjs-node-gpu' if you have environment with CUDA extensions
-  const Human = require('@vladmandic/human/dist/human.node-gpu.js').default; // points to @vladmandic/human/dist/human.node.js
-  const human = new Human();
+const tf = require('@tensorflow/tfjs-node-gpu'); // can also use '@tensorflow/tfjs-node-gpu' if you have environment with CUDA extensions
+const Human = require('@vladmandic/human/dist/human.node-gpu.js').default; // points to @vladmandic/human/dist/human.node.js
+const human = new Human();
 ```
 
 Since NodeJS projects load `weights` from local filesystem instead of using `http` calls, you must modify default configuration to include correct paths with `file://` prefix  
@@ -170,7 +181,7 @@ For example:
 ```js
 const config = {
   body: { enabled: true, modelPath: 'file://models.json' },
-}
+};
 ```
 
 <br>

@@ -16,14 +16,16 @@ Each module is fully self enclosed:
 
 Define module that implements `load` and `predict` async methods:
 
-```js
+<!-- eslint-skip -->
+```ts
 export async function load(config: Config | any) { ... }
 ```
 
 - loads specific model using `modelPath` configuration
 - returns `tf.GraphModel`
 
-```js
+<!-- eslint-skip -->
+```ts
 export async function predict(image: Tensor, config: Config, idx: number, count: number) { ... }
 ```
 

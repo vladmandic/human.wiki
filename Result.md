@@ -18,6 +18,7 @@ Full documentation:
 
 Overview of `Result` object type:
 
+<!-- eslint-skip -->
 ```ts
 interface Result {
   /** {@link FaceResult}: detection & analysis results */

@@ -25,6 +25,8 @@
 - Simple unified API  
 - Built-in Image, Video and WebCam handling
 
+[*Jump to Quick Start*](#quick-start)
+
 <br>
 
 ## Compatibility
@@ -138,76 +140,6 @@
 
 *Suggestions are welcome!*  
 
-<hr><br>
-
-## App Examples
-
-Visit [Examples gallery](https://vladmandic.github.io/human/samples/index.html) for more examples  
-<https://vladmandic.github.io/human/samples/index.html>
-
-![samples](assets/samples.jpg)
-
-<br>
-
-## Options
-
-All options as presented in the demo application...  
-> [demo/index.html](demo/index.html)  
-
-![Options visible in demo](assets/screenshot-menu.png)
-
-<br>
-
-**Results Browser:**  
-[ *Demo -> Display -> Show Results* ]<br>
-![Results](assets/screenshot-results.png)
-
-<br>
-
-## Advanced Examples
-
-1. **Face Similarity Matching:**  
-Extracts all faces from provided input images,  
-sorts them by similarity to selected face  
-and optionally matches detected face with database of known people to guess their names
-> [demo/facematch](demo/facematch/index.html)  
-
-![Face Matching](assets/screenshot-facematch.jpg)
-
-2. **Face ID:**  
-Performs validation check on a webcam input to detect a real face and matches it to known faces stored in database
-> [demo/faceid](demo/faceid/index.html)  
-
-![Face Matching](assets/screenshot-faceid.jpg)
-
-<br>
-
-3. **3D Rendering:**  
-> [human-motion](https://github.com/vladmandic/human-motion)
-
-![Face3D](https://github.com/vladmandic/human-motion/raw/main/assets/screenshot-face.jpg)
-![Body3D](https://github.com/vladmandic/human-motion/raw/main/assets/screenshot-body.jpg)
-![Hand3D](https://github.com/vladmandic/human-motion/raw/main/assets/screenshot-hand.jpg)
-
-<br>
-
-4. **VR Model Tracking:**  
-> [human-three-vrm](https://github.com/vladmandic/human-three-vrm)  
-> [human-bjs-vrm](https://github.com/vladmandic/human-bjs-vrm)  
-
-![ThreeVRM](https://github.com/vladmandic/human-three-vrm/raw/main/assets/human-vrm-screenshot.jpg)
-
-
-5. **Human as OS native application:**
-> [human-electron](https://github.com/vladmandic/human-electron)
-
-<br>
-
-**468-Point Face Mesh Defails:**  
-(view in full resolution to see keypoints)  
-
-![FaceMesh](assets/facemesh.png)
-
 <br><hr><br>
 
 ## Quick Start
@@ -216,32 +148,15 @@ Simply load `Human` (*IIFE version*) directly from a cloud CDN in your HTML file
 (pick one: `jsdelirv`, `unpkg` or `cdnjs`)
 
 ```html
+<!DOCTYPE HTML>
 <script src="https://cdn.jsdelivr.net/npm/@vladmandic/human/dist/human.js"></script>
 <script src="https://unpkg.dev/@vladmandic/human/dist/human.js"></script>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/human/2.1.5/human.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/human/3.0.0/human.js"></script>
 ```
 
 For details, including how to use `Browser ESM` version or `NodeJS` version of `Human`, see [**Installation**](https://github.com/vladmandic/human/wiki/Install)
 
 <br>
-
-## Inputs
-
-`Human` library can process all known input types:  
-
-- `Image`, `ImageData`, `ImageBitmap`, `Canvas`, `OffscreenCanvas`, `Tensor`,  
-- `HTMLImageElement`, `HTMLCanvasElement`, `HTMLVideoElement`, `HTMLMediaElement`
-
-Additionally, `HTMLVideoElement`, `HTMLMediaElement` can be a standard `<video>` tag that links to:
-
-- WebCam on user's system
-- Any supported video type  
-  e.g. `.mp4`, `.avi`, etc.
-- Additional video types supported via *HTML5 Media Source Extensions*  
-  e.g.: **HLS** (*HTTP Live Streaming*) using `hls.js` or **DASH** (*Dynamic Adaptive Streaming over HTTP*) using `dash.js`
-- **WebRTC** media track using built-in support  
-
-<br><hr><br>
 
 ## Code Examples
 
@@ -270,6 +185,7 @@ function detectVideo() {
     human.draw.gesture(outputCanvas, result.gesture);
     // and loop immediate to the next frame
     requestAnimationFrame(detectVideo);
+    return result;
   });
 }
 
@@ -309,7 +225,7 @@ human.events.addEventListener('detect', () => { // event gets triggered when det
 
 function detectVideo() {
   human.detect(inputVideo) // run detection
-  .then(() => requestAnimationFrame(detectVideo)); // upon detect complete start processing of the next frame
+    .then(() => requestAnimationFrame(detectVideo)); // upon detect complete start processing of the next frame
 }
 
 detectVideo(); // start loop
@@ -379,6 +295,33 @@ And for even better results, you can run detection in a separate web worker thre
 
 <br><hr><br>
 
+## Inputs
+
+`Human` library can process all known input types:  
+
+- `Image`, `ImageData`, `ImageBitmap`, `Canvas`, `OffscreenCanvas`, `Tensor`,  
+- `HTMLImageElement`, `HTMLCanvasElement`, `HTMLVideoElement`, `HTMLMediaElement`
+
+Additionally, `HTMLVideoElement`, `HTMLMediaElement` can be a standard `<video>` tag that links to:
+
+- WebCam on user's system
+- Any supported video type  
+  e.g. `.mp4`, `.avi`, etc.
+- Additional video types supported via *HTML5 Media Source Extensions*  
+  e.g.: **HLS** (*HTTP Live Streaming*) using `hls.js` or **DASH** (*Dynamic Adaptive Streaming over HTTP*) using `dash.js`
+- **WebRTC** media track using built-in support  
+
+<br><hr><br>
+
+## Detailed Usage
+
+- [**Wiki Home**](https://github.com/vladmandic/human/wiki)
+- [**List of all available methods, properies and namespaces**](https://github.com/vladmandic/human/wiki/Usage)
+- [**TypeDoc API Specification - Main class**](https://vladmandic.github.io/human/typedoc/classes/Human.html)
+- [**TypeDoc API Specification - Full**](https://vladmandic.github.io/human/typedoc/)
+
+<br><hr><br>
+
 ## TypeDefs
 
 `Human` is written using TypeScript strong typing and ships with full **TypeDefs** for all classes defined by the library bundled in `types/human.d.ts` and enabled by default  
@@ -386,16 +329,13 @@ And for even better results, you can run detection in a separate web worker thre
 *Note*: This does not include embedded `tfjs`  
 If you want to use embedded `tfjs` inside `Human` (`human.tf` namespace) and still full **typedefs**, add this code:
 
-```js
-import type * as tfjs from '@vladmandic/human/dist/tfjs.esm';
-...
-const tf = human.tf as typeof tfjs;
-```
+> import type * as tfjs from '@vladmandic/human/dist/tfjs.esm';  
+> const tf = human.tf as typeof tfjs;
 
 This is not enabled by default as `Human` does not ship with full **TFJS TypeDefs** due to size considerations  
 Enabling `tfjs` TypeDefs as above creates additional project (dev-only as only types are required) dependencies as defined in `@vladmandic/human/dist/tfjs.esm.d.ts`:
 
-    @tensorflow/tfjs-core, @tensorflow/tfjs-converter, @tensorflow/tfjs-backend-wasm, @tensorflow/tfjs-backend-webgl
+> @tensorflow/tfjs-core, @tensorflow/tfjs-converter, @tensorflow/tfjs-backend-wasm, @tensorflow/tfjs-backend-webgl
 
 
 <br><hr><br>
@@ -427,7 +367,7 @@ For more info, see [**Configuration Details**](https://github.com/vladmandic/hum
 
 <br><hr><br>
 
-`Human` library is written in [TypeScript](https://www.typescriptlang.org/docs/handbook/intro.html) **4.8** using [TensorFlow/JS](https://www.tensorflow.org/js/) **4.0** and conforming to latest `JavaScript` [ECMAScript version 2022](https://262.ecma-international.org/) standard  
+`Human` library is written in [TypeScript](https://www.typescriptlang.org/docs/handbook/intro.html) **4.9** using [TensorFlow/JS](https://www.tensorflow.org/js/) **4.0** and conforming to latest `JavaScript` [ECMAScript version 2022](https://262.ecma-international.org/) standard  
 
 Build target for distributables is `JavaScript` [EMCAScript version 2018](https://262.ecma-international.org/9.0/)  
 
@@ -437,12 +377,3 @@ For details see [**Wiki Pages**](https://github.com/vladmandic/human/wiki)
 and [**API Specification**](https://vladmandic.github.io/human/typedoc/classes/Human.html)
 
 <br>
-
-[![](https://img.shields.io/static/v1?label=Sponsor&message=%E2%9D%A4&logo=GitHub&color=%23fe8e86)](https://github.com/sponsors/vladmandic)
-![Stars](https://img.shields.io/github/stars/vladmandic/human?style=flat-square&svg=true)
-![Forks](https://badgen.net/github/forks/vladmandic/human)
-![Code Size](https://img.shields.io/github/languages/code-size/vladmandic/human?style=flat-square&svg=true)
-![CDN](https://data.jsdelivr.com/v1/package/npm/@vladmandic/human/badge)<br>
-![Downloads](https://img.shields.io/npm/dw/@vladmandic/human.png?style=flat-square)
-![Downloads](https://img.shields.io/npm/dm/@vladmandic/human.png?style=flat-square)
-![Downloads](https://img.shields.io/npm/dy/@vladmandic/human.png?style=flat-square)

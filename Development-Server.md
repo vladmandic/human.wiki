@@ -18,6 +18,7 @@ By default, secure http2 web server will run on port `10031` and unsecure http s
 
 Development environment is started by running `npm run dev`
 
+<!-- eslint-skip -->
 ```js
 2021-09-10 21:03:37 INFO:  @vladmandic/human version 2.1.5
 2021-09-10 21:03:37 INFO:  User: vlado Platform: linux Arch: x64 Node: v16.5.0

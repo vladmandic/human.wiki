@@ -4,6 +4,7 @@ If `config.profile` is enabled, call to `human.profileData()` will return detail
 
 example:
 
+<!-- eslint-skip -->
 ```js
   result = {
     {age: {…}, gender: {…}, emotion: {…}}

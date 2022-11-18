@@ -9,6 +9,7 @@
 
 `Human` allows input to be in many different formats and will perform automatic processing of inputs to interally required format
 
+<!-- eslint-skip -->
 ```ts
 type Input = Tensor | AnyCanvas | AnyImage | AnyVideo | ImageObjects | ExternalCanvas;
 type AnyCanvas = HTMLCanvasElement | OffscreenCanvas;
@@ -69,10 +70,10 @@ Using `node-canvas` to load and decode input files only
 ```js
 const canvas = require('canvas');
 const img = await canvas.loadImage(inputFile); // read and decode image file
-const canvas = canvas.createCanvas(img.width, img.height); // create canvas element
-const ctx = canvas.getContext('2d');
+const myCanvas = canvas.createCanvas(img.width, img.height); // create canvas element
+const ctx = myCanvas.getContext('2d');
 ctx.drawImage(img, 0, 0, img.width, img.height); // draw loaded image onto canvas
-const imageData = ctx.getImageData(0, 0, canvas.width, canvas.height); // read pixel data from canvas
+const imageData = ctx.getImageData(0, 0, myCanvas.width, myCanvas.height); // read pixel data from canvas
 const tensor = human.tf.tensor(imageData.data); // create tensor from pixel data
 const result = await human.detect(tensor); // perform processing
 human.tf.dispose(tensor); // dispose input data, required when working with tensors

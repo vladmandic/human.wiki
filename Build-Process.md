@@ -40,6 +40,7 @@ Dev build runs following operations:
 
 Production build is started by running `npm run build`
 
+<!-- eslint-skip -->
 ```js
 2022-07-18 08:21:08 DATA:  Build { name: '@vladmandic/human', version: '2.9.0' }
 2022-07-18 08:21:08 INFO:  Analyze: { modelsDir: '../human-models/models', modelsOut: 'models/models.json' }

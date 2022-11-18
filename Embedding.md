@@ -81,6 +81,7 @@ Similarity function is based on general *Minkowski distance* between all points 
 Changing `order` can make similarity matching more or less sensitive (default order is 2nd order)  
 For example, those will produce slighly different results:
 
+<!-- eslint-skip -->
 ```js
   const similarity2ndOrder = human.match.similarity(firstEmbedding, secondEmbedding, { order = 2 });
   const similarity3rdOrder = human.match.similarity(firstEmbedding, secondEmbedding, { order = 3 });
@@ -96,9 +97,9 @@ to be used at the later time to find the best match for any given face
 For example:
 
 ```js
-  const db = [];
-  const res = await human.detect(input);
-  db.push({ label: 'this-is-me', embedding: res.face[0].embedding });
+const db = [];
+const res = await human.detect(input);
+db.push({ label: 'this-is-me', embedding: res.face[0].embedding });
 ```
 
 Note that you can have multiple entries for the same person and best match will be used  
@@ -106,10 +107,10 @@ Note that you can have multiple entries for the same person and best match will 
 To find the best match, simply use `match` method while providing embedding descriptor to compare and pre-prepared list of descriptors  
 
 ```js
-  const embeddingArray = db.map((record) => record.embedding); // build array with just embeddings
-  const best = human.match.find(embedding, embeddingArray); // return is object: { index: number, similarity: number, distance: number }
-  const label = embeddingArray[best.index].label;
-  console.log({ name, similarity: best.similarity });
+const embeddingArray = db.map((record) => record.embedding); // build array with just embeddings
+const best = human.match.find(embedding, embeddingArray); // return is object: { index: number, similarity: number, distance: number }
+const label = embeddingArray[best.index].label;
+console.log({ name, similarity: best.similarity });
 ```
 
 Database can be further stored in a JS or JSON file and retrieved when needed to have  
@@ -118,14 +119,14 @@ For example, see `/demo/facematch/facematch.js` and example database `/demo/face
 
 > download db with known faces using http/https  
 ```js
-  let res = await fetch('/demo/facematch/faces.json');
-  db = (res && res.ok) ? await res.json() : [];
+const res = await fetch('/demo/facematch/faces.json');
+db = (res && res.ok) ? await res.json() : [];
 ```
 > download db with known faces from a local file
 ```js
-  const fs = require('fs');
-  const buffer = fs.readFileSync('/demo/facematch/faces.json');
-  db = JSON.parse(buffer);
+const fs = require('fs');
+const buffer = fs.readFileSync('/demo/facematch/faces.json');
+db = JSON.parse(buffer);
 ```
 
 <br>

@@ -10,6 +10,7 @@
 
 Overview of `Config` object type:
 
+<!-- eslint-skip -->
 ```ts
 interface Config {
   backend: string                   // backend engine to be used for processing
@@ -49,9 +50,9 @@ for example,
 
 ```js
 const myConfig = {
-  baseModelPath: `https://cdn.jsdelivr.net/npm/@vladmandic/human/models/`,
+  baseModelPath: 'https://cdn.jsdelivr.net/npm/@vladmandic/human/models/',
   segmentation: { enabled: true },
-}
+};
 const human = new Human(myConfig);
 const result = await human.detect(input);
 ```

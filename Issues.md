@@ -41,13 +41,15 @@ Example:
 
 - ESBuild configuration:
 
-```json
+<!-- eslint-skip -->
+```js
 { external: ['fs', 'buffer', 'util', 'os'] }
 ```
 
 - WebPack configuration:
 
-```json
+<!-- eslint-skip -->
+```js
 externals: {
   'fs': 'commonjs2 fs',
   'buffer': 'commonjs2 buffer',

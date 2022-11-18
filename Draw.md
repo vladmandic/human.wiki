@@ -27,6 +27,7 @@ If `options.drawLabels` is enabled (default)
 ## Default Label Templates
 
 ```js
+drawOptions = {
   faceLabels: `face
     confidence: [score]%
     [gender] [genderScore]%
@@ -43,15 +44,14 @@ If `options.drawLabels` is enabled (default)
   handLabels: '[label] [score]%',
   fingerLabels: '[label]',
   gestureLabels: '[where] [who]: [what]',
+};
 ```
 
 ## Example
 
 Example of custom labels:
 ```js
-import * as Human from '@vladmandic/human';
-...
-const drawOptions: Partial<Human.DrawOptions> = {
+const drawOptions = {
   bodyLabels: `person confidence is [score]% and has ${human.result?.body?.[0]?.keypoints.length || 'no'} keypoints`,
 };
 human.draw.all(dom.canvas, human.result, drawOptions);

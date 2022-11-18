@@ -26,14 +26,14 @@ There are three pre-defined methods:
 Example output of `result.gesture`:
 
 ```js
-[
-  {face: "0", gesture: "facing camera"}
-  {face: "0", gesture: "head up"}
-  {iris: "0", gesture: "looking center"}
-  {body: "0", gesture: "i give up"}
-  {body: "0", gesture: "leaning left"}
-  {hand: "0", gesture: "thumb forward middlefinger up"}
-]
+gesture = [
+  { face: '0', gesture: 'facing camera' },
+  { face: '0', gesture: 'head up' },
+  { iris: '0', gesture: 'looking center' },
+  { body: '0', gesture: 'i give up' },
+  { body: '0', gesture: 'leaning left' },
+  { hand: '0', gesture: 'thumb forward middlefinger up' },
+];
 ```
 
 Where number after gesture refers to number of person that detection belongs to in scenes with multiple people.
