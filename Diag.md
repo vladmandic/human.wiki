@@ -48,7 +48,7 @@ console.log(human.env);
 
 ## Get list of all models
 ```js
-const models = Object.keys(human.models).map((model) => ({ name: model, loaded: (human.models[model] !== null) }));
+const models = human.models.list();
 console.log(models);
 ```
 ```js
