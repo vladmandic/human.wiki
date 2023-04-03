@@ -1,22 +1,25 @@
 # Diagnostics
 
 ## Get human version
+
 ```js
 console.log(human.version);
 ```
-```
-2.2.0
-```
+
+> 2.2.0
 
 ## Enable console debug output
+
 ```js
 const human = new Human({ debug: true });
 ```
 
 ## Get current configuration
+
 ```js
 console.log(human.config);
 ```
+
 ```json
 {
   "backend": "tensorflow",
@@ -27,9 +30,11 @@ console.log(human.config);
 ```
 
 ## Get current environment details
+
 ```js
 console.log(human.env);
 ```
+
 ```json
 {
   "browser": true,
@@ -47,10 +52,12 @@ console.log(human.env);
 ```
 
 ## Get list of all models
+
 ```js
 const models = human.models.list();
 console.log(models);
 ```
+
 ```js
 models = [
   { name: 'face', loaded: true },
@@ -71,6 +78,7 @@ models = [
 ```
 
 ## Get memory usage information
+
 ```js
 console.log(human.tf.engine().memory());
 ```
@@ -80,9 +88,11 @@ memory = { numTensors: 1053, numDataBuffers: 1053, numBytes: 42736024 };
 ```
 
 ## Get current TensorFlow flags
+
 ```js
 console.log(human.tf.ENV.flags);
 ```
+
 ```js
 flags = { DEBUG: false, PROD: true, CPU_HANDOFF_SIZE_THRESHOLD: 128 };
 ```
@@ -93,6 +103,7 @@ flags = { DEBUG: false, PROD: true, CPU_HANDOFF_SIZE_THRESHOLD: 128 };
 const result = await human.detect(input);
 console.log(result.performance);
 ```
+
 ```js
 performance = {
   backend: 1, load: 283, image: 1, frames: 1, cached: 0, changed: 1, total: 947, draw: 0, face: 390, emotion: 15, embedding: 97, body: 97, hand: 142, object: 312, gesture: 0,

@@ -10,7 +10,8 @@ Result of `humand.detect()` method is a single object that includes data for all
 
 <br>
 
-Full documentation: 
+Full documentation:
+
 - [**Result Interface Specification**](https://vladmandic.github.io/human/typedoc/interfaces/Result.html)  
 - [**Result Interface Definition**](https://github.com/vladmandic/human/blob/main/src/result.ts)
 

@@ -23,10 +23,12 @@ Default models in Human library are:
 `Human` includes default models but supports number of additional models and model variations of existing models  
 
 Additional models can be accessed via:
- - [GitHub repository](https://github.com/vladmandic/human-models)
- - [NPMjs package](https://www.npmjs.com/package/@vladmandic/human-models)
+
+- [GitHub repository](https://github.com/vladmandic/human-models)
+- [NPMjs package](https://www.npmjs.com/package/@vladmandic/human-models)
 
 To use alternative models from local host:
+
 - download them either from *github* or *npmjs* and either
 - set human configuration value `modelPath` for each model or
 - set global configuration value `baseModelPath` to location of downloaded models

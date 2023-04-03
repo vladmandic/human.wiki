@@ -1,6 +1,7 @@
 # Input Processing
 
 `Human` includes optional input pre-processing via `config.filter` configuration:
+
 - using `Canvas` features
 - using `WebGL` accelerated filters
 - using `TFJS` accelerated enhancements

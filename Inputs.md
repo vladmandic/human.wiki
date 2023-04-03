@@ -23,7 +23,7 @@ type ExternalCanvas = typeof env.Canvas | typeof globalThis.Canvas;
 
 ## Examples of Input processing in NodeJS
 
-### 1. Using decode functionality from `tfjs-node`:
+### 1. Using decode functionality from `tfjs-node`
 
 All primary functionality of `Human` is available, but `human.draw` methods cannot be used as `canvas` implementation is not present
 
@@ -36,10 +36,12 @@ human.tf.dispose(tensor); // dispose input data, required when working with tens
 ```
 
 *Note:* For all processing, correct input tensor **shape** `[1, height, width, 3]` and **dtype** `float32`
+
 - 1 means batch number and is a fixed value
 - 3 means number of channels so 3 is used for RGB format  
 
 However `Human` will automatically convert input tensor to a correct shape
+
 - if batch number is omitted
 - if input image is 4-channels such as in **RGBA** images with alpha channel
 - if input tensor is in different data type such as `int32`

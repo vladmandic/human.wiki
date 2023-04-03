@@ -17,7 +17,8 @@
 
 ## Labels
 
-If `options.drawLabels` is enabled (default)
+If `options.drawLabels` is enabled (default):
+
 - Labels for each feature are parsed using templates  
 - Label templates can use built-in values in `[]` or be provided as any string literal
 - Labels for each feature are set relative to the top-left of the detection box of that feature (face, hand, body, object, etc.)  
@@ -50,6 +51,7 @@ drawOptions = {
 ## Example
 
 Example of custom labels:
+
 ```js
 const drawOptions = {
   bodyLabels: `person confidence is [score]% and has ${human.result?.body?.[0]?.keypoints.length || 'no'} keypoints`,

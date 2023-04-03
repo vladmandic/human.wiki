@@ -15,8 +15,10 @@
 <br>
 
 ## Releases
+
 - [Release Notes](https://github.com/vladmandic/human/releases)
 - [NPM Link](https://www.npmjs.com/package/@vladmandic/human)
+
 ## Demos
 
 *Check out [**Simple Live Demo**](https://vladmandic.github.io/human/demo/typescript/index.html) fully annotated app as a good start starting point ([html](https://github.com/vladmandic/human/blob/main/demo/typescript/index.html))([code](https://github.com/vladmandic/human/blob/main/demo/typescript/index.ts))*  

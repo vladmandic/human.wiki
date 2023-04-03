@@ -18,7 +18,7 @@ There is only *ONE* method you need:
   const result = await human.detect(input, config?)   // run single detection
 ```
 
-or 
+or
 
 <!-- eslint-skip -->
 ```js
@@ -28,6 +28,7 @@ or
 ```
 
 Notes:
+
 - [**Valid Inputs**](https://github.com/vladmandic/human/wiki/Inputs)
 - [**Configuration Details**](https://github.com/vladmandic/human/wiki/Config)
 
@@ -81,6 +82,7 @@ For details, see [segmentation documentation](https://vladmandic.github.io/human
 
 Additiona helper namespaces that can be used to reduce amount of manual code that needs to be written, but do not have to be used  
 For details, see:
+
 - [Draw methods documentation](https://github.com/vladmandic/human/wiki/Draw) | [Draw options](https://vladmandic.github.io/human/typedoc/interfaces/DrawOptions.html)
 - [WebCam API specs](https://vladmandic.github.io/human/typedoc/classes/WebCam.html)
 
@@ -151,7 +153,7 @@ human.tf;                                              // instance of tfjs used 
 ## Results Caching and Smoothing
 
 - By default, `Human` uses frame change detection for results caching  
-- For on-screen display best results, it is recommended to use results smoothing 
+- For on-screen display best results, it is recommended to use results smoothing
 
 For details, see <https://github.com/vladmandic/human/wiki/Caching
 

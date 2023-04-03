@@ -53,6 +53,7 @@ for (let i = 0; i < currentResult.face.length; i++) {
 ```
 
 However, note that default configuration only detects first face in the frame, so increase maximum number of detected faces as well:
+
 ```js
 const myConfig = {
   face: {
@@ -118,11 +119,14 @@ a permanent database of faces that can be expanded over time to cover any number
 For example, see `/demo/facematch/facematch.js` and example database `/demo/facematch/faces.json`:
 
 > download db with known faces using http/https  
+
 ```js
 const res = await fetch('/demo/facematch/faces.json');
 db = (res && res.ok) ? await res.json() : [];
 ```
+
 > download db with known faces from a local file
+
 ```js
 const fs = require('fs');
 const buffer = fs.readFileSync('/demo/facematch/faces.json');

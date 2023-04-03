@@ -17,26 +17,28 @@ If difference is higher than `config.cacheSensitivity` (expressed in range 0..1)
 Setting `config.cacheSensitivity=80` disables caching  
 
 Caching can be monitored via `human.performance`:
+
 - `totalFrames`: total number of processed frames
 - `cachedFrames`: number of frames considered for caching
 
 ### Per-module results caching
 
 Each module implements its logic that interprets values of `config.<module>`:
+
 - `skipFrames`: maximum number of frames before cache is invalidated
 - `skipTime`: maximum time (in ms) before cache is invalidated
 
 Values are interpreted as **or**, meaning whichever threshold is reached first  
 Note that per-module caching logic is only active if input is considered sufficiently similar  
 
-**Single-stage Modules Caching**: 
+**Single-stage Modules Caching**:
 
 - Includes: **Body, Emotion, Description, Object, AntiSpoof**
 - Module will return last known good value for a specific object  
   For example, there is no need to re-run *age/gender* analysis on video input on each frame  
   since it probably did not change if input itself is sufficiently similar
 
-**Two-stage Modules Caching**: 
+**Two-stage Modules Caching**:
 
 - Includes: **Face, Hand**
 - Module will run analysis on the last known position of the object but will skip detecting new objects  

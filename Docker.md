@@ -9,6 +9,7 @@ This guide covers multiple scenarios:
 <br>
 
 ## Install Docker
+
 For details see [Docker Docs: Installation Guide](https://docs.docker.com/engine/install/)
 
 Example: Install Docker using official convenience script:
@@ -87,7 +88,7 @@ USER node
 
 > sudo docker build . --file myapp.docker --tag myapp
 
-### Run container 
+### Run container
 
 - Maps `models` from host to a docker container so there is no need to copy it into each container
 - Modify path as needed
@@ -128,7 +129,7 @@ USER node
 
 > sudo docker build . --file human-web.docker --tag human-web
 
-### Run container 
+### Run container
 
 - Maps `models` from host to a docker container so there is no need to copy it into each container
 - Maps human internal web server to external port 8001 so app can be accessed externally
