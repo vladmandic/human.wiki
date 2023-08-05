@@ -3,8 +3,8 @@
 `Human` configuration is a simple object that can be passed as a constructor and overriden during any `human.detect()` call  
 
 - [**Configuration Interface Specification**](https://vladmandic.github.io/human/typedoc/interfaces/Config.html)
-- [**Configuration Interface Definition**](https://github.com/vladmandic/human/blob/main/src/config.ts#L183)
-- [**Default configuration values**](https://github.com/vladmandic/human/blob/main/src/config.ts#L253)
+- [**Configuration Interface Definition**](https://github.com/vladmandic/human/blob/main/src/config.ts#L227)
+- [**Default configuration values**](https://github.com/vladmandic/human/blob/main/src/config.ts#L335)
 
 <br>
 
@@ -44,13 +44,13 @@ Most of configuration options are exposed in the `demo` application UI:
 Configuration object is large, but typically you only need to modify few values:  
 
 - `enabled`: Choose which models to use
-- `baseModelPath`: Update as needed to reflect your application's relative path
+- `modelBasePath`: Update as needed to reflect your application's relative path
 
 for example,
 
 ```js
 const myConfig = {
-  baseModelPath: 'https://cdn.jsdelivr.net/npm/@vladmandic/human/models/',
+  modelBasePath: 'https://cdn.jsdelivr.net/npm/@vladmandic/human/models/',
   segmentation: { enabled: true },
 };
 const human = new Human(myConfig);

@@ -2,7 +2,7 @@
 
 Gesture recognition is done by looking up coordinates of different detected landmarks  
 
-Entire implementation is in `src/gesture.js` and can be further extended with additional rules  
+Entire implementation is in `src/gesture.ts` and can be further extended with additional rules  
 
 There are three pre-defined methods:
 
